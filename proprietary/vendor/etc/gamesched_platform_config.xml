@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- config value
+ * Copyright (C) 2018 Huawei Inc.
+ *
+-->
+<gamesched_platform_config version="1.0">
+    <cpu_domain_list para_size="2">
+        <mCpuDomains id="0">
+            <numOfCpus>4</numOfCpus>
+            <cpuMask>f</cpuMask>
+            <cpuIds>0 1 2 3</cpuIds>
+            <numOfFreqs>16</numOfFreqs>
+            <freqs>500 650 706 756 862 968 1048 1181 1287 1393 1500 1625 1708 1791 1895 2000</freqs>
+            <scalingGovernor>schedutil</scalingGovernor>
+            <cpuType>armv8_pmuv3</cpuType>
+        </mCpuDomains>
+        <mCpuDomains id="1">
+            <numOfCpus>4</numOfCpus>
+            <cpuMask>f0</cpuMask>
+            <cpuIds>4 5 6 7</cpuIds>
+            <numOfFreqs>16</numOfFreqs>
+            <freqs>730 825 921 1048 1176 1271 1367 1526 1622 1750 1927 2068 2245 2387 2529 2600</freqs>
+            <scalingGovernor>schedutil</scalingGovernor>
+            <cpuType>armv8_pmuv3</cpuType>
+        </mCpuDomains>
+    </cpu_domain_list>
+
+    <pmu_event_list para_size="3">
+        <mPmuEvents id="0">
+            <rawId>8</rawId>
+            <name>Instructions</name>
+            <normalizeCoef>1000000</normalizeCoef>
+            <predictorCreateFunc>CreatRLPredictor</predictorCreateFunc>
+        </mPmuEvents>
+        <mPmuEvents id="1">
+            <rawId>23</rawId>
+            <name>FE Issued</name>
+            <normalizeCoef>1000000</normalizeCoef>
+            <predictorCreateFunc>CreatMeanValuePredictor</predictorCreateFunc>
+        </mPmuEvents>
+        <mPmuEvents id="2">
+            <rawId>24</rawId>
+            <name>BE Issued</name>
+            <normalizeCoef>1000000</normalizeCoef>
+            <predictorCreateFunc>CreatMeanValuePredictor</predictorCreateFunc>
+        </mPmuEvents>
+    </pmu_event_list>
+
+    <counter_events_list para_size="1">
+        <mCounterEvents id="0">
+            <rawId>6</rawId>
+            <name>Gpu Active</name>
+            <normalizeCoef>1000000</normalizeCoef>
+            <predictorCreateFunc>nullptr</predictorCreateFunc>
+        </mCounterEvents>
+    </counter_events_list>
+
+    <ddr_info_list para_size="1">
+        <mDdrInfo id="0">
+            <ddrFreq>1200 1534 1866 2366 3068 3733</ddrFreq>
+            <ddrBws>1200000 1534000 1866000 2366000 3068000 3733000</ddrBws>
+            <ddrBwsLowThre>4080 6080 7840 9520 12240 16320</ddrBwsLowThre>
+        </mDdrInfo>
+    </ddr_info_list>
+
+    <low_limit_freqs_list para_size="1">
+        <mLowLimitFreqs id="0">
+            <lpCpuFreq>0 1287 1708</lpCpuFreq>
+            <pfCpuFreq>0 1271 1622</pfCpuFreq>
+            <gpuFreq>0 410 654</gpuFreq>
+        </mLowLimitFreqs>
+    </low_limit_freqs_list>
+
+    <boost_combs_list para_size="6">
+        <boost_combs id="0">0 1500 1200</boost_combs>
+        <boost_combs id="1">1 1176 1866</boost_combs>
+        <boost_combs id="2">1 1526 2366</boost_combs>
+        <boost_combs id="3">1 1927 2366</boost_combs>
+        <boost_combs id="4">1 2387 3068</boost_combs>
+        <boost_combs id="5">1 2600 3733</boost_combs>
+    </boost_combs_list>
+
+    <thermal_combs_list para_size="1">
+        <boost_combs id="0">1 2600 3733</boost_combs>
+    </thermal_combs_list>
+</gamesched_platform_config>

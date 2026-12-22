@@ -1,0 +1,95 @@
+# MTK platform .rc configure
+on post-fs-data
+    # calibration
+    mkdir /data/vendor/sensor 0774 system system
+    # Sensor
+    chmod 0660 /dev/hf_manager
+    chown system system /dev/hf_manager
+
+    chmod 0660 /dev/sensorhub
+    chown system system /dev/sensorhub
+
+    chmod 0660 /dev/motionhub
+    chown system system /dev/motionhub
+    chown system system /dev/haptics
+    chmod 0664 /sys/class/sensors/gyro_sensor/gyro_position_info
+
+    chown system system /sys/class/leds/vibrator/activate
+    chown system system /sys/class/leds/vibrator/duration
+    chown system system /sys/class/leds/vibrator/state
+    chown system system /sys/class/leds/vibrator/gain
+    chown system system /sys/class/leds/vibrator/vibrator_calib
+    chown system system /sys/class/leds/vibrator/cali_val
+    chown system system /sys/class/leds/vibrator1/activate
+    chown system system /sys/class/leds/vibrator1/duration
+    chown system system /sys/class/leds/vibrator1/state
+    chown system system /sys/class/leds/vibrator1/index
+    chown system system /sys/class/leds/vibrator1/vibrator_calib
+    chown system system /sys/class/leds/vibrator1/cali_val
+    chown system system /sys/class/leds/vibrator1/vib_protocol
+
+    chown system system /sys/class/sensors/libsensor_ver
+
+    chown system system /sys/class/sensors/acc_sensor/self_test
+    chown system system /sys/class/sensors/acc_sensor/self_test_timeout
+    chown system system /sys/class/sensors/acc_sensor/calibrate
+    chown system system /sys/class/sensors/acc_sensor/calibrate_timeout
+
+    chown system system /sys/class/sensors/gyro_sensor/self_test
+    chown system system /sys/class/sensors/gyro_sensor/self_test_timeout
+    chown system system /sys/class/sensors/gyro_sensor/calibrate
+    chown system system /sys/class/sensors/gyro_sensor/calibrate_timeout
+
+    chown system system /sys/class/sensors/mag_sensor/self_test
+    chown system system /sys/class/sensors/mag_sensor/self_test_timeout
+    chown system system /sys/class/sensors/mag_sensor/calibrate_method
+
+    chown system system /sys/class/sensors/als_sensor/calibrate
+    chown system system /sys/class/sensors/als_sensor/calibrate_timeout
+    chown system system /sys/class/sensors/als_sensor/always_on
+
+    chown system system /sys/class/sensors/als_sensor/als_calibrate_after_sale
+    chown system system /sys/class/sensors/als_sensor/als_rgb_data_under_tp
+    chown system system /sys/class/sensors/als_sensor/als_calibrate_under_tp
+    chown system system /sys/class/sensors/als_sensor/set_als_under_tp_calidata
+
+    chown system system /sys/class/sensors/ps_sensor/calibrate
+    chown system system /sys/class/sensors/ps_sensor/calibrate_timeout
+
+    chown system system /sys/class/sensors/gyro_sensor/gyro_position_info
+
+    chown system system /sys/class/sensors/cap_prox_sensor/calibrate
+    chown system system /sys/class/sensors/cap_prox_sensor/calibrate_timeout
+
+    chown system system /sys/devices/platform/huawei_sensor/ois_ctrl
+    chown system system /sys/devices/platform/huawei_sensor/acc_info
+
+    chown system system sys/class/ap_sensor/color_sensor/calibrate_timeout
+    chown system system sys/class/ap_sensor/color_sensor/calibrate
+    chown system system sys/class/ap_sensor/color_sensor/color_data
+    chown system system sys/class/ap_sensor/color_sensor/color_cali
+    chown system system sys/class/ap_sensor/color_sensor/flicker_enable
+    chown system system sys/class/ap_sensor/color_sensor/flicker_data
+    chown system system sys/class/ap_sensor/color_sensor/color_name
+    chown system system sys/class/ap_sensor/color_sensor/color_algo
+    chown system system sys/class/ap_sensor/color_sensor/report_type
+
+    chmod 0660 /sys/devices/platform/huawei_sensor/fingersense_req_data
+    chown system system /sys/devices/platform/huawei_sensor/fingersense_data_ready
+    chown system system /sys/devices/platform/huawei_sensor/fingersense_latch_data
+    chown system system /sys/devices/platform/huawei_sensor/fingersense_req_data
+    chown system system /sys/devices/platform/huawei_sensor/set_fingersense_enable
+
+service shlogd /system/bin/shs
+    class late_start
+    user root
+    group system
+    disabled
+    writepid /dev/cpuset/background/tasks /dev/stune/background/tasks
+
+service shex /system/bin/shex -p
+    user root
+    group system
+    disabled
+    oneshot
+

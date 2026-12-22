@@ -1,0 +1,48 @@
+<FrameInfo>
+    <hdrplite>
+        <FRAME> <Param CAMERA_ID="0"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0"/> </FRAME>
+		
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+    </hdrplite>
+    <hdrpliteWide>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+    </hdrpliteWide>
+    <hdrpliteBokeh>
+        <FRAME> <Param CAMERA_ID="0" EXPO="0"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="0"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="0"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="0"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="0"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="0"/> </FRAME>
+    </hdrpliteBokeh>
+    <hdrpliteFront>
+        <FRAME> <Param CAMERA_ID="0"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0"/> </FRAME>
+		
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1"/> </FRAME>
+    </hdrpliteFront>
+</FrameInfo>

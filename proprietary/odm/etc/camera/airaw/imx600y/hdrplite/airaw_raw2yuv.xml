@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--airaw B010-->
+<Config>
+    <RAW2YUV>
+        <raw_bit_width>12</raw_bit_width>   <!--[0,16]-->
+        <rawnf>
+            <bypass>0</bypass>
+        </rawnf>
+        <de>
+            <bypass>1</bypass>
+        </de>
+        <drc>
+            <bypass>1</bypass>
+            <use_manual>1</use_manual>
+            <switch>0</switch>
+        </drc>
+        <lsc>
+            <bypass>1</bypass>
+        </lsc>
+        <yuvnf_iir>
+            <bypass>0</bypass>
+        </yuvnf_iir>
+
+        <cc>
+            <use_manual>1</use_manual>
+            <switch>0</switch>
+        </cc>
+
+        <dpcc>
+            <use_manual>0</use_manual>
+            <switch>0</switch>
+        </dpcc>
+        
+        <gcd>
+            <use_manual>0</use_manual>
+        </gcd>
+        
+        <yuvnf>
+            <use_manual>0</use_manual>
+            <switch>0</switch>
+        </yuvnf>
+
+        <sharpen>
+            <use_manual>1</use_manual>
+            <switch>0</switch>
+        </sharpen>
+        <sharpen_arsr>
+            <use_manual>1</use_manual>
+            <switch>0</switch>
+        </sharpen_arsr>
+
+        <single_frame_sharpen>
+            <use_manual>0</use_manual>
+            <switch>0</switch>
+        </single_frame_sharpen>
+        <single_frame_arsr>
+            <use_manual>0</use_manual>
+            <switch>0</switch>
+        </single_frame_arsr>
+    </RAW2YUV>
+    <MTK_ISP>
+        <custom_pq_profile_0>0</custom_pq_profile_0>
+        <!--CCM EE AKS CZ YNR BPC HFG LCE DCE CALTM DG LSC WB HLR LTM-->
+        <module_en_0>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1</module_en_0>
+        <custom_pq_profile_1>0</custom_pq_profile_1>
+        <module_en_1>0 0 0 1 1 1 0 0 0 0 0 1 0 0 0 1 1 1 1 1</module_en_1>
+        <custom_pq_profile_2>0</custom_pq_profile_2>
+        <module_en_2>0 0 0 1 1 1 0 1 1 1 1 1 0 1 1 1 1 1 1 1</module_en_2>
+    </MTK_ISP>
+</Config>

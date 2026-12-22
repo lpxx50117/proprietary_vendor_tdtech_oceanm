@@ -1,0 +1,28 @@
+#
+# ADDITIONAL VENDOR DEFAULT PROPERTIES
+#
+# EMUI A10 set VNDK 29; LOS24 has no com.android.vndk.v29 APEX and linkerconfig
+# aborts on SANITIZER_DEFAULT_VENDOR. Leave unset; BOARD_VNDK_VERSION=current.
+# ro.vndk.version=29
+# Bring-up: zygote64_32 secondary (app_process32) crash-loops and
+# onrestart restarts primary zygote — use 64-bit only until 32-bit ART is solid.
+ro.zygote=zygote64
+ro.logd.size.stats=64K
+log.tag.stats_log=I
+ro.vendor.rc=/vendor/etc/init/hw/
+ro.oem_unlock_supported=1
+ro.vendor.init.sensor.rc=init.sensor_2_0.rc
+ro.vendor.mtk_aod_support=1
+ro.surface_flinger.protected_contents=true
+camera.disable_zsl_mode=1
+ro.logd.kernel=false
+persist.sys.usb.config=manufacture,adb
+ro.bionic.arch=arm64
+ro.bionic.cpu_variant=cortex-a55
+ro.bionic.2nd_arch=arm
+ro.bionic.2nd_cpu_variant=cortex-a55
+persist.sys.dalvik.vm.lib.2=libart.so
+dalvik.vm.isa.arm64.variant=cortex-a55
+dalvik.vm.isa.arm64.features=default
+dalvik.vm.isa.arm.variant=cortex-a55
+dalvik.vm.isa.arm.features=default

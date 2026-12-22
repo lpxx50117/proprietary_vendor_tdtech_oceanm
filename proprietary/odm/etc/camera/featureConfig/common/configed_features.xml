@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FEATURE_CONFIG>
+    <VIDEO_MODE>
+        <MOVIE_VIDEO_MODE        Feature="MovieVideo"       Mode="single"/>
+        <BEAUTY_VIDEO_MODE       Feature="BeautyVideo"      Mode="single"/>
+        <HIGHQUALITY_VIDEO_MODE  Feature="HighQualityVideo" Mode="single"/>
+        <SCENE_MODE Value="ApertureVideo"      Feature="ApertureVideo" Mode="single"/>
+        <SCENE_MODE Value="ProfessionalVideo"  Feature="ProfessionalVideo" Mode="single"/>
+        <SCENE_MODE Value="SlowMo"             Feature="SlowMotion" Mode="single"/>
+        <SCENE_MODE Value="DualVideo"          Feature="DualVideo" Mode="single"/>
+        <SCENE_MODE Value="NormalVideo"        Feature="NormalVideo" Mode="single"/>
+    </VIDEO_MODE>
+    <CAMERA_CAPTURE>
+        <FORE_GROUND_MODE>
+            <AR_MODE>
+                <RootNode Feature="arMode" Mode="single"/>
+            </AR_MODE>
+            <SUPER_CAMERA_NIGHT>
+                <RootNode Feature="BShutterRaw" Mode="rawBshutter"/>
+            </SUPER_CAMERA_NIGHT>
+            <LIGHT_PAINTING>
+                <!--RootNode Feature="BShutter" Mode="bshutter"/-->
+                <RootNode Feature="foreNormalmode" Mode="single"/>
+            </LIGHT_PAINTING>
+            <SCENE_MODE Value="TimeLapse">
+                <RootNode Exps="TIMELAPSE_MODE">
+                    <TrueNode Exps="TIMELAPSE_RAW_HDR_MODE">
+                        <TrueNode  Feature="TimeLapseHdrp" Mode="rawhdr"/>
+                        <FalseNode Feature="TimeLapseNormal" Mode="single"/>
+                    </TrueNode>
+                    <FalseNode Feature="foreNormalmode" Mode="single"/>
+                </RootNode>
+            </SCENE_MODE>
+            <SCENE_MODE Value="DocumentScan">
+                <RootNode Feature="foreNormalmode" Mode="single"/>
+            </SCENE_MODE>
+            <SCENE_MODE Value="NormalCapture">
+                <RootNode Feature="foreNormalmode" Mode="single"/>
+            </SCENE_MODE>
+            <PANORAMA_MODE>
+                <RootNode Feature="panoramamode" Mode="single"/>
+            </PANORAMA_MODE>
+        </FORE_GROUND_MODE>
+        <BACK_GROUND_MODE>
+            <FRONT_CAMERA_MODE>
+                <SCENE_MODE Value="Portrait">
+                    <RootNode Exps="CAPTURE_ESCAPE">
+                        <TrueNode  Feature="normalmode" Mode="single"/>
+                        <FalseNode Exps="BEAUTY_MODE == 1">
+                            <TrueNode  Exps="PORTRAIT_MODE">
+                                <TrueNode  Exps="RAWHDR_AIRAW_MODE">
+                                    <!--TrueNode  Feature="frontbeautyBokehHdrpAiRaw" Mode="rawhdr"/-->
+                                    <!--FalseNode Feature="frontbeautyBokehHdrplite" Mode="hdrplite"/-->
+                                    <TrueNode  Feature="frontbeautyBokehHdrplite" Mode="hdrplite"/>
+                                    <FalseNode Feature="frontbeautyBokehHdrplite" Mode="hdrplite"/>
+                                </TrueNode>
+                                <FalseNode  Exps="RAWHDR_AIRAW_MODE">
+                                    <!--TrueNode  Feature="frontbeautyHdrp" Mode="rawhdr"/-->
+                                    <TrueNode  Feature="frontbeautyHdrplite" Mode="hdrplite"/>
+                                    <FalseNode Exps="LUMA >= 80">
+                                        <!--TrueNode  Feature="foreRemosaicMode" Mode="single"/-->
+                                        <TrueNode  Feature="normalmode" Mode="single"/>
+                                        <FalseNode Feature="frontbeautyHdrplite" Mode="hdrplite"/>
+                                    </FalseNode>
+                                </FalseNode>
+                            </TrueNode>
+                            <!--FalseNode Feature="normalmode" Mode="single"/-->
+                            <FalseNode Feature="normalmode" Mode="single"/>
+                         </FalseNode>
+                    </RootNode>
+                </SCENE_MODE>
+                <SCENE_MODE Value="NormalCapture">
+                    <RootNode Exps="CAPTURE_ESCAPE">
+                        <TrueNode  Feature="normalmode" Mode="single"/>
+                        <FalseNode Exps="MULTIDENOISE_MODE">
+                            <TrueNode  Feature="frontHdrplite" Mode="hdrplite"/>
+                            <FalseNode Exps="IS_RAW_HDR">
+                                <!--TrueNode  Feature="rawhdr" Mode="rawhdr"/-->
+                                <!--FalseNode Feature="foreRemosaicMode" Mode="single"/-->
+                                <TrueNode  Feature="normalmode" Mode="single"/>
+                                <FalseNode Feature="normalmode" Mode="single"/>
+                            </FalseNode>
+                        </FalseNode>
+                    </RootNode>
+                </SCENE_MODE>
+            </FRONT_CAMERA_MODE>
+            <BACK_CAMERA_MODE>
+                <SCENE_MODE Value="Professional">
+                    <RootNode Exps="CAPTURE_ESCAPE &amp;&amp; !BURST_MODE &amp;&amp; !WIDE_SCENE_MODE &amp;&amp; !TELE_SCENE_MODE">
+                        <TrueNode  Feature="normalmode" Mode="single"/>
+                        <FalseNode Exps="SPECIAL_CONDITION_RUN_CAP_SINGLE">
+                            <TrueNode  Feature="normalmode" Mode="single"/>
+                            <FalseNode Exps="PRO_SAVE_RAW_MODE">
+                                <TrueNode  Feature="normalmode" Mode="single"/>
+                                <FalseNode Exps="REMOSAIC_FULLSIZE">
+                                    <TrueNode Exps="LUMA >= 80">
+                                        <!--TrueNode  Feature="rearRemosaicMode" Mode="single"/-->
+                                        <TrueNode  Feature="normalmode" Mode="single"/>
+                                        <FalseNode Feature="normalmode"    Mode="single"/>
+                                    </TrueNode>
+                                    <FalseNode Exps="PRO_EXPO >= 83333">
+                                        <TrueNode  Feature="normalmode" Mode="single"/>
+                                        <FalseNode Exps="FLASH_ON_MODE">
+                                            <TrueNode Feature="normalmode" Mode="single"/>
+                                            <FalseNode Exps="ZOOM > 120">
+                                                <!--TrueNode  Feature="fullzoomnormalMode"   Mode="opticalzoom"/-->
+                                                <TrueNode  Feature="normalmode" Mode="single"/>
+                                                <FalseNode Feature="normalmode" Mode="single"/>
+                                            </FalseNode>
+                                        </FalseNode>
+                                    </FalseNode>
+                                </FalseNode>
+                            </FalseNode>
+                        </FalseNode>
+                    </RootNode>
+                </SCENE_MODE>
+                <SCENE_MODE Value="Portrait">
+                    <RootNode Exps="CAPTURE_ESCAPE">
+                        <TrueNode  Feature="normalmode" Mode="single"/>
+                        <FalseNode Exps="PORTRAIT_MODE &amp;&amp; FACE_NUM > 0">
+                            <TrueNode Exps="ZOOM > 120">
+                                <!--TrueNode Feature="fullzoomAiRawPortrait" Mode="opticalzoom"/-->
+                                <TrueNode  Feature="normalmode" Mode="single"/>
+                                <FalseNode Exps="RAWHDR_AIRAW_MODE">
+                                    <TrueNode  Feature="aiRawHdrpPortrait" Mode="rawhdr"/>
+                                    <FalseNode  Feature="aiRawHdrpLitePortrait" Mode="hdrplite"/>
+                                </FalseNode>
+                            </TrueNode>
+                            <FalseNode Exps="FLASH_ON_MODE">
+                                <TrueNode Exps="ZOOM > 120">
+                                    <TrueNode  Feature="NormalBeautyShot" Mode="single"/>
+                                    <FalseNode Feature="FlashsingleBeauty"  Mode="flashSingleMode"/>
+                                </TrueNode>
+                                <FalseNode Exps="ZOOM > 120">
+                                    <!--TrueNode Feature="fullzoomAiRawNoFacePortrait" Mode="opticalzoom"/-->
+                                    <TrueNode  Feature="normalmode" Mode="single"/>
+                                    <FalseNode Exps="RAWHDR_AIRAW_MODE">
+                                        <TrueNode Feature="aiRawHdrpNoFacePortrait" Mode="rawhdr"/>
+                                        <FalseNode Feature="aiRawHdrpLiteNoFacePortrait" Mode="hdrplite"/>
+                                    </FalseNode>
+                                </FalseNode>
+                            </FalseNode>
+                        </FalseNode>
+                    </RootNode>
+                </SCENE_MODE>
+                <SCENE_MODE Value="Aperture">
+                    <RootNode Exps="CAPTURE_ESCAPE">
+                        <TrueNode  Feature="normalmode" Mode="single"/>
+                        <FalseNode Exps="DUAL_CAMERA_MODE">
+                            <TrueNode Exps="ZOOM > 120">
+                                <TrueNode Feature="fullzoomAiRawBokehMode"  Mode="opticalzoom"/>
+                                <FalseNode Exps="RAWHDR_AIRAW_MODE">
+                                    <TrueNode  Feature="aiRawHdrpBokehMode"  Mode="rawhdr"/>
+                                    <!--FalseNode Feature="aiRawHdrpLiteBokehMode" Mode="hdrplite"/-->
+                                    <FalseNode Feature="aiRawHdrpBokehMode" Mode="rawhdr"/>
+                                </FalseNode>
+                            </TrueNode>
+                            <FalseNode Exps="ZOOM > 120">
+                                <TrueNode Feature="bigApertureZoomNotBokeh"  Mode="opticalzoom"/>
+                                <FalseNode Exps="RAWHDR_AIRAW_MODE">
+                                    <TrueNode  Feature="bigAperturehdrpNotBokeh"  Mode="rawhdr"/>
+                                    <FalseNode Feature="bigApertureHdrpLiteNotBokeh" Mode="hdrplite"/>
+                                </FalseNode>
+                            </FalseNode>
+                        </FalseNode>
+                    </RootNode>
+                </SCENE_MODE>
+                <SCENE_MODE Value="MonoCapture">
+                    <RootNode Exps="CAPTURE_ESCAPE &amp;&amp; !BURST_MODE &amp;&amp; !WIDE_SCENE_MODE &amp;&amp; !TELE_SCENE_MODE">
+                        <TrueNode  Feature="normalmode" Mode="single"/>
+                        <FalseNode Exps="SPECIAL_CONDITION_RUN_CAP_SINGLE">
+                            <TrueNode  Feature="normalmode" Mode="single"/>
+                            <FalseNode Exps="ZOOM > 120">
+                                <TrueNode Exps="FLASH_ON_MODE">
+                                    <TrueNode  Feature="normalmode"  Mode="single"/>
+                                    <FalseNode Feature="fullzoomAiRawMode" Mode="opticalzoom"/>
+                                </TrueNode>
+                                <FalseNode Exps="WIDE_SCENE_MODE">
+                                    <TrueNode Exps="FLASH_ON_MODE">
+                                        <TrueNode  Feature="normalmode"  Mode="single"/>
+                                        <FalseNode Exps="WIDE_FOV_MODE">
+                                            <TrueNode Exps="RAW_HDR_MODE">
+                                                <TrueNode  Feature="rawhdr"  Mode="rawhdr"/>
+                                                <FalseNode Feature="hdrplite"  Mode="hdrplite"/>
+                                            </TrueNode>
+                                            <!--FalseNode  Feature="fullzoomnormalMode"  Mode="opticalzoom"/-->
+                                            <FalseNode  Feature="normalmode"  Mode="single"/>
+                                        </FalseNode>
+                                    </TrueNode>
+                                    <FalseNode  Exps="FLASH_ON_MODE">
+                                        <!--TrueNode  Feature="flashsingle"  Mode="flashSingleMode"/-->
+                                        <TrueNode  Feature="normalmode" Mode="single"/>
+                                        <FalseNode Exps="NIGHT_RAW_HDR_MODE">
+                                            <TrueNode  Exps="ENFORCE_TRA_ALGO">
+                                                <TrueNode  Feature="normalmode"  Mode="single"/>
+                                                <!--FalseNode  Feature="rawhdrAiRaw"  Mode="nrhdr"/-->
+                                                <FalseNode Feature="normalmode" Mode="single"/>
+                                            </TrueNode>
+                                            <FalseNode Exps="IS_RAW_HDR">
+                                                <TrueNode  Exps="ENFORCE_TRA_ALGO">
+                                                    <!--TrueNode  Feature="rearNormalModeRawhdr"  Mode="rawhdr"/-->
+                                                    <TrueNode  Feature="normalmode" Mode="single"/>
+                                                    <FalseNode  Feature="rawhdrAiRaw"  Mode="rawhdr"/>
+                                                </TrueNode>
+                                                <FalseNode   Feature="hdrpliteAiRaw"  Mode="hdrplite"/>
+                                            </FalseNode>
+                                        </FalseNode>
+                                    </FalseNode>
+                                </FalseNode>
+                            </FalseNode>
+                        </FalseNode>
+                    </RootNode>
+                </SCENE_MODE>
+                <SCENE_MODE Value="MonoAperture">
+                    <RootNode Exps="CAPTURE_ESCAPE">
+                        <TrueNode  Feature="normalmode" Mode="single"/>
+                        <FalseNode Exps="DUAL_CAMERA_MODE">
+                            <TrueNode Exps="ZOOM > 120">
+                                <!--TrueNode Feature="fullzoomAiRawBokehMode"  Mode="opticalzoom"/-->
+                                <TrueNode  Feature="normalmode" Mode="single"/>
+                                <FalseNode Exps="RAWHDR_AIRAW_MODE">
+                                    <!--TrueNode  Feature="aiRawHdrpBokehMode"  Mode="rawhdr"/-->
+                                    <!--FalseNode Feature="aiRawHdrpLiteBokehMode" Mode="hdrplite"/-->
+                                    <TrueNode  Feature="normalmode" Mode="single"/>
+                                    <FalseNode Feature="normalmode" Mode="single"/>
+                                </FalseNode>
+                            </TrueNode>
+                            <FalseNode Exps="ZOOM > 120">
+                                <!--TrueNode Feature="bigApertureZoomNotBokeh"  Mode="opticalzoom"/-->
+                                <TrueNode  Feature="normalmode" Mode="single"/>
+                                <FalseNode Exps="RAWHDR_AIRAW_MODE">
+                                    <!--TrueNode  Feature="bigAperturehdrpNotBokeh"  Mode="rawhdr"/-->
+                                    <!--FalseNode Feature="bigApertureHdrpLiteNotBokeh" Mode="hdrplite"/-->
+                                    <TrueNode  Feature="normalmode" Mode="single"/>
+                                    <FalseNode Feature="normalmode" Mode="single"/>
+                                </FalseNode>
+                            </FalseNode>
+                        </FalseNode>
+                    </RootNode>
+                </SCENE_MODE>
+                <SCENE_MODE Value="MonoPortrait">
+                    <RootNode Exps="CAPTURE_ESCAPE">
+                        <TrueNode  Feature="normalmode" Mode="single"/>
+                        <FalseNode Exps="PORTRAIT_MODE &amp;&amp; FACE_NUM > 0">
+                            <TrueNode Exps="ZOOM > 120">
+                                <!--TrueNode Feature="fullzoomAiRawPortrait" Mode="opticalzoom"/-->
+                                <TrueNode  Feature="normalmode" Mode="single"/>
+                                <FalseNode Exps="RAWHDR_AIRAW_MODE">
+                                    <!--TrueNode  Feature="aiRawHdrpPortrait" Mode="rawhdr"/-->
+                                    <!--FalseNode  Feature="aiRawHdrpLitePortrait" Mode="hdrplite"/-->
+                                    <TrueNode  Feature="normalmode" Mode="single"/>
+                                    <FalseNode Feature="normalmode" Mode="single"/>
+                                </FalseNode>
+                            </TrueNode>
+                            <FalseNode Exps="FLASH_ON_MODE">
+                                <TrueNode Exps="ZOOM > 120">
+                                    <!--TrueNode  Feature="NormalBeautyShot" Mode="single"/-->
+                                    <!--FalseNode Feature="FlashsingleBeauty"  Mode="flashSingleMode"/-->
+                                    <TrueNode  Feature="normalmode" Mode="single"/>
+                                    <FalseNode Feature="normalmode" Mode="single"/>
+                                </TrueNode>
+                                <FalseNode Exps="ZOOM > 120">
+                                    <!--TrueNode Feature="fullzoomAiRawNoFacePortrait" Mode="opticalzoom"/-->
+                                    <TrueNode  Feature="normalmode" Mode="single"/>
+                                    <FalseNode Exps="RAWHDR_AIRAW_MODE">
+                                        <!--TrueNode Feature="aiRawHdrpNoFacePortrait" Mode="rawhdr"/-->
+                                        <!--FalseNode Feature="aiRawHdrpLiteNoFacePortrait" Mode="hdrplite"/-->
+                                        <TrueNode  Feature="normalmode" Mode="single"/>
+                                        <FalseNode Feature="normalmode" Mode="single"/>
+                                    </FalseNode>
+                                </FalseNode>
+                            </FalseNode>
+                        </FalseNode>
+                    </RootNode>
+                </SCENE_MODE>
+                <SCENE_MODE Value="MonoProfessinal">
+                    <RootNode Exps="CAPTURE_ESCAPE &amp;&amp; !BURST_MODE &amp;&amp; !WIDE_SCENE_MODE &amp;&amp; !TELE_SCENE_MODE">
+                        <TrueNode  Feature="normalmode" Mode="single"/>
+                        <FalseNode Exps="SPECIAL_CONDITION_RUN_CAP_SINGLE">
+                            <TrueNode  Feature="normalmode" Mode="single"/>
+                            <FalseNode Exps="PRO_SAVE_RAW_MODE">
+                                <TrueNode  Feature="normalmode" Mode="single"/>
+                                <FalseNode Exps="REMOSAIC_FULLSIZE">
+                                    <TrueNode Exps="LUMA >= 80">
+                                        <!--TrueNode  Feature="rearRemosaicMode" Mode="single"/-->
+                                        <TrueNode  Feature="normalmode" Mode="single"/>
+                                        <FalseNode Feature="normalmode"    Mode="single"/>
+                                    </TrueNode>
+                                    <FalseNode Exps="PRO_EXPO >= 83333">
+                                        <TrueNode  Feature="normalmode" Mode="single"/>
+                                        <FalseNode Exps="FLASH_ON_MODE">
+                                            <TrueNode Feature="normalmode" Mode="single"/>
+                                            <FalseNode Exps="ZOOM > 120">
+                                                <!--TrueNode  Feature="fullzoomnormalMode"   Mode="opticalzoom"/-->
+                                                <TrueNode  Feature="normalmode" Mode="single"/>
+                                                <FalseNode Feature="normalmode" Mode="single"/>
+                                            </FalseNode>
+                                        </FalseNode>
+                                    </FalseNode>
+                                </FalseNode>
+                            </FalseNode>
+                        </FalseNode>
+                    </RootNode>
+                </SCENE_MODE>
+                <SCENE_MODE Value="UltraHighRes">
+                    <RootNode Exps="SPECIAL_CONDITION_RUN_CAP_SINGLE">
+                        <TrueNode  Feature="normalmode" Mode="single"/>
+                        <FalseNode Exps="LUMA >= 80">
+                            <!--TrueNode   Feature="rearRemosaicMode" Mode="single"/-->
+                            <TrueNode  Feature="normalmode" Mode="single"/>
+                            <FalseNode Feature="normalmode" Mode="single"/>
+                        </FalseNode>
+                    </RootNode>
+                </SCENE_MODE>
+                <SCENE_MODE Value="Hdr">
+                    <RootNode Exps="SPECIAL_CONDITION_RUN_CAP_SINGLE">
+                        <TrueNode  Feature="normalmode" Mode="single"/>
+                        <FalseNode  Exps="ZOOM &gt; 120">
+                            <TrueNode   Feature="fullzoomAiRawMode"  Mode="opticalzoom"/>
+                            <FalseNode  Exps="WIDE_SCENE_MODE">
+                                <TrueNode   Feature="rawhdr"  Mode="rawhdr"/>
+                                <FalseNode  Feature="rawhdrAiRaw"  Mode="rawhdr"/>
+                            </FalseNode>
+                        </FalseNode>
+                    </RootNode>
+                </SCENE_MODE>
+                <SCENE_MODE Value="Burst">
+                    <!--RootNode Feature="bestshotMode" Mode="burst"/-->
+                    <RootNode Feature="normalmode" Mode="single"/>
+                </SCENE_MODE>
+                <SCENE_MODE Value="NormalCapture">
+                    <RootNode Exps="CAPTURE_ESCAPE &amp;&amp; !BURST_MODE &amp;&amp; !WIDE_SCENE_MODE &amp;&amp; !TELE_SCENE_MODE">
+                        <TrueNode  Feature="normalmode" Mode="single"/>
+                        <FalseNode Exps="SPECIAL_CONDITION_RUN_CAP_SINGLE">
+                            <TrueNode  Feature="normalmode" Mode="single"/>
+                            <FalseNode Exps="ZOOM > 120">
+                                <TrueNode Exps="FLASH_ON_MODE">
+                                    <TrueNode  Feature="normalmode"  Mode="single"/>
+                                    <FalseNode Feature="fullzoomAiRawMode" Mode="opticalzoom"/>
+                                </TrueNode>
+                                <FalseNode Exps="WIDE_SCENE_MODE">
+                                    <TrueNode Exps="FLASH_ON_MODE">
+                                        <TrueNode  Feature="normalmode"  Mode="single"/>
+                                        <FalseNode Exps="WIDE_FOV_MODE">
+                                            <TrueNode Exps="RAW_HDR_MODE">
+                                                <TrueNode  Feature="rawhdr"  Mode="rawhdr"/>
+                                                <FalseNode Feature="hdrplite"  Mode="hdrplite"/>
+                                            </TrueNode>
+                                            <!--FalseNode  Feature="fullzoomnormalMode"  Mode="opticalzoom"/-->
+                                            <FalseNode  Feature="normalmode"  Mode="single"/>
+                                        </FalseNode>
+                                    </TrueNode>
+                                    <FalseNode  Exps="FLASH_ON_MODE">
+                                        <!--TrueNode  Feature="flashsingle"  Mode="flashSingleMode"/-->
+                                        <TrueNode  Feature="normalmode" Mode="single"/>
+                                        <FalseNode Exps="NIGHT_RAW_HDR_MODE">
+                                            <TrueNode  Exps="ENFORCE_TRA_ALGO">
+                                                <TrueNode  Feature="normalmode"  Mode="single"/>
+                                                <!--FalseNode  Feature="rawhdrAiRaw"  Mode="nrhdr"/-->
+                                                <FalseNode Feature="normalmode" Mode="single"/>
+                                            </TrueNode>
+                                            <FalseNode Exps="IS_RAW_HDR">
+                                                <TrueNode  Exps="ENFORCE_TRA_ALGO">
+                                                    <!--TrueNode  Feature="rearNormalModeRawhdr"  Mode="rawhdr"/-->
+                                                    <TrueNode  Feature="normalmode" Mode="single"/>
+                                                    <FalseNode  Feature="rawhdrAiRaw"  Mode="rawhdr"/>
+                                                </TrueNode>
+                                                <FalseNode   Feature="hdrpliteAiRaw"  Mode="hdrplite"/>
+                                            </FalseNode>
+                                        </FalseNode>
+                                    </FalseNode>
+                                </FalseNode>
+                            </FalseNode>
+                        </FalseNode>
+                    </RootNode>
+                </SCENE_MODE>
+            </BACK_CAMERA_MODE>
+        </BACK_GROUND_MODE>
+    </CAMERA_CAPTURE>
+</FEATURE_CONFIG>

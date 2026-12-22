@@ -1,0 +1,8 @@
+<Config>
+    <PLMN group="46000,46002,46007,46008,46004,46003,46005,46011,46001,46009">
+        <AreaSwitch>true</AreaSwitch>
+        <EndTubeSwitch>false</EndTubeSwitch>
+        <CityList>
+        </CityList>
+    </PLMN>
+</Config>

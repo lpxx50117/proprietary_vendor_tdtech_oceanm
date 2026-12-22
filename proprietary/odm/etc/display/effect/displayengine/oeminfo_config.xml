@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Config>
+    <Updated>20201221</Updated>
+    <Oeminfo>
+        <Enable>true</Enable>
+        <Interval>300</Interval>
+        <RetryCount>5</RetryCount>
+        <GmpEnable>true</GmpEnable>
+        <DegEnable>false</DegEnable>
+        <XccEnable>true</XccEnable>
+    </Oeminfo>
+</Config>

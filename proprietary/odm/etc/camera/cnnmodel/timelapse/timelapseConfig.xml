@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Config>
+    <defaultCapInterval>350</defaultCapInterval>
+    <algoTime>3000</algoTime>
+    <algoTime4K>3800</algoTime4K>
+    <minProcessTime>2000</minProcessTime>
+    <hdrProcessTime>8650</hdrProcessTime>
+</Config>

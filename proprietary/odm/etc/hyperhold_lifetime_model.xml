@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<swap>
+    <swapEnable>True</swapEnable>
+	<pnm name="unknown">
+			<mu0>0.06287290972528499</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.014361188</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>0.0010312186429653875</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>40</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="HN8T05BZGKX015"> <!-- hynix 128 -->
+			<mu0>0.06287290972528499</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.014361188</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>0.0010312186429653875</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>20</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="HN8T15BZGKX016"> <!-- hynix 256 -->
+			<mu0>0.06287290972528499</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.014361188</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>0.0010312186429653875</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>40</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="HN8T25BZGKX017"> <!-- hynix 512 -->
+			<mu0>0.006508318288560468</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.000925298</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>4.280879707762814e-06</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>80</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="KLUDG4UHDB-B2E1"> <!-- samsung 128 -->
+			<mu0>0.06287290972528499</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.014361188</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>0.0010312186429653875</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>20</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="KLUEG8UHDB-C2E1"> <!-- samsung 256 -->
+			<mu0>0.06287290972528499</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.014361188</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>0.0010312186429653875</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>40</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="KLUFG8RHDA-B2E1"> <!-- samsung 512 -->
+			<mu0>0.006508318288560468</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.000925298</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>4.280879707762814e-06</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>80</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="THGJFAT0T44BAILB"> <!-- kioxia 128 THGJFAT0T44BAIL -->
+			<mu0>0.03567643223357629</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.010839342</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>0.0005874566749756342</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>20</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="THGJFAT1T84BAIR"> <!-- kioxia 256 -->
+			<mu0>0.06287290972528499</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.014361188</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>0.0010312186429653875</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>20</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="THGJFAT2T84BAIR"> <!-- kioxia 512 -->
+			<mu0>0.006508318288560468</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.000925298</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>4.280879707762814e-06</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>80</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="THR925GFCV100TDD"> <!-- kioxia 128 THOR925GFCV100TDD -->
+			<mu0>0.03567643223357629</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.010839342</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>0.0005874566749756342</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>20</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="THOR925GFCV100TEE"> <!-- kioxia 256 -->
+			<mu0>0.06287290972528499</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.014361188</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>0.0010312186429653875</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>40</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="THOR920GFCV100TFF"> <!-- kioxia 512 -->
+			<mu0>0.006508318288560468</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.000925298</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>4.280879707762814e-06</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>80</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="THOR925GFCV100TEF"> <!-- kioxia 512 -->
+			<mu0>0.006508318288560468</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.000925298</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>4.280879707762814e-06</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>80</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="THR925GFCV100HAE"> <!-- hynix 256 THOR925GFCV100HAE -->
+			<mu0>0.06287290972528499</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.014361188</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>0.0010312186429653875</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>40</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="THR925GFCV100HAF"> <!-- hynix 512 THOR925GFCV100HAF-->
+			<mu0>0.006508318288560468</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.000925298</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>4.280879707762814e-06</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>80</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="THR925GFCV100MCE"> <!-- micron 256 -->
+			<mu0>0.06287290972528499</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.014361188</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>0.0010312186429653875</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>40</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+		<pnm name="THR925GFCV100MCF"> <!-- micron 512 -->
+			<mu0>0.006508318288560468</mu0> <!-- parameter of a priori distribution -->
+                        <sigma0>0.000925298</sigma0> <!-- parameter of a priori distribution -->
+			<c>2.35</c> <!-- how much we overstate estimation of VE, fraction of sigma for user's distribution -->
+			<d>4.280879707762814e-06</d> <!-- dispersion of measurements V_ce_dyn for each concrete user. determine how fast we come to user’s measurements from initial value of V_ce -->
+			<ceMax>3000</ceMax> <!-- Maximum CE value -->
+			<ceMax_reserve>5</ceMax_reserve> <!-- % of reserve for ceMAX in calculations -->
+			<alpha>0</alpha> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<beta>1</beta> <!-- Fraction of AVE_CE_A to generalize calculation of CE as alpha * AVE_CE_A + beta * AVE_CE_B -->
+			<initial_period>8</initial_period> <!-- Initial period in days to predict user IO -->
+			<default_io>35</default_io> <!-- User's daily io for initial period and for period min_days_for_average after initial period -->
+			<min_days_for_average>7</min_days_for_average> <!-- Minimum number of days for EMA of daily io to predict daily io -->
+			<max_days_for_average>120</max_days_for_average> <!-- Maximum number of days for EMA of daily io to predict daily io -->
+			<max_additional_io>80</max_additional_io> <!-- Maximum amount of swap on nand device -->
+			<min_delta_ce>2</min_delta_ce> <!-- minimum CE diff between to records for calculation -->
+			<min_delta_hostw>1</min_delta_hostw> <!-- minimum HOSTW diff between to records for calculation -->
+		</pnm>
+</swap>

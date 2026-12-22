@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AEConfig>
+    <!--The adjusted hdrValue is (AdjustValue*hdrValue)>>8 -->
+    <HdrCompAjust>
+        <hdrType0_underExposureAdjust>280</hdrType0_underExposureAdjust>  <!-- Thre 2000-->
+        <hdrType0_overExposureAdjust>256</hdrType0_overExposureAdjust>   <!-- Thre -1700 -->
+        <hdrType1_underExposureAdjust>50</hdrType1_underExposureAdjust>  <!-- Thre 2000 -->
+        <hdrType1_overExposureAdjust>120</hdrType1_overExposureAdjust>   <!-- Thre -1700 -->
+        <hdrType2_underExposureAdjust>160</hdrType2_underExposureAdjust>  <!-- Thre 2000 -->
+        <hdrType2_overExposureAdjust>205</hdrType2_overExposureAdjust>   <!-- Thre -1000 -->
+        <hdrType3_underExposureAdjust>160</hdrType3_underExposureAdjust>  <!-- Thre 2000 -->
+        <hdrType3_overExposureAdjust>120</hdrType3_overExposureAdjust>   <!-- Thre -1700 -->
+        <hdrType5_underExposureAdjust>256</hdrType5_underExposureAdjust>  <!-- Thre 800 -->
+        <hdrType5_overExposureAdjust>256</hdrType5_overExposureAdjust>   <!-- Thre -1330 -->
+
+        <hdr_NIGHT_underExpoAdj>256</hdr_NIGHT_underExpoAdj>    <!-- Thre 800 -->
+        <hdr_NIGHT_overExpoAdj>256</hdr_NIGHT_overExpoAdj>        <!-- Thre -1330 -->
+        <hdr_STAGE_underExpoAdj>256</hdr_STAGE_underExpoAdj>    <!-- Thre 800 -->
+        <hdr_STAGE_overExpoAdj>256</hdr_STAGE_overExpoAdj>        <!-- Thre -1330 -->
+        <hdr_SUNSET_underExpoAdj>170</hdr_SUNSET_underExpoAdj>      <!-- Thre 1500 -->
+        <hdr_SUNSET_overExpoAdj>256</hdr_SUNSET_overExpoAdj>    <!-- Thre -1500 -->
+    </HdrCompAjust>
+
+    <HDRPControl>
+        <HDRPCloseTag>2</HDRPCloseTag>  <!--1:ALL IN, 2:FLAG IN, 0:Close -->
+        <HDRPEnterFlag>1006</HDRPEnterFlag>
+        <HdrpUseManualAE>2</HdrpUseManualAE> <!--1:Manual AE, 2:Manual AE+Long Expo Manual AE -->
+        <AIRAWCloseTag>8</AIRAWCloseTag> <!--001:zoom,010:wide,100:1x-->
+ </HDRPControl>
+
+    <RHDRControl>
+        <RHDRtarget>200</RHDRtarget>
+        <RHDRyuvOverRatioWeight>128</RHDRyuvOverRatioWeight>  <!-- range[0, 256] -->
+        <RHDRYuvRawOverTh1>10</RHDRYuvRawOverTh1>  <!-- range[0, 256] -->
+        <RHDRYuvRawOverTh2>100</RHDRYuvRawOverTh2>  <!-- range[0, 256] -->
+        <RHDRUnderRatioTH>80</RHDRUnderRatioTH>  <!-- range[0, 1000] -->
+        <RHDRUnderRatioTH1>150</RHDRUnderRatioTH1>   <!-- range[0, 1000] -->
+        <RHDRHighLightLvTH>1000</RHDRHighLightLvTH>   <!-- iso * T * 1000 -->
+        <RHDRHighLightLvTH1>3000</RHDRHighLightLvTH1>
+        <RHDRlongExpoMax>20000</RHDRlongExpoMax>
+        <BandingCheckTag>1</BandingCheckTag>
+        <BandingLuma1>20</BandingLuma1>
+        <BandingLuma2>30</BandingLuma2>
+        <BandingRowDepth1>5</BandingRowDepth1>
+        <BandingRowDepth2>10</BandingRowDepth2>
+        <RHDRLvZone1>100</RHDRLvZone1>  <!-- iso * T * 1000 -->
+        <RHDRLvZone2>800</RHDRLvZone2>
+        <RHDRLvZone3>5000</RHDRLvZone3>
+        <RHDRLvZone4>12000</RHDRLvZone4>
+        <RHDRLvZone5>25000</RHDRLvZone5>
+        <RHDRLvTargetShift1>15</RHDRLvTargetShift1>
+        <RHDRLvTargetShift2>15</RHDRLvTargetShift2>
+        <RHDRLvTargetShift3>10</RHDRLvTargetShift3>
+        <RHDRLvTargetShift4>-15</RHDRLvTargetShift4>
+        <RHDRLvTargetShift5>-35</RHDRLvTargetShift5>
+        <RHDRLvDarkRatioTh1>35</RHDRLvDarkRatioTh1>  <!-- range [0, 1000] -->
+        <RHDRLvDarkRatioTh2>35</RHDRLvDarkRatioTh2>
+        <RHDRLvDarkRatioTh3>35</RHDRLvDarkRatioTh3>
+        <RHDRLvDarkRatioTh4>40</RHDRLvDarkRatioTh4>
+        <RHDRLvDarkRatioTh5>50</RHDRLvDarkRatioTh5>
+        <RHDRLvDarkLumaTh1>2</RHDRLvDarkLumaTh1>  <!-- range [0, 1024] -->
+        <RHDRLvDarkLumaTh2>2</RHDRLvDarkLumaTh2>
+        <RHDRLvDarkLumaTh3>3</RHDRLvDarkLumaTh3>
+        <RHDRLvDarkLumaTh4>2</RHDRLvDarkLumaTh4>
+        <RHDRLvDarkLumaTh5>2</RHDRLvDarkLumaTh5>
+        <RHDROverRatioTh1>10</RHDROverRatioTh1>  <!-- range [1, 1000] -->
+        <RHDROverRatioTh2>25</RHDROverRatioTh2>
+        <RHDROverRatioTh3>50</RHDROverRatioTh3>
+        <RHDROverRatioTh4>100</RHDROverRatioTh4>
+        <RHDROverRatioTh5>180</RHDROverRatioTh5>
+        <RHDROverTargetAdjust1>-40</RHDROverTargetAdjust1>
+        <RHDROverTargetAdjust2>-75</RHDROverTargetAdjust2>
+        <RHDROverTargetAdjust3>-90</RHDROverTargetAdjust3>
+        <RHDROverTargetAdjust4>-95</RHDROverTargetAdjust4>
+        <RHDROverTargetAdjust5>-100</RHDROverTargetAdjust5>
+        <RHDRFaceOverTargetAdjust1>-30</RHDRFaceOverTargetAdjust1>
+        <RHDRFaceOverTargetAdjust2>-65</RHDRFaceOverTargetAdjust2>
+        <RHDRFaceOverTargetAdjust3>-95</RHDRFaceOverTargetAdjust3>
+        <RHDRFaceOverTargetAdjust4>-120</RHDRFaceOverTargetAdjust4>
+        <RHDRFaceOverTargetAdjust5>-130</RHDRFaceOverTargetAdjust5>
+        <RHDRFaceMeanTH1>10</RHDRFaceMeanTH1>
+        <RHDRFaceMeanTH2>20</RHDRFaceMeanTH2>
+        <RHDRFaceMeanTH3>40</RHDRFaceMeanTH3>
+        <RHDRFaceMeanTH4>65</RHDRFaceMeanTH4>
+        <RHDRFaceMeanTH5>95</RHDRFaceMeanTH5>
+        <RHDRFaceMeanTH6>130</RHDRFaceMeanTH6>
+        <RHDRFaceEvLmt1>-700</RHDRFaceEvLmt1>
+        <RHDRFaceEvLmt2>-1000</RHDRFaceEvLmt2>
+        <RHDRFaceEvLmt3>-1350</RHDRFaceEvLmt3>
+        <RHDRFaceEvLmt4>-1800</RHDRFaceEvLmt4>
+        <RHDRFaceEvLmt5>-2100</RHDRFaceEvLmt5>
+        <RHDRFaceEvLmt6>-2200</RHDRFaceEvLmt6>
+
+        <HlrType>2</HlrType>
+        <HlrLv>1850</HlrLv>
+        <HlrOverRatioTH>0</HlrOverRatioTH>
+        <RHDRshortExpoEV1>-2000</RHDRshortExpoEV1>
+        <RHDRshortExpoEV1New>-4000</RHDRshortExpoEV1New>
+        <RHDRlongExpoEV1>4000</RHDRlongExpoEV1>
+        <RHDRextraLongExpoEV1>3000</RHDRextraLongExpoEV1>
+
+        <aeLVStrongTh>10</aeLVStrongTh>
+        <aeLVMediumTh>25</aeLVMediumTh>
+        <lowLightRatio>100</lowLightRatio>
+        <isOpenExtraLong>1</isOpenExtraLong>
+		<isOpenFovPreview>1</isOpenFovPreview>
+
+        <RHDRISOTable50HZ0>50</RHDRISOTable50HZ0>
+        <RHDRISOTable50HZ1>200</RHDRISOTable50HZ1>
+        <RHDRISOTable50HZ2>400</RHDRISOTable50HZ2>
+        <RHDRISOTable50HZ3>600</RHDRISOTable50HZ3>
+        <RHDRISOTable50HZ4>800</RHDRISOTable50HZ4>
+        <RHDRISOTable50HZ5>1600</RHDRISOTable50HZ5>
+        <RHDRISOTable50HZ6>3200</RHDRISOTable50HZ6>
+        <RHDRISOTable50HZ7>4000</RHDRISOTable50HZ7>
+        <RHDRISOTable50HZNew0>50</RHDRISOTable50HZNew0>
+        <RHDRISOTable50HZNew1>200</RHDRISOTable50HZNew1>
+        <RHDRISOTable50HZNew2>400</RHDRISOTable50HZNew2>
+        <RHDRISOTable50HZNew3>600</RHDRISOTable50HZNew3>
+        <RHDRISOTable50HZNew4>800</RHDRISOTable50HZNew4>
+        <RHDRISOTable50HZNew5>1600</RHDRISOTable50HZNew5>
+        <RHDRISOTable50HZNew6>2500</RHDRISOTable50HZNew6>
+        <RHDRISOTable50HZNew7>3200</RHDRISOTable50HZNew7>
+
+        <RHDRExpoTable50HZ0>10000</RHDRExpoTable50HZ0>
+        <RHDRExpoTable50HZ1>20000</RHDRExpoTable50HZ1>
+        <RHDRExpoTable50HZ2>30000</RHDRExpoTable50HZ2>
+        <RHDRExpoTable50HZ3>40000</RHDRExpoTable50HZ3>
+        <RHDRExpoTable50HZ4>50000</RHDRExpoTable50HZ4>
+        <RHDRExpoTable50HZ5>60000</RHDRExpoTable50HZ5>
+        <RHDRExpoTable50HZ6>80000</RHDRExpoTable50HZ6>
+        <RHDRExpoTable50HZ7>100000</RHDRExpoTable50HZ7>
+        <RHDRExpoTable50HZNew0>10000</RHDRExpoTable50HZNew0>
+        <RHDRExpoTable50HZNew1>20000</RHDRExpoTable50HZNew1>
+        <RHDRExpoTable50HZNew2>30000</RHDRExpoTable50HZNew2>
+        <RHDRExpoTable50HZNew3>50000</RHDRExpoTable50HZNew3>
+        <RHDRExpoTable50HZNew4>125000</RHDRExpoTable50HZNew4>
+        <RHDRExpoTable50HZNew5>160000</RHDRExpoTable50HZNew5>
+        <RHDRExpoTable50HZNew6>200000</RHDRExpoTable50HZNew6>
+        <RHDRExpoTable50HZNew7>250000</RHDRExpoTable50HZNew7>
+
+        <RHDRISOTable60HZ0>50  </RHDRISOTable60HZ0>
+        <RHDRISOTable60HZ1>200 </RHDRISOTable60HZ1>
+        <RHDRISOTable60HZ2>400 </RHDRISOTable60HZ2>
+        <RHDRISOTable60HZ3>600</RHDRISOTable60HZ3>
+        <RHDRISOTable60HZ4>800</RHDRISOTable60HZ4>
+        <RHDRISOTable60HZ5>1600</RHDRISOTable60HZ5>
+        <RHDRISOTable60HZ6>3200</RHDRISOTable60HZ6>
+        <RHDRISOTable60HZ7>4000</RHDRISOTable60HZ7>
+        <RHDRISOTable60HZNew0>50</RHDRISOTable60HZNew0>
+        <RHDRISOTable60HZNew1>200</RHDRISOTable60HZNew1>
+        <RHDRISOTable60HZNew2>400</RHDRISOTable60HZNew2>
+        <RHDRISOTable60HZNew3>600</RHDRISOTable60HZNew3>
+        <RHDRISOTable60HZNew4>800</RHDRISOTable60HZNew4>
+        <RHDRISOTable60HZNew5>1600</RHDRISOTable60HZNew5>
+        <RHDRISOTable60HZNew6>2500</RHDRISOTable60HZNew6>
+        <RHDRISOTable60HZNew7>3200</RHDRISOTable60HZNew7>
+
+        <RHDRExpoTable60HZ0>8333 </RHDRExpoTable60HZ0>
+        <RHDRExpoTable60HZ1>16667</RHDRExpoTable60HZ1>
+        <RHDRExpoTable60HZ2>25000</RHDRExpoTable60HZ2>
+        <RHDRExpoTable60HZ3>33333</RHDRExpoTable60HZ3>
+        <RHDRExpoTable60HZ4>41667</RHDRExpoTable60HZ4>
+        <RHDRExpoTable60HZ5>50000</RHDRExpoTable60HZ5>
+        <RHDRExpoTable60HZ6>66667</RHDRExpoTable60HZ6>
+        <RHDRExpoTable60HZ7>100000</RHDRExpoTable60HZ7>
+        <RHDRExpoTable60HZNew0>8333 </RHDRExpoTable60HZNew0>
+        <RHDRExpoTable60HZNew1>16667</RHDRExpoTable60HZNew1>
+        <RHDRExpoTable60HZNew2>25000</RHDRExpoTable60HZNew2>
+        <RHDRExpoTable60HZNew3>41667</RHDRExpoTable60HZNew3>
+        <RHDRExpoTable60HZNew4>104167</RHDRExpoTable60HZNew4>
+        <RHDRExpoTable60HZNew5>133333</RHDRExpoTable60HZNew5>
+        <RHDRExpoTable60HZNew6>200000</RHDRExpoTable60HZNew6>
+        <RHDRExpoTable60HZNew7>250000</RHDRExpoTable60HZNew7>
+
+        <RHDRISOTable50HZExtraLong> 50      50      100     200     400     800     1600    3200    3200    </RHDRISOTable50HZExtraLong>
+        <RHDRExpoTable50HZExtraLong>10000   500000  500000  500000  500000  500000  500000  500000  850000  </RHDRExpoTable50HZExtraLong>
+        <RHDRISOTable60HZExtraLong> 50      50      100     200     400     800     1600    3200    3200    </RHDRISOTable60HZExtraLong>
+        <RHDRExpoTable60HZExtraLong>8333    500000  500000  500000  500000  500000  500000  500000  850000  </RHDRExpoTable60HZExtraLong>
+
+        <RHDROverExpoScaleLong>  0    5   10   50  200  400 </RHDROverExpoScaleLong>
+        <RHDRUnderExpoScaleLong> 0    3   10   50  200  400 </RHDRUnderExpoScaleLong>
+        <RHDROverExpoScaleShort> 0    2   10   35  100  300 </RHDROverExpoScaleShort>
+        <RHDRUnderExpoScaleShort>0    10  25   50  120  300 </RHDRUnderExpoScaleShort>
+
+        <RHDRlongExpoEvTab0> 300  200  100  100  100  100  </RHDRlongExpoEvTab0>
+        <RHDRlongExpoEvTab1> 1200 1100 1100 1000 1000 1000 </RHDRlongExpoEvTab1>
+        <RHDRlongExpoEvTab2> 3600 3300 3100 2800 2400 2000 </RHDRlongExpoEvTab2>
+        <RHDRlongExpoEvTab3> 3800 3400 3200 2900 2500 2200 </RHDRlongExpoEvTab3>
+        <RHDRlongExpoEvTab4> 4000 3600 3300 3000 2800 2500 </RHDRlongExpoEvTab4>
+        <RHDRlongExpoEvTab5> 4000 3800 3700 3600 3500 3400 </RHDRlongExpoEvTab5>
+
+        <RHDRshortExpoEvTab0>1000 1400 1800 2000 2200 2500 </RHDRshortExpoEvTab0>
+        <RHDRshortExpoEvTab1>1200 1600 2000 2200 2400 2700 </RHDRshortExpoEvTab1>
+        <RHDRshortExpoEvTab2>2000 2400 2800 3000 3200 3400 </RHDRshortExpoEvTab2>
+        <RHDRshortExpoEvTab3>2400 2800 3100 3300 3700 3800 </RHDRshortExpoEvTab3>
+        <RHDRshortExpoEvTab4>3000 3300 3500 3700 3800 3900 </RHDRshortExpoEvTab4>
+        <RHDRshortExpoEvTab5>3300 3500 3700 3800 3900 4000 </RHDRshortExpoEvTab5>
+    </RHDRControl>
+
+    <UltraISO_RHDR>
+        <UltraISOCloseTag>2</UltraISOCloseTag>
+        <UltraISOEnterISO>6400</UltraISOEnterISO>
+        <UltraISOEnterLV>-13</UltraISOEnterLV>
+        <UltraISOEnterLVDelta>2</UltraISOEnterLVDelta>
+        <UltraISOEnterFPS>17</UltraISOEnterFPS>
+        <UltraISOEnterLumaRatio>70</UltraISOEnterLumaRatio>
+
+        <UltraISOEnterLv1luma>85</UltraISOEnterLv1luma>
+        <UltraISOEnterLv1lumaDelta>10</UltraISOEnterLv1lumaDelta>
+        <EllipLv1LumaRatio>1</EllipLv1LumaRatio>
+        <UltraISOLv1SendISO>12800</UltraISOLv1SendISO>
+        <UltraISOLv1SendExpo>125000</UltraISOLv1SendExpo>
+        <UltraISOLv1SendExpoTripod>250000</UltraISOLv1SendExpoTripod>
+
+        <UltraISOEnterHighRatioLuma>100</UltraISOEnterHighRatioLuma>
+        <UltraISOEnterHighRatio>95</UltraISOEnterHighRatio>
+
+        <EllipLv2LumaRatio>2</EllipLv2LumaRatio>
+        <UltraISOLv2SendISO>12800</UltraISOLv2SendISO>
+        <UltraISOLv2SendExpo>125000</UltraISOLv2SendExpo>
+        <UltraISOLv2SendExpoTripod>250000</UltraISOLv2SendExpoTripod>
+
+        <EllipLv3LumaRatio>4</EllipLv3LumaRatio>
+        <UltraISOLv3SendISO>12800</UltraISOLv3SendISO>
+        <UltraISOLv3SendExpo>250000</UltraISOLv3SendExpo>
+        <UltraISOLv3SendExpoTripod>500000</UltraISOLv3SendExpoTripod>
+
+        <EllipLv4LumaRatio>8</EllipLv4LumaRatio>
+        <UltraISOLv4SendISO>25600</UltraISOLv4SendISO>
+        <UltraISOLv4SendExpo>250000</UltraISOLv4SendExpo>
+        <UltraISOLv4SendExpoTripod>500000</UltraISOLv4SendExpoTripod>
+
+        <EllipLv5LumaRatio>16</EllipLv5LumaRatio>
+        <UltraISOLv5SendISO>40000</UltraISOLv5SendISO>
+        <UltraISOLv5SendExpo>500000</UltraISOLv5SendExpo>
+        <UltraISOLv5SendExpoTripod>850000</UltraISOLv5SendExpoTripod>
+
+        <EllipLv6LumaRatio>32</EllipLv6LumaRatio>
+        <UltraISOLv6SendISO>40000</UltraISOLv6SendISO>
+        <UltraISOLv6SendExpo>500000</UltraISOLv6SendExpo>
+        <UltraISOLv6SendExpoTripod>850000</UltraISOLv6SendExpoTripod>
+
+        <UltraISOSendExpoMax>850000</UltraISOSendExpoMax>
+        <TripodGyroAbsTh>300</TripodGyroAbsTh>   <!-- (int)(1000*float_value) -->
+        <TripodGyroAbsThDelta>100</TripodGyroAbsThDelta>
+    </UltraISO_RHDR>
+
+</AEConfig>
+<!--fileLength 12065, If add parameters, please adjust the fileLength,2018/02/24-->

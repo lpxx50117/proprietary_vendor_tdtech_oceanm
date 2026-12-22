@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gnss_config>
+  <config_hignss>
+    <enable_modem2 value="true" />
+  </config_hignss>
+</gnss_config>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FEATURE_CONFIG>
+    <VIDEO_MODE>
+        <MOVIE_VIDEO_MODE        Feature="MovieVideo"       Mode="single"/>
+        <BEAUTY_VIDEO_MODE       Feature="BeautyVideo"      Mode="single"/>
+        <HIGHQUALITY_VIDEO_MODE  Feature="HighQualityVideo" Mode="single"/>
+        <SCENE_MODE Value="ApertureVideo"      Feature="ApertureVideo" Mode="single"/>
+        <SCENE_MODE Value="ProfessionalVideo"  Feature="ProfessionalVideo" Mode="single"/>
+        <SCENE_MODE Value="SlowMo"             Feature="SlowMotion" Mode="single"/>
+        <SCENE_MODE Value="DualVideo"          Feature="DualVideo" Mode="single"/>
+        <SCENE_MODE Value="NormalVideo"        Feature="NormalVideo" Mode="single"/>
+        <SCENE_MODE Value="TimeLapse">
+            <RootNode Exps="TIMELAPSE_MODE">
+                <TrueNode Exps="TIMELAPSE_RAW_HDR_MODE">
+                    <TrueNode  Feature="rearNormalModeRawhdr" Mode="rawhdr"/>
+                    <FalseNode Feature="normalmode" Mode="single"/>
+                </TrueNode>
+                <FalseNode Feature="normalmode" Mode="single"/>
+            </RootNode>
+        </SCENE_MODE>
+    </VIDEO_MODE>
+    <CAMERA_CAPTURE>
+        <FORE_GROUND_MODE>
+            <SUPER_CAMERA_NIGHT>
+                <RootNode Feature="normalmode" Mode="single"/>
+            </SUPER_CAMERA_NIGHT>
+            <LIGHT_PAINTING>
+                <RootNode Feature="normalmode" Mode="single"/>
+            </LIGHT_PAINTING>
+        </FORE_GROUND_MODE>
+        <BACK_GROUND_MODE>
+            <FRONT_CAMERA_MODE>
+                <SCENE_MODE Value="Portrait">
+                    <RootNode Feature="normalmode" Mode="single"/>
+                </SCENE_MODE>
+                <SCENE_MODE Value="NightShot">
+                    <RootNode Feature="normalmode" Mode="single"/>
+                </SCENE_MODE>
+                <SCENE_MODE Value="NormalCapture">
+                    <RootNode Feature="normalmode" Mode="single"/>
+                </SCENE_MODE>
+            </FRONT_CAMERA_MODE>
+            <BACK_CAMERA_MODE>
+                <SCENE_MODE Value="Professional">
+                    <RootNode Feature="normalmode" Mode="single"/>
+                </SCENE_MODE>
+                <SCENE_MODE Value="Portrait">
+                    <RootNode Feature="normalmode" Mode="single"/>
+                </SCENE_MODE>
+                <SCENE_MODE Value="Aperture">
+                    <RootNode Feature="normalmode" Mode="single"/>
+                </SCENE_MODE>
+                <SCENE_MODE Value="MonoCapture">
+                    <RootNode Feature="normalmode" Mode="single"/>
+                </SCENE_MODE>
+                <SCENE_MODE Value="MonoAperture">
+                    <RootNode Feature="normalmode" Mode="single"/>
+                </SCENE_MODE>
+                <SCENE_MODE Value="MonoPortrait">
+                    <RootNode Feature="normalmode" Mode="single"/>
+                </SCENE_MODE>
+                <SCENE_MODE Value="MonoProfessinal">
+                    <RootNode Feature="normalmode" Mode="single"/>
+                </SCENE_MODE>
+                <SCENE_MODE Value="UltraHighRes">
+                    <RootNode Feature="normalmode" Mode="single"/>
+                </SCENE_MODE>
+                <SCENE_MODE Value="Hdr">
+                    <RootNode Feature="normalmode" Mode="single"/>
+                </SCENE_MODE>
+                <SCENE_MODE Value="Burst">
+                    <RootNode Feature="bestshotMode" Mode="burst"/>
+                </SCENE_MODE>
+                <SCENE_MODE Value="NormalCapture">
+                    <RootNode Feature="normalmode" Mode="single"/>
+                </SCENE_MODE>
+            </BACK_CAMERA_MODE>
+        </BACK_GROUND_MODE>
+    </CAMERA_CAPTURE>
+</FEATURE_CONFIG>

@@ -1,0 +1,11 @@
+<DisplayEngineConfig>
+	<id>23</id>
+	<updated>2017-06-16</updated>
+	<feature name="AMOLEDDIMMING">
+		<mode name="MODE_AMOLED">
+			<param name="EnableCloseDCinLowBrightness">1</param>
+			<param name="BrightnessLeveltoCloseDC">160</param>
+		</mode>
+	</feature>
+</DisplayEngineConfig>
+

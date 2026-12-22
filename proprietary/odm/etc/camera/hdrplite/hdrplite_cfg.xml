@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Config>
+	<Attrib name="ISOgain" value="128"/>
+	<Attrib name="InFrmNum" value="6"/>
+	<Attrib name="InFrmNumDark" value="6"/>
+	<Attrib name="enableFeCrop" value="1"/>
+</Config>

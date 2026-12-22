@@ -1,0 +1,43 @@
+<!-- OceanM odm VINTF: stock minus SecureElement (first-enable NFC without SE storm).
+     Source for Soong prebuilt odm_manifest.xml — do NOT PRODUCT_COPY_FILES this.
+     Canonical copy also at device/tdtech/oceanm/odm/vintf/manifest.xml. -->
+<manifest version="1.0" type="device">
+    <hal format="hidl">
+        <name>vendor.huawei.hardware.nxpnfc</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>INxpNfc</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl">
+        <name>android.hardware.nfc</name>
+        <transport>hwbinder</transport>
+        <version>1.2</version>
+        <interface>
+            <name>INfc</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@1.2::INfc/default</fqname>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.huawei.hardware.nfc</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IHWNfc</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@1.0::IHWNfc/default</fqname>
+    </hal>
+    <hal format="hidl" override="true">
+        <name>vendor.huawei.hardware.hyperhold</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IPersistingData</name>
+            <instance>hyperhold_hal</instance>
+        </interface>
+    </hal>
+</manifest>

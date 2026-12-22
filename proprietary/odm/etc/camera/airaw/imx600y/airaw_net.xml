@@ -1,0 +1,2014 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Config>
+    <NET>
+        <LfnetBypassFlag>
+            <HDRP>1</HDRP>
+            <HDRPLITE>1</HDRPLITE>
+            <MAIN_ELLIP>1</MAIN_ELLIP>
+            <QUADRA>1</QUADRA>
+            <TELE_MODE>
+                <TELE0>0</TELE0>
+                <TELE1>0</TELE1>
+            </TELE_MODE> <!--elsa tele-->  
+            <WIDE>0</WIDE>
+            <FORE>0</FORE>
+            <FOV_MAIN>1</FOV_MAIN><!--fov mian-->
+            <FOV_SUB>1</FOV_SUB><!--fov sub-->
+            <QUADRA_HIGHRES>1</QUADRA_HIGHRES><!--ultraHight mode quad always bypass lfnet-->
+            <WIDE_BAYER>0</WIDE_BAYER><!--edin wide-->
+        </LfnetBypassFlag>
+        <TeleModeSelect>
+            <TELE0>
+                <!--cameraId 4-->
+                <ISO_THRESH>500</ISO_THRESH>
+                <TELE_2X_NET_ZOOM_THRESH>101.0</TELE_2X_NET_ZOOM_THRESH>
+                <TELE_2X_NET_ZOOM_RATIO>1.0</TELE_2X_NET_ZOOM_RATIO>
+            </TELE0>
+            <TELE1>
+                <!--cameraId 6-->
+                <ISO_THRESH>500</ISO_THRESH>
+                <TELE_2X_NET_ZOOM_THRESH>20.0</TELE_2X_NET_ZOOM_THRESH>
+                <TELE_2X_NET_ZOOM_RATIO>2.0</TELE_2X_NET_ZOOM_RATIO>
+            </TELE1>
+        </TeleModeSelect>
+
+        <MEF>
+            <EXPOSURE_CORRECT>
+                <rangeValid>0.3 0.9</rangeValid>
+                <thGainDiff>0.5 2.0</thGainDiff>
+            </EXPOSURE_CORRECT>
+        </MEF>
+
+        <NOISE_PROFILE>    <!--calibration-->
+            <QUADRA_MODE>
+                <K_A>0.00084564</K_A>
+                <K_B>0.01361611</K_B>
+                <B_A>0.00000209</B_A>
+                <B_B>-0.00043730</B_B>
+                <B_C>0.11616583</B_C>
+                <BL>16.0</BL>
+            </QUADRA_MODE>
+            <TELE_MODE>
+                <TELE0>
+                    <!--          iso0  iso1   -->
+                    <ISO_SECTION> 160  6400</ISO_SECTION>
+                    <iso0>
+                        <K_A>0.00091695</K_A>
+                        <K_B>-0.00342174</K_B>
+                        <B_A>0.00000259</B_A>
+                        <B_B>0.00031043</B_B>
+                        <B_C>0.04546539</B_C>
+                        <BL>16.0</BL>
+                    </iso0>
+                    <iso1>
+                        <K_A>0.00091695</K_A>
+                        <K_B>-0.00342174</K_B>
+                        <B_A>0.00000259</B_A>
+                        <B_B>0.00031043</B_B>
+                        <B_C>0.04546539</B_C>
+                        <BL>16.0</BL>
+                    </iso1>
+                </TELE0>
+                <TELE1>
+                    <!--          iso0  iso1   -->
+                    <ISO_SECTION> 160  6400</ISO_SECTION>
+                    <iso0>
+                        <K_A>0.00064975</K_A>
+                        <K_B>0.00430181</K_B>
+                        <B_A>0.00000137</B_A>
+                        <B_B>0.00002931</B_B>
+                        <B_C>0.01338503</B_C>
+                        <BL>16.0</BL>
+                    </iso0>
+                    <iso1>
+                        <K_A>0.00064975</K_A>
+                        <K_B>0.00430181</K_B>
+                        <B_A>0.00000137</B_A>
+                        <B_B>0.00002931</B_B>
+                        <B_C>0.01338503</B_C>
+                        <BL>16.0</BL>
+                    </iso1>
+                </TELE1>                
+            </TELE_MODE>
+            <BAYER_MODE>
+                <!--          iso0  iso1  iso2   iso3-->
+                <ISO_SECTION> 95   100   800   6400 </ISO_SECTION>
+                <iso0>
+                    <K_A>0.00021148</K_A>
+                    <K_B>0.00015277</K_B>
+                    <B_A>-0.00000155</B_A>
+                    <B_B>0.00069869</B_B>
+                    <B_C>-0.00733089</B_C>
+                    <BL>16.0</BL>
+                </iso0>
+                <iso1>
+                    <K_A>0.00026470</K_A>
+                    <K_B>-0.00108850</K_B>
+                    <B_A>0.00000375</B_A>
+                    <B_B>-0.00074895</B_B>
+                    <B_C>0.06849675</B_C>
+                    <BL>16.0</BL>
+                </iso1>
+                <iso2>
+                    <K_A>0.00023141</K_A>
+                    <K_B>-0.00455737</K_B>
+                    <B_A>0.00000014</B_A>
+                    <B_B>0.00007267</B_B>
+                    <B_C>0.01478339</B_C>
+                    <BL>16.0</BL>
+                </iso2>
+                <iso3>
+                    <K_A>0.00023072</K_A>
+                    <K_B>-0.00602959</K_B>
+                    <B_A>0.00000014</B_A>
+                    <B_B>0.00001538</B_B>
+                    <B_C>-0.00602959</B_C>
+                    <BL>16.0</BL>
+                </iso3>
+                <USE_VST_NO_AWB_GAIN> 1 </USE_VST_NO_AWB_GAIN>
+                <USE_AWB_CLIP_BEFORE_VST> 0 </USE_AWB_CLIP_BEFORE_VST>
+            </BAYER_MODE>
+            <MAIN_ELLIP_MODE>
+                    <K_A>0.00022527</K_A>
+                    <K_B>0.01419079</K_B>
+                    <B_A>0.00000015</B_A>
+                    <B_B>0.00003771</B_B>
+                    <B_C>0.61465600</B_C>
+                    <BL>16.0</BL>
+                <USE_VST_NO_AWB_GAIN> 1 </USE_VST_NO_AWB_GAIN>
+                <USE_AWB_CLIP_BEFORE_VST> 1 </USE_AWB_CLIP_BEFORE_VST>
+            </MAIN_ELLIP_MODE>
+            <QRF_MODE>
+                <BAYER_FRAME>
+                <!--          iso0  iso1-->
+                <ISO_SECTION> 100   320</ISO_SECTION>
+                <iso0>
+                    <K_A>0.00033136</K_A>
+                    <K_B>0.00124478</K_B>
+                    <B_A>0.000002245‬</B_A>
+                    <B_B>-0.000045235</B_B>
+                    <B_C>0.020223144‬</B_C>
+                    <BL>16.0</BL>
+                </iso0>
+                <iso1>
+                    <K_A>0.00028994</K_A>
+                    <K_B>0.00124478 </K_B>
+                    <B_A>0.00000053</B_A>
+                    <B_B>-0.000004573</B_B>
+                    <B_C>0.0392661417‬</B_C>
+                    <BL>16.0</BL>
+                </iso1>
+                </BAYER_FRAME>
+                <QUADRA_FRAME>
+                    <K_A>0.00087015</K_A>
+                    <K_B>0.00197623</K_B>
+                    <B_A>0.00000241</B_A>
+                    <B_B>0.00008112</B_B>
+                    <B_C>0.02666768</B_C>
+                    <BL>16.0</BL>
+                </QUADRA_FRAME>
+            </QRF_MODE>
+            <WIDE_MODE>
+                <!--          iso0  iso1-->
+                <ISO_SECTION> 1000  6400</ISO_SECTION>
+                <iso0>
+                  <K_A>0.00025779</K_A>
+                  <K_B>0.00706343</K_B>
+                  <B_A>0.00000017</B_A>
+                  <B_B>0.00004531</B_B>
+                  <B_C>0.01543791</B_C>
+                  <BL>16.0</BL>
+                </iso0>
+                <iso1>
+                  <K_A>0.00026185</K_A>
+                  <K_B>0.00876510</K_B>
+                  <B_A>0.00000014</B_A>
+                  <B_B>-0.00003382</B_B>
+                  <B_C>0.14258813</B_C>
+                  <BL>16.0</BL>
+                </iso1>
+                <USE_VST_NO_AWB_GAIN> 1 </USE_VST_NO_AWB_GAIN>
+                <USE_AWB_CLIP_BEFORE_VST> 1 </USE_AWB_CLIP_BEFORE_VST>
+            </WIDE_MODE>
+            <WIDE_BAYER_MODE>
+                <!--          iso0  iso1  iso2-->
+                <ISO_SECTION> 200  1600  3500</ISO_SECTION>
+                <iso0>
+                    <K_A>0.00078116</K_A>
+                    <K_B>-0.00137500</K_B>
+                    <B_A>0.00000204</B_A>
+                    <B_B>0.00024552</B_B>
+                    <B_C>0.01058700</B_C>
+                  <BL>16.0</BL>
+                </iso0>
+                <iso1>
+                    <K_A>0.00076746</K_A>
+                    <K_B>0.01819430</K_B>
+                    <B_A>0.00000114</B_A>
+                    <B_B>0.00100981</B_B>
+                    <B_C>-0.12851849</B_C>
+                  <BL>16.0</BL>
+                </iso1>
+                <iso2>
+                    <K_A>0.00076746</K_A>
+                    <K_B>0.01819430</K_B>
+                    <B_A>0.00000114</B_A>
+                    <B_B>0.00100981</B_B>
+                    <B_C>-0.12851849</B_C>
+                  <BL>16.0</BL>
+                </iso2>
+              <USE_VST_NO_AWB_GAIN> 1 </USE_VST_NO_AWB_GAIN>
+              <USE_AWB_CLIP_BEFORE_VST> 1 </USE_AWB_CLIP_BEFORE_VST>
+            </WIDE_BAYER_MODE>
+            <FORE_MAIN_MODE>
+                <!--          iso0  iso1  iso2-->
+               <ISO_SECTION>  2801  4000  6400</ISO_SECTION>
+              <iso0>
+                    <K_A>0.00046423</K_A>
+                    <K_B>0.00248031</K_B>
+                    <B_A>0.00000053</B_A>
+                    <B_B>0.00018734</B_B>
+                    <B_C>0.00476657</B_C>
+                    <BL>16.0</BL>
+                </iso0>
+                <iso1>
+                    <K_A>0.00044585</K_A>
+                    <K_B>0.21974627</K_B>
+                    <B_A>-0.00000033</B_A>
+                    <B_B>0.00572941</B_B>
+                    <B_C>-8.15127600</B_C>
+                    <BL>16.0</BL>
+                </iso1>
+                <iso2>
+                    <K_A>0.00044585</K_A>
+                    <K_B>0.21974627</K_B>
+                    <B_A>-0.00000033</B_A>
+                    <B_B>0.00572941</B_B>
+                    <B_C>-8.15127600</B_C>
+                    <BL>16.0</BL>
+                </iso2>
+                <USE_VST_NO_AWB_GAIN> 1 </USE_VST_NO_AWB_GAIN>
+                <USE_AWB_CLIP_BEFORE_VST> 0 </USE_AWB_CLIP_BEFORE_VST>
+            </FORE_MAIN_MODE>
+        </NOISE_PROFILE>
+        <NOISE_ADD_BACK>
+            <QUADRA_MODE>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.5 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0   iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 5      50    150   200  100    400    800   1600  3200  4800  6000</LUMA_BLR_ISO_SECTION>  <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM> <!--[0,12]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>24  64  0.24  0.08</param0>
+                    <param1>24  64  0.24  0.08</param1>
+                    <param2>24  64  0.24  0.08</param2>
+                    <param3>24  64  0.24  0.08</param3>
+                    <param4>24  64  0.24  0.08</param4>
+                    <param5>24  64  0.32  0.12</param5>
+                    <param6>24  64  0.40  0.16</param6>
+                    <param7>24  64  0.48  0.24</param7>
+                    <param8>24  64  0.56  0.32</param8>
+                    <param9>24  64  0.64  0.48</param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>24  64  0     0   </param0>
+                    <param1>24  64  0     0   </param1>
+                    <param2>24  64  0     0   </param2>
+                    <param3>24  64  0     0   </param3>
+                    <param4>24  64  0     0   </param4>
+                    <param5>24  64  0     0   </param5>
+                    <param6>24  64  0.12  0.04</param6>
+                    <param7>24  64  0.24  0.08</param7>
+                    <param8>24  64  0.32  0.16</param8>
+                    <param9>24  64  0.48  0.24</param9>
+                </LUMA_BLR_LF>
+                <!--                expo0  expo1 expo2 expo3 iso0   iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <SIGMA_ISO_SECTION> 5      50    150   200   100    100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>     <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.5</param0>
+                    <param1>0.5</param1>
+                    <param2>0.5</param2>
+                    <param3>0.5</param3>
+                    <param4>0.5</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+            </QUADRA_MODE>
+            <WIDE_MODE>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.5 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0   iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 5      50    150   200   100    400    800   1600  3200  4800  6000</LUMA_BLR_ISO_SECTION>  <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM> <!--[0,12]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>24  120  0.24  0.00</param0>
+                    <param1>24  120  0.24  0.00</param1>
+                    <param2>24  120  0.24  0.00</param2>
+                    <param3>24  120  0.24  0.00</param3>
+                    <param4>24  120  0.24  0.00</param4>
+                    <param5>24  120  0.32  0.00</param5>
+                    <param6>24  120  0.40  0.00</param6>
+                    <param7>24  120  0.48  0.00</param7>
+                    <param8>24  120  0.56  0.00</param8>
+                    <param9>24  120  0.64  0.00</param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>24  120  0     0.00 </param0>
+                    <param1>24  120  0     0.00 </param1>
+                    <param2>24  120  0     0.00 </param2>
+                    <param3>24  120  0     0.00 </param3>
+                    <param4>24  120  0     0.00 </param4>
+                    <param5>24  120  0     0.00 </param5>
+                    <param6>24  120  0.12  0.00 </param6>
+                    <param7>24  120  0.24  0.00 </param7>
+                    <param8>24  120  0.32  0.00 </param8>
+                    <param9>24  120  0.48  0.00 </param9>
+                </LUMA_BLR_LF>
+                <!--                expo0  expo1 expo2 expo3 iso0   iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <SIGMA_ISO_SECTION> 5      50    150   200   100    100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>
+                <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.5</param0>
+                    <param1>0.5</param1>
+                    <param2>0.5</param2>
+                    <param3>0.5</param3>
+                    <param4>0.5</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+                <RANDOM_NOISE>
+                  <!--luma_threshold1  luma_threshold2 luma_threshold3  noise1  noise2  noise3-->
+                    <param0>120 200 250 8 22 8 </param0>
+                    <param1>120 200 250 8 22 8 </param1>
+                    <param2>120 200 250 8 22 8 </param2>
+                    <param3>120 200 250 8 22 8 </param3>
+                    <param4>120 200 250 8 22 8 </param4>
+                    <param5>120 200 250 8 22 8 </param5>
+                    <param6>120 200 250 8 22 8 </param6>
+                    <param7>120 200 250 8 22 8 </param7>
+                    <param8>120 200 250 8 22 8 </param8>
+                    <param9>120 200 250 8 22 8 </param9>
+                </RANDOM_NOISE>
+            </WIDE_MODE>
+            <HDRP_MODE>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.5 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <LUMA_BLR_ISO_SECTION> 50     500   1500  5000   300   1000  1500  2500  3000  5000</LUMA_BLR_ISO_SECTION> <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM> <!--[0,12]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.04  0.05 </param0>
+                    <param1>17  25  0.04  0.05 </param1>
+                    <param2>17  25  0.04  0.05 </param2>
+                    <param3>17  25  0.04  0.05 </param3>
+                    <param4>17  25  0.06  0.1 </param4>
+                    <param5>18  25  0.06  0.1  </param5>
+                    <param6>18  25  0.1   0.12 </param6>
+                    <param7>25  40  0.12  0.12 </param7>
+                    <param8>17  40  0.15  0.15 </param8>
+                    <param9>25  60  0.15  0.15 </param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.00  0.00 </param0>
+                    <param1>17  25  0.00  0.00 </param1>
+                    <param2>17  25  0.00  0.00 </param2>
+                    <param3>17  25  0.00  0.00 </param3>
+                    <param4>17  25  0.04  0.05 </param4>
+                    <param5>18  25  0.04  0.05 </param5>
+                    <param6>18  25  0.08  0.07 </param6>
+                    <param7>18  25  0.1  0.07 </param7>
+                    <param8>18  25  0.12  0.07 </param8>
+                    <param9>18  25  0.12  0.07 </param9>
+                </LUMA_BLR_LF>
+                <!--               expo0 expo1 expo2 expo3  iso0  iso1  iso2  iso3  iso4  iso5-->
+                <SIGMA_ISO_SECTION>50     500   1500  5000   100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>  <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.5</param0>
+                    <param1>0.5</param1>
+                    <param2>0.5</param2>
+                    <param3>0.5</param3>
+                    <param4>0.5</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+            </HDRP_MODE>
+            <LITE_MODE>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.5 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <LUMA_BLR_ISO_SECTION> 50     500   1500  5000   300   1000  1500  2500  3000  5000</LUMA_BLR_ISO_SECTION>
+                <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM>
+                <!--[0,12]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.03  0.01 </param0>
+                    <param1>17  25  0.03  0.01 </param1>
+                    <param2>17  25  0.03  0.01 </param2>
+                    <param3>17  25  0.03  0.01 </param3>
+                    <param4>17  25  0.06  0.01 </param4>
+                    <param5>18  25  0.06  0.1  </param5>
+                    <param6>18  25  0.1   0.12 </param6>
+                    <param7>25  40  0.12  0.12 </param7>
+                    <param8>17  40  0.15  0.15 </param8>
+                    <param9>25  60  0.15  0.15 </param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.00  0.00 </param0>
+                    <param1>17  25  0.00  0.00 </param1>
+                    <param2>17  25  0.00  0.00 </param2>
+                    <param3>17  25  0.00  0.00 </param3>
+                    <param4>17  25  0.00  0.00 </param4>
+                    <param5>18  25  0.04  0.05 </param5>
+                    <param6>18  25  0.08  0.07 </param6>
+                    <param7>18  25  0.1  0.07 </param7>
+                    <param8>18  25  0.12  0.07 </param8>
+                    <param9>18  25  0.12  0.07 </param9>
+                </LUMA_BLR_LF>
+                <!--               expo0 expo1 expo2 expo3  iso0  iso1  iso2  iso3  iso4  iso5-->
+                <SIGMA_ISO_SECTION>50    500   1500  5000   100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>
+                <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.5</param0>
+                    <param1>0.5</param1>
+                    <param2>0.5</param2>
+                    <param3>0.5</param3>
+                    <param4>0.5</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+            </LITE_MODE>
+            <MAIN_ELLIP_MODE>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 0.5 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <LUMA_BLR_ISO_SECTION> 5      50    150   200   300   1000  1500  2500  3000  5000</LUMA_BLR_ISO_SECTION> <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM> <!--[0,12]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.00  0.00 </param0>
+                    <param1>17  25  0.00  0.00 </param1>
+                    <param2>17  25  0.00  0.00 </param2>
+                    <param3>17  25  0.00  0.00 </param3>
+                    <param4>17  25  0.00  0.00 </param4>
+                    <param5>18  25  0.06  0.10 </param5>
+                    <param6>18  25  0.10  0.12 </param6>
+                    <param7>25  40  0.12  0.12 </param7>
+                    <param8>17  40  0.15  0.15 </param8>
+                    <param9>25  230 0.10  0.00 </param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.00  0.00 </param0>
+                    <param1>17  25  0.00  0.00 </param1>
+                    <param2>17  25  0.00  0.00 </param2>
+                    <param3>17  25  0.00  0.00 </param3>
+                    <param4>17  25  0.00  0.00 </param4>
+                    <param5>18  25  0.04  0.05 </param5>
+                    <param6>18  25  0.08  0.07 </param6>
+                    <param7>18  25  0.08  0.07 </param7>
+                    <param8>18  25  0.08  0.07 </param8>
+                    <param9>18  230 0.10  0.00 </param9>
+                </LUMA_BLR_LF>
+                <!--               expo0 expo1 expo2 expo3  iso0  iso1  iso2  iso3  iso4  iso5-->
+                <SIGMA_ISO_SECTION>5      50    150   200   100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>  <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.5</param0>
+                    <param1>0.5</param1>
+                    <param2>0.5</param2>
+                    <param3>0.5</param3>
+                    <param4>0.5</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+            </MAIN_ELLIP_MODE>
+            <TELE_1X_MODE>
+               <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.0 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 5      50    150   200   100   1000  1500  2500  3000  5000</LUMA_BLR_ISO_SECTION>  <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM> <!--[0,12]-->
+                <LUMA_BLR_HF>
+                <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                <param0>17  25  0.02  0.01 </param0>
+                <param1>17  25  0.02  0.01 </param1>
+                <param2>17  25  0.02  0.01 </param2>
+                <param3>17  25  0.02  0.01 </param3>
+                <param4>17  25  0.02  0.01 </param4>
+                <param5>18  25  0.06  0.03 </param5>
+                <param6>18  25  0.06  0.03 </param6>
+                <param7>25  40  0.1   0.05 </param7>
+                <param8>17  40  0.15  0.1  </param8>
+                <param9>25  60  0.25  0.15 </param9>
+              </LUMA_BLR_HF>
+              <LUMA_BLR_LF>
+                <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                  <param0>17  25  0.04  0.03 </param0>
+                  <param1>17  25  0.04  0.03 </param1>
+                  <param2>17  25  0.04  0.03 </param2>
+                  <param3>17  25  0.04  0.03 </param3>
+                  <param4>17  25  0.04  0.03 </param4>
+                  <param5>18  25  0.07  0.05 </param5>
+                  <param6>18  25  0.1   0.08 </param6>
+                  <param7>25  40  0.2   0.1  </param7>
+                  <param8>17  25  0.2   0.1  </param8>
+                  <param9>25  60  0.3   0.2  </param9>
+              </LUMA_BLR_LF>
+              <!--                expo0  expo1 expo2 expo3  iso0  iso1  iso2  iso3  iso4  iso5 -->
+              <SIGMA_ISO_SECTION> 5      50    150   200    100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>
+              <!--[0,6400]-->
+              <SIGMA_HF>
+                <!--[0,4]-->
+                  <param0>0.4</param0>
+                  <param1>0.4</param1>
+                  <param2>0.4</param2>
+                  <param3>0.4</param3>
+                  <param4>0.4</param4>
+                  <param5>0.4</param5>
+                  <param6>0.4</param6>
+                  <param7>0.5</param7>
+                  <param8>0.5</param8>
+                  <param9>0.6</param9>
+              </SIGMA_HF>
+              <SIGMA_LF>
+                <!--[0,4]-->
+                  <param0>0.5</param0>
+                  <param1>0.5</param1>
+                  <param2>0.5</param2>
+                  <param3>0.5</param3>
+                  <param4>0.5</param4>
+                  <param5>0.6</param5>
+                  <param6>0.6</param6>
+                  <param7>0.7</param7>
+                  <param8>0.7</param8>
+                  <param9>1.0</param9>
+              </SIGMA_LF>
+            </TELE_1X_MODE>
+            <TELE_2X_MODE>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.0 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0   iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 5      50    150   200   100    100   1000  1500  2500  3000  5000</LUMA_BLR_ISO_SECTION>    <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM>    <!--[0,12]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.02  0.01</param0>
+                    <param1>17  25  0.02  0.01</param1>
+                    <param2>17  25  0.02  0.01</param2>
+                    <param3>17  25  0.02  0.01</param3>
+                    <param4>17  25  0.02  0.01</param4>
+                    <param5>18  25  0.06  0.03</param5>
+                    <param6>18  25  0.06  0.03</param6>
+                    <param7>25  40  0.1   0.05</param7>
+                    <param8>17  40  0.15  0.1 </param8>
+                    <param9>25  60  0.25  0.15</param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.04   0.03</param0>
+                    <param1>17  25  0.04   0.03</param1>
+                    <param2>17  25  0.04   0.03</param2>
+                    <param3>17  25  0.04   0.03</param3>
+                    <param4>17  25  0.04   0.03</param4>
+                    <param5>18  25  0.07   0.05</param5>
+                    <param6>18  25  0.1    0.08</param6>
+                    <param7>25  40  0.2    0.1 </param7>
+                    <param8>17  25  0.2    0.1 </param8>
+                    <param9>25  60  0.3    0.2 </param9>
+                </LUMA_BLR_LF>
+                <!--                expo0  expo1 expo2 expo3 iso0   iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <SIGMA_ISO_SECTION> 5      50    150   200   100    100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>
+                <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.5</param0>
+                    <param1>0.5</param1>
+                    <param2>0.5</param2>
+                    <param3>0.5</param3>
+                    <param4>0.5</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+            </TELE_2X_MODE>
+            <QRF_MODE>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.0 </NOISE_GAIN>
+              <!--                     expo0  expo1 expo2 expo3 iso0   iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 5      50    150   200   100    300   1000  1500  2500  3000  5000</LUMA_BLR_ISO_SECTION>  <!--[0,6400]-->
+             <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM>    <!--[0,12]-->
+             <LUMA_BLR_HF>
+                <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                  <param0>17  25  0.04  0.02</param0>
+                  <param1>17  25  0.04  0.02</param1>
+                  <param2>17  25  0.04  0.02</param2>
+                  <param3>17  25  0.04  0.02</param3>
+                  <param4>17  25  0.04  0.02</param4>
+                  <param5>18  25  0.15  0.3 </param5>
+                  <param6>18  25  0.15  0.3 </param6>
+                  <param7>25  40  0.32  0.24</param7>
+                  <param8>17  40  0.40  0.36</param8>
+                  <param9>25  60  0.40  0.36</param9>
+              </LUMA_BLR_HF>
+              <LUMA_BLR_LF>
+                <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                  <param0>17  25  0.2   0.1 </param0>
+                  <param1>17  25  0.2   0.1 </param1>
+                  <param2>17  25  0.2   0.1 </param2>
+                  <param3>17  25  0.2   0.1 </param3>
+                  <param4>17  25  0.2   0.1 </param4>
+                  <param5>18  25  0.07  0.05</param5>
+                  <param6>18  25  0.14  0.1 </param6>
+                  <param7>25  40  0.4   0.2 </param7>
+                  <param8>17  25  0.4   0.2 </param8>
+                  <param9>25  60  0.6   0.3 </param9>
+              </LUMA_BLR_LF>
+              <!--                expo0  expo1 expo2 expo3 iso0   iso0  iso1  iso2  iso3  iso4  iso5 -->
+              <SIGMA_ISO_SECTION> 5      50    150   200   100    100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>
+              <!--[0,6400]-->
+              <SIGMA_HF>
+                <!--[0,4]-->
+                  <param0>0.4</param0>
+                  <param1>0.4</param1>
+                  <param2>0.4</param2>
+                  <param3>0.4</param3>
+                  <param4>0.4</param4>
+                  <param5>0.4</param5>
+                  <param6>0.4</param6>
+                  <param7>0.5</param7>
+                  <param8>0.5</param8>
+                  <param9>0.6</param9>
+              </SIGMA_HF>
+              <SIGMA_LF>
+                <!--[0,4]-->
+                  <param0>0.5</param0>
+                  <param1>0.5</param1>
+                  <param2>0.5</param2>
+                  <param3>0.5</param3>
+                  <param4>0.5</param4>
+                  <param5>0.6</param5>
+                  <param6>0.6</param6>
+                  <param7>0.7</param7>
+                  <param8>0.7</param8>
+                  <param9>1.0</param9>
+              </SIGMA_LF>
+            </QRF_MODE>
+            <FORE_MODE>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 0.0 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0   iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 5      50    150   200   100    100   300   800   1500  3000  5000</LUMA_BLR_ISO_SECTION>    <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM>    <!--[0,12]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>64   80  0.1   0.2</param0>
+                    <param1>64   80  0.1   0.2</param1>
+                    <param2>64   80  0.1   0.2</param2>
+                    <param3>64   80  0.1   0.2</param3>
+                    <param4>64   80  0.1   0.2</param4>
+                    <param5>64  120  0.1   0.2</param5>
+                    <param6>64  150  0.1   0.2</param6>
+                    <param7>64  180  0.1   0.2</param7>
+                    <param8>64  180  0.1   0.2</param8>
+                    <param9>64  180  0.1   0.2</param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>64   80  0.1  0.2 </param0>
+                    <param1>64   80  0.1  0.2 </param1>
+                    <param2>64   80  0.1  0.2 </param2>
+                    <param3>64   80  0.1  0.2 </param3>
+                    <param4>64   80  0.1  0.2 </param4>
+                    <param5>64  120  0.1  0.2 </param5>
+                    <param6>64  150  0.1  0.2 </param6>
+                    <param7>64  180  0.1  0.2 </param7>
+                    <param8>50  180  0.1  0.2 </param8>
+                    <param9>50  180  0.1  0.2 </param9>
+                </LUMA_BLR_LF>
+                <!--                expo0  expo1 expo2 expo3 iso0   iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <SIGMA_ISO_SECTION> 5      50    150   200   100    100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>    <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.5</param0>
+                    <param1>0.5</param1>
+                    <param2>0.5</param2>
+                    <param3>0.5</param3>
+                    <param4>0.5</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+                <RANDOM_NOISE>
+                  <!--luma_threshold1  luma_threshold2 luma_threshold3  noise1  noise2  noise3-->
+                    <param0> 80  200  250  1   0  0</param0>
+                    <param1> 80  200  250  1   0  0</param1>
+                    <param2> 80  200  250  1   0  0</param2>
+                    <param3> 80  200  250  1   0  0</param3>
+                    <param4> 80  200  250  1   0  0</param4>
+                    <param5>120  200  250  1   0  0</param5>
+                    <param6>150  200  250  1   0  0</param6>
+                    <param7>180  200  250  1   0  0</param7>
+                    <param8>180  200  250  1   0  0</param8>
+                    <param9>180  200  250  1   0  0</param9>
+                </RANDOM_NOISE>
+            </FORE_MODE>
+        </NOISE_ADD_BACK>
+        <NOISE_ADD_BACK_FACE>
+            <QUADRA_MODE>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.5 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 5      50    150   200   400    800   1600  3200  4800  6000</LUMA_BLR_ISO_SECTION>    <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM>    <!--[0,12]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>24  64  0.24  0.08</param0>
+                    <param1>24  64  0.24  0.08</param1>
+                    <param2>24  64  0.24  0.08</param2>
+                    <param3>24  64  0.24  0.08</param3>
+                    <param4>24  64  0.24  0.08</param4>
+                    <param5>24  64  0.32  0.12</param5>
+                    <param6>24  64  0.40  0.16</param6>
+                    <param7>24  64  0.48  0.24</param7>
+                    <param8>24  64  0.56  0.32</param8>
+                    <param9>24  64  0.64  0.48</param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>24  64  0     0.5</param0>
+                    <param1>24  64  0     0.5</param1>
+                    <param2>24  64  0     0.5</param2>
+                    <param3>24  64  0     0.5</param3>
+                    <param4>24  64  0     0.5</param4>
+                    <param5>24  64  0     0.5</param5>
+                    <param6>24  64  0.12  0.5</param6>
+                    <param7>24  64  0.24  0.5</param7>
+                    <param8>24  64  0.32  0.5</param8>
+                    <param9>24  64  0.48  0.5</param9>
+                </LUMA_BLR_LF>
+                <!--                expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <SIGMA_ISO_SECTION> 5      50    150   200   100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>     <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.5</param0>
+                    <param1>0.5</param1>
+                    <param2>0.5</param2>
+                    <param3>0.5</param3>
+                    <param4>0.5</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+            </QUADRA_MODE>
+            <WIDE_MODE>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.2 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 5      50    150   200   400    800   1600  3200  4800  6000</LUMA_BLR_ISO_SECTION> <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM>    <!--[0,12]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>64  150  0.20  0.20</param0>
+                    <param1>64  150  0.20  0.20</param1>
+                    <param2>64  150  0.20  0.20</param2>
+                    <param3>64  150  0.20  0.20</param3>
+                    <param4>64  150  0.20  0.20</param4>
+                    <param5>64  170  0.24  0.24</param5>
+                    <param6>64  180  0.24  0.24</param6>
+                    <param7>64  180  0.42  0.42</param7>
+                    <param8>64  180  0.48  0.48</param8>
+                    <param9>64  180  0.54  0.54</param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>64  150  0.16  0.48 </param0>
+                    <param1>64  150  0.16  0.48 </param1>
+                    <param2>64  150  0.16  0.48 </param2>
+                    <param3>64  150  0.16  0.48 </param3>
+                    <param4>64  150  0.16  0.48 </param4>
+                    <param5>64  170  0.16  0.4  </param5>
+                    <param6>64  180  0.16  0.24 </param6>
+                    <param7>64  180  0.16  0.32 </param7>
+                    <param8>64  180  0.16  0.32 </param8>
+                    <param9>64  180  0.16  0.32 </param9>
+                </LUMA_BLR_LF>
+                <!--                expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <SIGMA_ISO_SECTION> 5      50    150   200   100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>
+                <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.5</param0>
+                    <param1>0.5</param1>
+                    <param2>0.5</param2>
+                    <param3>0.5</param3>
+                    <param4>0.5</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+                <RANDOM_NOISE>
+                  <!--luma_threshold1  luma_threshold2 luma_threshold3  noise1  noise2  noise3-->
+                    <param0>150  200  250  7  6  2</param0>
+                    <param1>150  200  250  7  6  2</param1>
+                    <param2>150  200  250  7  6  2</param2>
+                    <param3>150  200  250  7  6  2</param3>
+                    <param4>150  200  250  7  6  2</param4>
+                    <param5>170  200  250  7  6  2</param5>
+                    <param6>180  200  250  7  6  2</param6>
+                    <param7>180  200  250  7  4  1</param7>
+                    <param8>180  200  250  7  4  1</param8>
+                    <param9>180  200  250  7  4  1</param9>
+                </RANDOM_NOISE>
+            </WIDE_MODE>
+            <HDRP_MODE>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.5 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 50    500   1500  5000   300   1000  1500  2500  3000  5000</LUMA_BLR_ISO_SECTION>    <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM>    <!--[0,12]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.04  0.02</param0>
+                    <param1>17  25  0.04  0.02</param1>
+                    <param2>17  25  0.04  0.02</param2>
+                    <param3>17  25  0.04  0.02</param3>
+                    <param4>17  25  0.04  0.02</param4>
+                    <param5>18  25  0.10   0.1</param5>
+                    <param6>18  25  0.10  0.14</param6>
+                    <param7>25  40  0.10  0.14</param7>
+                    <param8>17  40  0.15  0.20</param8>
+                    <param9>25  60  0.18  0.20</param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>100  120  0.3  0.5 </param0>
+                    <param1>100  120  0.3  0.5 </param1>
+                    <param2>100  120  0.3  0.5 </param2>
+                    <param3>100  120  0.3  0.5 </param3>
+                    <param4>100  120  0.3  0.5 </param4>
+                    <param5>18  25  0.10  0.30 </param5>
+                    <param6>18  25  0.14  0.20 </param6>
+                    <param7>18  25  0.14  0.20 </param7>
+                    <param8>18  25  0.14  0.20 </param8>
+                    <param9>18  25  0.16  0.20 </param9>
+                    <param9></param9>
+                </LUMA_BLR_LF>
+                <!--                expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <SIGMA_ISO_SECTION> 50    500   1500  5000   100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>    <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.5</param0>
+                    <param1>0.5</param1>
+                    <param2>0.5</param2>
+                    <param3>0.5</param3>
+                    <param4>0.5</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+            </HDRP_MODE>
+            <LITE_MODE>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.5 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 50    500   1500  5000   300   1000  1500  2500  3000  5000</LUMA_BLR_ISO_SECTION>
+                <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM>
+                <!--[0,12]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.04  0.02</param0>
+                    <param1>17  25  0.04  0.02</param1>
+                    <param2>17  25  0.04  0.02</param2>
+                    <param3>17  25  0.04  0.02</param3>
+                    <param4>17  25  0.04  0.02</param4>
+                    <param5>18  25  0.10   0.1</param5>
+                    <param6>18  25  0.10  0.14</param6>
+                    <param7>25  40  0.10  0.14</param7>
+                    <param8>17  40  0.15  0.20</param8>
+                    <param9>25  60  0.18  0.20</param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>100  120  0.3  0.5 </param0>
+                    <param1>100  120  0.3  0.5 </param1>
+                    <param2>100  120  0.3  0.5 </param2>
+                    <param3>100  120  0.3  0.5 </param3>
+                    <param4>100  120  0.3  0.5 </param4>
+                    <param5>18  25  0.10  0.30 </param5>
+                    <param6>18  25  0.14  0.20 </param6>
+                    <param7>18  25  0.14  0.20 </param7>
+                    <param8>18  25  0.14  0.20 </param8>
+                    <param9>18  25  0.16  0.20 </param9>
+                    <param9></param9>
+                </LUMA_BLR_LF>
+                <!--                expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <SIGMA_ISO_SECTION>  50    500   1500  5000   100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>
+                <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.5</param0>
+                    <param1>0.5</param1>
+                    <param2>0.5</param2>
+                    <param3>0.5</param3>
+                    <param4>0.5</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+            </LITE_MODE>
+            <HDRP_MODE_PORTRAIT>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.5 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 50    500   1500  5000   300   1000  1500  2500  3000  5000</LUMA_BLR_ISO_SECTION>   <!--[0,6400]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.04  0.02</param0>
+                    <param1>17  25  0.04  0.02</param1>
+                    <param2>17  25  0.04  0.02</param2>
+                    <param3>17  25  0.04  0.02</param3>
+                    <param4>17  25  0.04  0.02</param4>
+                    <param5>18  25  0.10   0.1</param5>
+                    <param6>18  25  0.10  0.14</param6>
+                    <param7>25  40  0.10  0.14</param7>
+                    <param8>17  40  0.15  0.20</param8>
+                    <param9>25  60  0.18  0.20</param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>100  120  0.3  0.5</param0>
+                    <param1>100  120  0.3  0.5</param1>
+                    <param2>100  120  0.3  0.5</param2>
+                    <param3>100  120  0.3  0.5</param3>
+                    <param4>100  120  0.3  0.5</param4>
+                    <param5>18  25  0.10  0.30</param5>
+                    <param6>18  25  0.14  0.20</param6>
+                    <param7>18  25  0.14  0.20</param7>
+                    <param8>18  25  0.14  0.20</param8>
+                    <param9>18  25  0.16  0.20</param9>
+                </LUMA_BLR_LF>
+                <!--                expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <SIGMA_ISO_SECTION> 50    500   1500  5000   100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>   <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.5</param0>
+                    <param1>0.5</param1>
+                    <param2>0.5</param2>
+                    <param3>0.5</param3>
+                    <param4>0.5</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+            </HDRP_MODE_PORTRAIT>
+            <LITE_MODE_PORTRAIT>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.5 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 50    500   1500  5000   300   1000  1500  2500  3000  5000</LUMA_BLR_ISO_SECTION>
+                <!--[0,6400]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.04  0.02</param0>
+                    <param1>17  25  0.04  0.02</param1>
+                    <param2>17  25  0.04  0.02</param2>
+                    <param3>17  25  0.04  0.02</param3>
+                    <param4>17  25  0.04  0.02</param4>
+                    <param5>18  25  0.10   0.1</param5>
+                    <param6>18  25  0.10  0.14</param6>
+                    <param7>25  40  0.10  0.14</param7>
+                    <param8>17  40  0.15  0.20</param8>
+                    <param9>25  60  0.18  0.20</param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>100  120  0.3  0.5</param0>
+                    <param1>100  120  0.3  0.5</param1>
+                    <param2>100  120  0.3  0.5</param2>
+                    <param3>100  120  0.3  0.5</param3>
+                    <param4>100  120  0.3  0.5</param4>
+                    <param5>18  25  0.10  0.30</param5>
+                    <param6>18  25  0.14  0.20</param6>
+                    <param7>18  25  0.14  0.20</param7>
+                    <param8>18  25  0.14  0.20</param8>
+                    <param9>18  25  0.16  0.20</param9>
+                </LUMA_BLR_LF>
+                <!--                expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <SIGMA_ISO_SECTION> 50    500   1500  5000   100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>
+                <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.5</param0>
+                    <param1>0.5</param1>
+                    <param2>0.5</param2>
+                    <param3>0.5</param3>
+                    <param4>0.5</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+            </LITE_MODE_PORTRAIT>
+            <MAIN_ELLIP_MODE>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 0.5 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <LUMA_BLR_ISO_SECTION> 5      50    150   200   300   1000  1500  2500  3000  5000</LUMA_BLR_ISO_SECTION> <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM> <!--[0,12]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.00  0.00 </param0>
+                    <param1>17  25  0.00  0.00 </param1>
+                    <param2>17  25  0.00  0.00 </param2>
+                    <param3>17  25  0.00  0.00 </param3>
+                    <param4>17  25  0.00  0.00 </param4>
+                    <param5>18  25  0.06  0.10 </param5>
+                    <param6>18  25  0.10  0.12 </param6>
+                    <param7>25  40  0.12  0.12 </param7>
+                    <param8>17  40  0.15  0.15 </param8>
+                    <param9>25  230 0.10  0.00 </param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.00  0.00 </param0>
+                    <param1>17  25  0.00  0.00 </param1>
+                    <param2>17  25  0.00  0.00 </param2>
+                    <param3>17  25  0.00  0.00 </param3>
+                    <param4>17  25  0.00  0.00 </param4>
+                    <param5>18  25  0.04  0.05 </param5>
+                    <param6>18  25  0.08  0.07 </param6>
+                    <param7>18  25  0.08  0.07 </param7>
+                    <param8>18  25  0.08  0.07 </param8>
+                    <param9>18  230 0.10  0.00 </param9>
+                </LUMA_BLR_LF>
+                <!--               expo0 expo1 expo2 expo3  iso0  iso1  iso2  iso3  iso4  iso5-->
+                <SIGMA_ISO_SECTION>5      50    150   200   100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>  <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.5</param0>
+                    <param1>0.5</param1>
+                    <param2>0.5</param2>
+                    <param3>0.5</param3>
+                    <param4>0.5</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+            </MAIN_ELLIP_MODE>
+            <TELE_1X_MODE>
+               <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.0 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 5      50    150   200   100   1000  1500  2500  3000  5000</LUMA_BLR_ISO_SECTION>   <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM>    <!--[0,12]-->
+                <LUMA_BLR_HF>
+                <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.02  0.01</param0>
+                    <param1>17  25  0.02  0.01</param1>
+                    <param2>17  25  0.02  0.01</param2>
+                    <param3>17  25  0.02  0.01</param3>
+                    <param4>17  25  0.02  0.01</param4>
+                    <param5>18  25  0.06  0.03</param5>
+                    <param6>18  25  0.06  0.03</param6>
+                    <param7>25  40  0.1   0.05</param7>
+                    <param8>17  40  0.15  0.1 </param8>
+                    <param9>25  60  0.25  0.15 </param9>
+              </LUMA_BLR_HF>
+              <LUMA_BLR_LF>
+                <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                  <param0>17  25  0.04  0.5</param0>
+                  <param1>17  25  0.04  0.5</param1>
+                  <param2>17  25  0.04  0.5</param2>
+                  <param3>17  25  0.04  0.5</param3>
+                  <param4>17  25  0.04  0.5</param4>
+                  <param5>18  25  0.07  0.5</param5>
+                  <param6>18  25  0.1   0.5</param6>
+                  <param7>25  40  0.2   0.5</param7>
+                  <param8>17  25  0.2   0.5</param8>
+                  <param9>25  60  0.3   0.5</param9>
+              </LUMA_BLR_LF>
+              <!--                expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5 -->
+              <SIGMA_ISO_SECTION> 5      50    150   200   100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>
+              <!--[0,6400]-->
+              <SIGMA_HF>
+                <!--[0,4]-->
+                  <param0>0.4</param0>
+                  <param1>0.4</param1>
+                  <param2>0.4</param2>
+                  <param3>0.4</param3>
+                  <param4>0.4</param4>
+                  <param5>0.4</param5>
+                  <param6>0.4</param6>
+                  <param7>0.5</param7>
+                  <param8>0.5</param8>
+                  <param9>0.6</param9>
+              </SIGMA_HF>
+              <SIGMA_LF>
+                <!--[0,4]-->
+                  <param0>0.5</param0>
+                  <param1>0.5</param1>
+                  <param2>0.5</param2>
+                  <param3>0.5</param3>
+                  <param4>0.5</param4>
+                  <param5>0.6</param5>
+                  <param6>0.6</param6>
+                  <param7>0.7</param7>
+                  <param8>0.7</param8>
+                  <param9>1.0</param9>
+              </SIGMA_LF>
+            </TELE_1X_MODE>
+            <TELE_2X_MODE>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.0 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 5      50    150   200   100   1000  1500  2500  3000  5000</LUMA_BLR_ISO_SECTION>    <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM>    <!--[0,12]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.02  0.01 </param0>
+                    <param1>17  25  0.02  0.01 </param1>
+                    <param2>17  25  0.02  0.01 </param2>
+                    <param3>17  25  0.02  0.01 </param3>
+                    <param4>17  25  0.02  0.01 </param4>
+                    <param5>18  25  0.06  0.03 </param5>
+                    <param6>18  25  0.06  0.03 </param6>
+                    <param7>25  40  0.1   0.05 </param7>
+                    <param8>17  40  0.15  0.1  </param8>
+                    <param9>25  60  0.25  0.15 </param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>17  25  0.04   0.03</param0>
+                    <param1>17  25  0.04   0.03</param1>
+                    <param2>17  25  0.04   0.03</param2>
+                    <param3>17  25  0.04   0.03</param3>
+                    <param4>17  25  0.04   0.03</param4>
+                    <param5>18  25  0.07   0.05</param5>
+                    <param6>18  25  0.1    0.08</param6>
+                    <param7>25  40  0.2    0.1 </param7>
+                    <param8>17  25  0.2    0.1 </param8>
+                    <param9>25  60  0.3    0.2 </param9>
+                </LUMA_BLR_LF>
+                <!--                expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <SIGMA_ISO_SECTION> 5      50    150   200   100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>
+                <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.5</param0>
+                    <param1>0.5</param1>
+                    <param2>0.5</param2>
+                    <param3>0.5</param3>
+                    <param4>0.5</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+            </TELE_2X_MODE>
+            <QRF_MODE>
+                <USE_NOISE_ADD_BACK> 0 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> 1.0 </NOISE_GAIN>
+              <!--                     expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 5      50    150   200   300   1000  1500  2500  3000  5000</LUMA_BLR_ISO_SECTION>    <!--[0,6400]-->
+              <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM>    <!--[0,12]-->
+              <LUMA_BLR_HF>
+                <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                  <param0>17  25  0.04  0.02</param0>
+                  <param1>17  25  0.04  0.02</param1>
+                  <param2>17  25  0.04  0.02</param2>
+                  <param3>17  25  0.04  0.02</param3>
+                  <param4>17  25  0.04  0.02</param4>
+                  <param5>18  25  0.15  0.3 </param5>
+                  <param6>18  25  0.15  0.3 </param6>
+                  <param7>25  40  0.32  0.24</param7>
+                  <param8>17  40  0.40  0.36</param8>
+                  <param9>25  60  0.40  0.36</param9>
+              </LUMA_BLR_HF>
+              <LUMA_BLR_LF>
+                <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                  <param0>17  25  0.2   0.5</param0>
+                  <param1>17  25  0.2   0.5</param1>
+                  <param2>17  25  0.2   0.5</param2>
+                  <param3>17  25  0.2   0.5</param3>
+                  <param4>17  25  0.2   0.5</param4>
+                  <param5>18  25  0.07  0.5</param5>
+                  <param6>18  25  0.14  0.5</param6>
+                  <param7>25  40  0.4   0.5</param7>
+                  <param8>17  25  0.4   0.5</param8>
+                  <param9>25  60  0.6   0.5</param9>
+              </LUMA_BLR_LF>
+              <!--                expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5 -->
+              <SIGMA_ISO_SECTION> 5      50    150   200   100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>
+              <!--[0,6400]-->
+              <SIGMA_HF>
+                <!--[0,4]-->
+                  <param0>0.4</param0>
+                  <param1>0.4</param1>
+                  <param2>0.4</param2>
+                  <param3>0.4</param3>
+                  <param4>0.4</param4>
+                  <param5>0.4</param5>
+                  <param6>0.4</param6>
+                  <param7>0.5</param7>
+                  <param8>0.5</param8>
+                  <param9>0.6</param9>
+              </SIGMA_HF>
+              <SIGMA_LF>
+                <!--[0,4]-->
+                  <param0>0.5</param0>
+                  <param1>0.5</param1>
+                  <param2>0.5</param2>
+                  <param3>0.5</param3>
+                  <param4>0.5</param4>
+                  <param5>0.6</param5>
+                  <param6>0.6</param6>
+                  <param7>0.7</param7>
+                  <param8>0.7</param8>
+                  <param9>1.0</param9>
+              </SIGMA_LF>
+            </QRF_MODE>
+            <FORE_MODE>
+                <USE_NOISE_ADD_BACK> 1 </USE_NOISE_ADD_BACK>
+                <NOISE_GAIN> -1.0 </NOISE_GAIN>
+                <!--                   expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5-->
+                <LUMA_BLR_ISO_SECTION> 5      50    150   200   100   300   800   1500  3000  5000</LUMA_BLR_ISO_SECTION>    <!--[0,6400]-->
+                <EXPO_SECTION_NUM>4</EXPO_SECTION_NUM>    <!--[0,12]-->
+                <LUMA_BLR_HF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>64  180  0.10  0.25</param0>
+                    <param1>64  180  0.10  0.25</param1>
+                    <param2>64  180  0.10  0.25</param2>
+                    <param3>64  180  0.10  0.25</param3>
+                    <param4>64  180  0.10  0.25</param4>
+                    <param5>64  180  0.10  0.25</param5>
+                    <param6>64  180  0.10  0.25</param6>
+                    <param7>64  180  0.10  0.25</param7>
+                    <param8>64  180  0.10  0.25</param8>
+                    <param9>64  180  0.10  0.25</param9>
+                </LUMA_BLR_HF>
+                <LUMA_BLR_LF>
+                    <!--dark_luma_threshold    bright_luma_threshold    dark_blend_ratio    bright_blend_ratio-->
+                    <!--[0,255]  [0,255]  [0,1]  [0,1]-->
+                    <param0>64  180  0.10  0.25</param0>
+                    <param1>64  180  0.10  0.25</param1>
+                    <param2>64  180  0.10  0.25</param2>
+                    <param3>64  180  0.10  0.25</param3>
+                    <param4>64  180  0.10  0.25</param4>
+                    <param5>64  180  0.10  0.25</param5>
+                    <param6>64  180  0.10  0.25</param6>
+                    <param7>64  180  0.10  0.25</param7>
+                    <param8>50  180  0.10  0.25</param8>
+                    <param9>50  180  0.10  0.25</param9>
+                </LUMA_BLR_LF>
+                
+                <!--                expo0  expo1 expo2 expo3 iso0  iso1  iso2  iso3  iso4  iso5 -->
+                <SIGMA_ISO_SECTION> 5      50    150   200   100   600   1000  2500  3000  5000</SIGMA_ISO_SECTION>    <!--[0,6400]-->
+                <SIGMA_HF>
+                    <!--[0,4]-->
+                    <param0>0.4</param0>
+                    <param1>0.4</param1>
+                    <param2>0.4</param2>
+                    <param3>0.4</param3>
+                    <param4>0.4</param4>
+                    <param5>0.4</param5>
+                    <param6>0.4</param6>
+                    <param7>0.5</param7>
+                    <param8>0.5</param8>
+                    <param9>0.6</param9>
+                </SIGMA_HF>
+                <SIGMA_LF>
+                    <!--[0,4]-->
+                    <param0>0.6</param0>
+                    <param1>0.6</param1>
+                    <param2>0.6</param2>
+                    <param3>0.6</param3>
+                    <param4>0.6</param4>
+                    <param5>0.6</param5>
+                    <param6>0.6</param6>
+                    <param7>0.7</param7>
+                    <param8>0.7</param8>
+                    <param9>1.0</param9>
+                </SIGMA_LF>
+                <RANDOM_NOISE>
+                  <!--luma_threshold1  luma_threshold2 luma_threshold3  noise1  noise2  noise3-->
+                    <param0>180  200  250  6   5  2</param0>
+                    <param1>180  200  250  6   5  2</param1>
+                    <param2>180  200  250  6   5  2</param2>
+                    <param3>180  200  250  6   5  2</param3>
+                    <param4>180  200  250  6   5  2</param4>
+                    <param5>180  200  250  6   5  2</param5>
+                    <param6>180  200  250  6   5  2</param6>
+                    <param7>180  200  250  6   3  1</param7>
+                    <param8>180  200  250  6   3  1</param8>
+                    <param9>180  200  250  6   3  1</param9>
+                </RANDOM_NOISE>
+            </FORE_MODE>
+        </NOISE_ADD_BACK_FACE>
+        <FACE_STRATEGY>
+            <QUADRA_MODE>
+                <USE_FACE_REGISTRATION>1</USE_FACE_REGISTRATION>
+                <FACE_AREA_THRESH>62500</FACE_AREA_THRESH>
+                <USE_FACE_WARP>1</USE_FACE_WARP>
+                <FACE_VST>
+                    <USE_FACE_VST> 0 </USE_FACE_VST>
+                    <!--         iso0   iso1   iso2   iso3   iso4   iso5    iso6  iso7  -->
+                    <VST_ISO_SECTION> 50    100    200    400    700    1500    2500  4000</VST_ISO_SECTION>
+                    <!--vstDegree   blurKenerlLength skinBinaryThresh sigma-->
+                    <!--[0,2]        [3-7]             [0-255]       [0-128]-->
+                    <iso0>0.7         5                 128            1.5   </iso0>
+                    <iso1>0.7         5                 128            1.5   </iso1>
+                    <iso2>0.75        5                 128            1.5   </iso2>
+                    <iso3>0.75        5                 128            1.5   </iso3>
+                    <iso4>0.8         5                 128            1.5   </iso4>
+                    <iso5>0.85        5                 128            1.5   </iso5>
+                    <iso6>0.9         5                 128            1.5   </iso6>
+                    <iso7>0.95        3                 128            1.5   </iso7>
+                </FACE_VST>
+            </QUADRA_MODE>
+            <WIDE_MODE>
+                <USE_FACE_REGISTRATION>1</USE_FACE_REGISTRATION>
+                <FACE_AREA_THRESH>250000</FACE_AREA_THRESH>
+                <USE_FACE_WARP>1</USE_FACE_WARP>
+                <FACE_VST>
+                    <USE_FACE_VST> 0 </USE_FACE_VST>
+                    <!--         iso0   iso1   iso2   iso3   iso4   iso5    iso6  iso7  -->
+                    <VST_ISO_SECTION> 50    100    200    400    700    1500    2500  4000</VST_ISO_SECTION>
+                    <!--vstDegree   blurKenerlLength skinBinaryThresh sigma-->
+                    <!--[0,2]        [3-7]             [0-255]       [0-128]-->
+                    <iso0>0.7         5                 128            1.5   </iso0>
+                    <iso1>0.7         5                 128            1.5   </iso1>
+                    <iso2>0.75        5                 128            1.5   </iso2>
+                    <iso3>0.75        5                 128            1.5   </iso3>
+                    <iso4>0.8         5                 128            1.5   </iso4>
+                    <iso5>0.85        5                 128            1.5   </iso5>
+                    <iso6>0.9         5                 128            1.5   </iso6>
+                    <iso7>0.95        3                 128            1.5   </iso7>
+                </FACE_VST>
+                <FACE_SKIN_BEAUTY>
+                    <USE_FACE_SKIN_BEAUTY> 0 </USE_FACE_SKIN_BEAUTY>
+                    <!--         iso0   iso1    iso2    iso3    iso4   -->
+                    <SKIN_BEAUTY_ISO_SECTION> 50    600    2500    3000    4000</SKIN_BEAUTY_ISO_SECTION>
+                    <!--        iso0  iso1  iso2  iso3  iso4   -->
+                    <MERGE_GAIN>0.3   0.3   0.3   0.0   0.0 </MERGE_GAIN>
+                    <!--        LENGTH0  LENGTH1-->
+                    <BOX_MAX_LENGTH_SECTION>250  300 </BOX_MAX_LENGTH_SECTION>
+                    <SKIN_BINARY_THRESH> 220 </SKIN_BINARY_THRESH>
+                </FACE_SKIN_BEAUTY>
+            </WIDE_MODE>
+            <BAYER_MODE>
+                <USE_FACE_REGISTRATION>1</USE_FACE_REGISTRATION>
+                <FACE_AREA_THRESH>250000</FACE_AREA_THRESH>
+                <USE_FACE_WARP>1</USE_FACE_WARP>
+                <FACE_VST>
+                    <USE_FACE_VST> 1 </USE_FACE_VST>
+                    <!--         iso0   iso1   iso2   iso3   iso4   iso5    iso6  iso7  -->
+                    <VST_ISO_SECTION> 50    100    200    400    700    1500    2500  4000</VST_ISO_SECTION>
+                    <!--vstDegree   blurKenerlLength skinBinaryThresh sigma-->
+                    <!--[0,2]        [3-7]             [0-255]       [0-128]-->
+                    <iso0>1.0        5                 128            1.5   </iso0>
+                    <iso1>1.0        5                 128            1.5   </iso1>
+                    <iso2>1.0        5                 128            1.5   </iso2>
+                    <iso3>1.0        5                 128            1.5   </iso3>
+                    <iso4>1.0        5                 128            1.5   </iso4>
+                    <iso5>1.0        5                 128            1.5   </iso5>
+                    <iso6>1.0        5                 128            1.5   </iso6>
+                    <iso7>1.0        3                 128            1.5   </iso7>
+                </FACE_VST>
+            </BAYER_MODE>
+            <MAIN_ELLIP_MODE>
+                <USE_FACE_REGISTRATION>1</USE_FACE_REGISTRATION>
+                <FACE_AREA_THRESH>250000</FACE_AREA_THRESH>
+                <USE_FACE_WARP>1</USE_FACE_WARP>
+                <FACE_VST>
+                    <USE_FACE_VST> 0 </USE_FACE_VST>
+                    <!--         iso0   iso1   iso2   iso3   iso4   iso5    iso6  iso7  -->
+                    <VST_ISO_SECTION> 50    100    200    400    700    1500    2500  4000</VST_ISO_SECTION>
+                    <!--vstDegree   blurKenerlLength skinBinaryThresh sigma-->
+                    <!--[0,2]        [3-7]             [0-255]       [0-128]-->
+                    <iso0>1.05        5                 128            1.5   </iso0>
+                    <iso1>1.05        5                 128            1.5   </iso1>
+                    <iso2>1.05        5                 128            1.5   </iso2>
+                    <iso3>1.05        5                 128            1.5   </iso3>
+                    <iso4>1.05        5                 128            1.5   </iso4>
+                    <iso5>1.05        5                 128            1.5   </iso5>
+                    <iso6>1.05        5                 128            1.5   </iso6>
+                    <iso7>1.05        3                 128            1.5   </iso7>
+                </FACE_VST>
+            </MAIN_ELLIP_MODE>
+            <TELE_1X_MODE>
+                <USE_FACE_REGISTRATION>1</USE_FACE_REGISTRATION>
+                <FACE_AREA_THRESH>250000</FACE_AREA_THRESH>
+                <USE_FACE_WARP>1</USE_FACE_WARP>
+                <FACE_VST>
+                    <USE_FACE_VST> 0 </USE_FACE_VST>
+                    <!--         iso0   iso1   iso2   iso3   iso4   iso5    iso6  iso7  -->
+                    <VST_ISO_SECTION> 50    100    200    400    700    1500    2500  4000</VST_ISO_SECTION>
+                    <!--vstDegree   blurKenerlLength skinBinaryThresh sigma-->
+                    <!--[0,2]        [3-7]             [0-255]       [0-128]-->
+                    <iso0>0.7         5                 128            1.5   </iso0>
+                    <iso1>0.7         5                 128            1.5   </iso1>
+                    <iso2>0.75        5                 128            1.5   </iso2>
+                    <iso3>0.75        5                 128            1.5   </iso3>
+                    <iso4>0.8         5                 128            1.5   </iso4>
+                    <iso5>0.85        5                 128            1.5   </iso5>
+                    <iso6>0.9         5                 128            1.5   </iso6>
+                    <iso7>0.95        3                 128            1.5   </iso7>
+                </FACE_VST>
+            </TELE_1X_MODE>
+            <TELE_2X_MODE>
+                <USE_FACE_REGISTRATION>1</USE_FACE_REGISTRATION>
+                <FACE_AREA_THRESH>250000</FACE_AREA_THRESH>
+                <USE_FACE_WARP>1</USE_FACE_WARP>
+                <FACE_VST>
+                    <USE_FACE_VST> 0 </USE_FACE_VST>
+                    <!--         iso0   iso1   iso2   iso3   iso4   iso5    iso6  iso7  -->
+                    <VST_ISO_SECTION> 50    100    200    400    700    1500    2500  4000</VST_ISO_SECTION>
+                    <!--vstDegree   blurKenerlLength skinBinaryThresh sigma-->
+                    <!--[0,2]        [3-7]             [0-255]       [0-128]-->
+                    <iso0>0.7         5                 128            1.5   </iso0>
+                    <iso1>0.7         5                 128            1.5   </iso1>
+                    <iso2>0.75        5                 128            1.5   </iso2>
+                    <iso3>0.75        5                 128            1.5   </iso3>
+                    <iso4>0.8         5                 128            1.5   </iso4>
+                    <iso5>0.85        5                 128            1.5   </iso5>
+                    <iso6>0.9         5                 128            1.5   </iso6>
+                    <iso7>0.95        3                 128            1.5   </iso7>
+                </FACE_VST>
+            </TELE_2X_MODE>
+            <QRF_MODE>
+                <USE_FACE_REGISTRATION>1</USE_FACE_REGISTRATION>
+                <FACE_AREA_THRESH>250000</FACE_AREA_THRESH>
+                <USE_FACE_WARP>1</USE_FACE_WARP>
+                <FACE_VST>
+                    <USE_FACE_VST> 1 </USE_FACE_VST>
+                    <!--         iso0   iso1   iso2   iso3   iso4   iso5    iso6  iso7  -->
+                    <VST_ISO_SECTION> 50    100    200    400    700    1500    2500  4000</VST_ISO_SECTION>
+                    <!--vstDegree   blurKenerlLength skinBinaryThresh sigma-->
+                    <!--[0,2]        [3-7]             [0-255]       [0-128]-->
+                    <iso0>1.15        5                 128            1.5   </iso0>
+                    <iso1>1.15        5                 128            1.5   </iso1>
+                    <iso2>1.15        5                 128            1.5   </iso2>
+                    <iso3>1.15        5                 128            1.5   </iso3>
+                    <iso4>1.15        5                 128            1.5   </iso4>
+                    <iso5>1.15        5                 128            1.5   </iso5>
+                    <iso6>1.15        5                 128            1.5   </iso6>
+                    <iso7>1.15        3                 128            1.5   </iso7>
+                </FACE_VST>
+            </QRF_MODE>
+            <FORE_MODE>
+                <USE_FACE_REGISTRATION>1</USE_FACE_REGISTRATION>
+                <FACE_AREA_THRESH>250000</FACE_AREA_THRESH>
+                <USE_FACE_WARP>1</USE_FACE_WARP>
+                <FACE_VST>
+                    <USE_FACE_VST> 0 </USE_FACE_VST>
+                     <!--         iso0   iso1   iso2   iso3   iso4   iso5    iso6  iso7  -->
+                    <VST_ISO_SECTION> 50    100    200    400    700    1500    2500  4000</VST_ISO_SECTION>
+                    <!--vstDegree   blurKenerlLength skinBinaryThresh sigma-->
+                    <!--[0,2]        [3-7]             [0-255]       [0-128]-->
+                    <iso0>1.00        5                 128            1.5   </iso0>
+                    <iso1>1.00        5                 128            1.5   </iso1>
+                    <iso2>1.05        7                 128            2.5   </iso2>
+                    <iso3>1.05        7                 128            2.5   </iso3>
+                    <iso4>1.05        7                 128            2.5   </iso4>
+                    <iso5>1.10        7                 128            3.5   </iso5>
+                    <iso6>1.10        7                 128            3.5   </iso6>
+                    <iso7>1.10        7                 128            3.5   </iso7>
+                </FACE_VST>
+                <FACE_SKIN_BEAUTY>
+                    <USE_FACE_SKIN_BEAUTY> 0 </USE_FACE_SKIN_BEAUTY>
+                               <!--         iso0   iso1    iso2    iso3    iso4   -->
+                    <SKIN_BEAUTY_ISO_SECTION> 50    600    2500    3000    4000</SKIN_BEAUTY_ISO_SECTION>
+                    <!--        iso0  iso1  iso2  iso3  iso4   -->
+                    <MERGE_GAIN>0.3   0.3   0.3   0.0   0.0 </MERGE_GAIN>
+                               <!--        LENGTH0  LENGTH1-->
+                    <BOX_MAX_LENGTH_SECTION>250  300 </BOX_MAX_LENGTH_SECTION>
+                    <SKIN_BINARY_THRESH> 220 </SKIN_BINARY_THRESH>
+                </FACE_SKIN_BEAUTY>
+            </FORE_MODE>
+        </FACE_STRATEGY>
+        <PP_MASK_FLAG>
+          <PP_FLAG> 0 </PP_FLAG>
+          <PP_ALL_FRAMES_ON> 0 </PP_ALL_FRAMES_ON>
+          <PP_ISO_MAX> 99999 </PP_ISO_MAX>
+        </PP_MASK_FLAG>
+        <ISO_ERROR_RANGE>
+            <THRESH_FLOOR> 0.02 </THRESH_FLOOR>
+            <THRESH_CEILING> 0.15 </THRESH_CEILING>          
+        </ISO_ERROR_RANGE>
+        <NOISE_VARIANCE_GAIN>
+            <HDRP>
+                <ISO_SECTION>50     100    200    400    800    1000    1600   2000    2400   3200    4000   5000   6400 </ISO_SECTION>
+                <K_GAIN>     0.95   0.95   0.95   0.95   1.0    1.0     1.0    1.0     1.0    1.0     1.0    1.0    1.0  </K_GAIN>
+                <B_GAIN>     1.0    1.0    1.0    1.0    1.0    1.0     1.0    1.0     1.05   1.05    1.05   1.05   1.05  </B_GAIN>
+            </HDRP>
+            <LITE>
+                <ISO_SECTION>50     100    200    400    800    1000    1600   2000    2400   3200    4000   5000   6400 </ISO_SECTION>
+                <K_GAIN>     0.98   0.98   0.98   0.98    1.0    1.0    1.0     1.0     1.0    1.0     1.0   1.0     1.0</K_GAIN>
+                <B_GAIN>     1.0    1.0    1.0    1.0     1.0    1.0     1.0    1.0     1.0    1.0     1.0    1.0    1.0  </B_GAIN>
+            </LITE>
+            <WIDE>
+                <ISO_SECTION>100    150    1500   1600   4000   6400    6400   6400    6400   6400    6400   6400   6400 </ISO_SECTION>
+                <K_GAIN>     1.0    1.0    1.0    1.0    1.0    1.0     1.0    1.0     1.0    1.0     1.0    1.0    1.0  </K_GAIN>
+                <B_GAIN>     1.5    1.0    1.0    1.5    1.5    1.5     1.5    1.5     1.5    1.5     1.5    1.5    1.5  </B_GAIN>
+            </WIDE>
+            <FORE>
+                <ISO_SECTION>50     320    800    1500   3000   4000    6400   6400    6400   6400    6400   6400   6400 </ISO_SECTION>
+                <K_GAIN>     1.0    1.0    1.0    1.0    1.0    1.0     1.0    1.0     1.0    1.0     1.0    1.0    1.0  </K_GAIN>
+                <B_GAIN>     1.0    1.0    1.0    1.0    1.0    1.0     1.0    1.0     1.0    1.0     1.0    1.0    1.0  </B_GAIN>
+            </FORE>
+        </NOISE_VARIANCE_GAIN>
+        <VST_MAX>
+            <BAYER>
+                <ISO_SECTION> 50    100    200    800    2000    6400 </ISO_SECTION>
+                <VSTMAX_GAIN_R>    1.0    1.0    1.0    1.0    1.03    1.03</VSTMAX_GAIN_R>
+                <VSTMAX_GAIN_G>    1.0    1.0    1.0    1.0    1.0    1.0</VSTMAX_GAIN_G>
+                <VSTMAX_GAIN_B>    1.0    1.0    1.0    1.0    1.03    1.03</VSTMAX_GAIN_B>
+            </BAYER>
+            <MAIN_ELLIP>
+                <ISO_SECTION> 50    100    200    800    2000    6400 </ISO_SECTION>
+                <VSTMAX_GAIN_R>    1.0    1.0    1.0    1.0    1.0    1.0</VSTMAX_GAIN_R>
+                <VSTMAX_GAIN_G>    1.0    1.0    1.0    1.0    1.0    1.0</VSTMAX_GAIN_G>
+                <VSTMAX_GAIN_B>    1.0    1.0    1.0    1.0    1.0    1.0</VSTMAX_GAIN_B>
+            </MAIN_ELLIP>
+            <WIDE_ELLIP>
+                <ISO_SECTION> 50    100    200    800    3200    6400 </ISO_SECTION>
+                <VSTMAX_GAIN_R>    1.0    1.0    1.0    1.0    1.0     1.05</VSTMAX_GAIN_R>
+                <VSTMAX_GAIN_G>    1.0    1.0    1.0    1.0    1.0     1.05</VSTMAX_GAIN_G>
+                <VSTMAX_GAIN_B>    1.0    1.0    1.0    1.0    1.0     1.05</VSTMAX_GAIN_B>
+            </WIDE_ELLIP>
+            <QUADRA>
+                <ISO_SECTION> 50    100    200    800    3200    6400 </ISO_SECTION>
+                <VSTMAX_GAIN>    1.0    1.0    1.0    1.0    1.0    1.0</VSTMAX_GAIN>
+            </QUADRA>
+            <WIDE>
+                <ISO_SECTION> 50    100    200    800    3200    6000 </ISO_SECTION>
+                <VSTMAX_GAIN>    0.95    0.95    0.95    1.0    1.0    1.05</VSTMAX_GAIN>
+            </WIDE>
+            <TELE_1X_MODE>
+                <ISO_SECTION> 50    100    200    800    3200    6400 </ISO_SECTION>
+                <VSTMAX_GAIN>    1.0    1.0    1.0    1.0    1.0    1.0</VSTMAX_GAIN>
+            </TELE_1X_MODE>
+            <TELE_2X_MODE>
+                <ISO_SECTION> 50    100    200    800    3200    6400 </ISO_SECTION>
+                <VSTMAX_GAIN>    1.0    1.0    1.0    1.0    1.0    1.0</VSTMAX_GAIN>
+            </TELE_2X_MODE>
+            <FORE>
+                <ISO_SECTION> 50    100    200    800    3200    6400 </ISO_SECTION>
+                <VSTMAX_GAIN>    1.0    1.0    1.0    1.0    1.0    1.0</VSTMAX_GAIN>
+            </FORE>
+        </VST_MAX>
+        <MTFC>
+          <WIDE_MODE>
+            <ADD_MTFC_MASK> 1 </ADD_MTFC_MASK>
+            <widthCenterShift> 0 </widthCenterShift>
+            <heightCenterShift> 0 </heightCenterShift>
+            <!--         iso0   iso1   iso2   iso3   iso4   iso5    iso6    iso7    iso8    iso9-->
+            <ISO_SECTION> 50    100    200    400    700    1000    3000    5000    5800    6400 </ISO_SECTION>
+            <!--sigmaInit  sigmaMax  rInit       rEnd        lpf_sigma   lf_ratio    skin_mf_ratio   skin_hf_ratio  body_mf_ratio   body_hf_ratio   background_mf_ratio   background_hf_ratio-->
+            <!--[0,128]    [0,128]   [0,width]   [0,height]  [0,128]     [0,128]     [0,128]         [0,128]        [0,128]         [0,128]         [0,128]               [0,128]-->
+            <iso0>64      64       100         1000        128         128          80              80            128             128             128                   128 </iso0>
+            <iso1>64      64       100         1000        128         128          80              80            128             128             128                   128 </iso1>
+            <iso2>64      64       100         1000        128         128          80              80            128             128             128                   128 </iso2>
+            <iso3>64      64       100         1000        128         128          80              80            128             128             128                   128 </iso3>
+            <iso4>64      64       100         1000        128         128          100             100           128             128             128                   128 </iso4>
+            <iso5>64      64       100         1000        128         128          100             100           128             128             128                   128 </iso5>
+            <iso6>64      64       100         1000        128         128          128             128           128             128             128                   128 </iso6>
+            <iso7>64      64       100         1000        128         128          128             128           128             128             128                   128 </iso7>
+            <iso8>64      64       100         1000        128         128          128             128           128             128             128                   128 </iso8>
+            <iso9>64      64       100         1000        128         128          128             128           128             128             128                   128 </iso9>
+            <USE_FACE_MTFC> 0 </USE_FACE_MTFC>
+          </WIDE_MODE>
+          <WIDE_ELLIP>
+            <ADD_MTFC_MASK> 1 </ADD_MTFC_MASK>
+            <widthCenterShift> 0 </widthCenterShift>
+            <heightCenterShift> 0 </heightCenterShift>
+            <!--         iso0   iso1   iso2   iso3   iso4   iso5    iso6    iso7    iso8    iso9-->
+            <ISO_SECTION> 50    100    200    400    700    1000    3000    5000    5800    6400 </ISO_SECTION>
+            <!--sigmaInit  sigmaMax  rInit       rEnd        lpf_sigma   lf_ratio    skin_mf_ratio   skin_hf_ratio  body_mf_ratio   body_hf_ratio   background_mf_ratio   background_hf_ratio-->
+            <!--[0,128]    [0,128]   [0,width]   [0,height]  [0,128]     [0,128]     [0,128]         [0,128]        [0,128]         [0,128]         [0,128]               [0,128]-->
+            <iso0>64      64       100         1000        128         128          80              80            128             128             128                   128 </iso0>
+            <iso1>64      64       100         1000        128         128          80              80            128             128             128                   128 </iso1>
+            <iso2>64      64       100         1000        128         128          80              80            128             128             128                   128 </iso2>
+            <iso3>64      64       100         1000        128         128          80              80            128             128             128                   128 </iso3>
+            <iso4>64      64       100         1000        128         128          100             100           128             128             128                   128 </iso4>
+            <iso5>64      64       100         1000        128         128          100             100           128             128             128                   128 </iso5>
+            <iso6>64      64       100         1000        128         128          128             128           128             128             128                   128 </iso6>
+            <iso7>64      64       100         1000        128         128          128             128           128             128             128                   128 </iso7>
+            <iso8>64      64       100         1000        128         128          128             128           128             128             128                   128 </iso8>
+            <iso9>64      64       100         1000        128         128          128             128           128             128             128                   128 </iso9>
+            <USE_FACE_MTFC> 0 </USE_FACE_MTFC>
+          </WIDE_ELLIP>
+          <QUAD_MODE>
+            <ADD_MTFC_MASK> 1 </ADD_MTFC_MASK>
+            <widthCenterShift> 0 </widthCenterShift>
+            <heightCenterShift> 0 </heightCenterShift>
+            <!--         iso0   iso1   iso2   iso3   iso4   iso5    iso6    iso7    iso8    iso9-->
+            <ISO_SECTION> 50    100    200    400    700    1000    3000    5000    5800    6400 </ISO_SECTION>
+            <!--sigmaInit  sigmaMax  rInit       rEnd        lpf_sigma   lf_ratio    skin_mf_ratio   skin_hf_ratio  body_mf_ratio   body_hf_ratio   background_mf_ratio   background_hf_ratio-->
+            <!--[0,255]    [0,255]   [0,width]   [0,height]  [0,128]     [0,128]     [0,128]         [0,128]        [0,128]         [0,128]         [0,128]               [0,128]-->
+            <iso0>128         128       100         1000         128         128          100             100           100             118             100                   118 </iso0>
+            <iso1>128         128       100         1000         128         128          100             100           100             118             100                   118 </iso1>
+            <iso2>128         128       100         1000         128         128          100             100           100             118             100                   118 </iso2>
+            <iso3>128         128       100         1000         128         128          100             100           100             118             100                   118 </iso3>
+            <iso4>128         128       100         1000         128         128          100             100           100             118             100                   118 </iso4>
+            <iso5>128         128       100         1000         128         128          100             100           100             118             100                   118 </iso5>
+            <iso6>128         128       100         1000         128         128          100             100           100             118             100                   118 </iso6>
+            <iso7>128         128       100         1000         128         128          100             100           100             118             100                   118 </iso7>
+            <iso8>128         128       100         1000         128         128          100             100           100             118             100                   118 </iso8>
+            <iso9>128         128       100         1000         128         128          100             100           100             118             100                   118 </iso9>
+            <USE_FACE_MTFC> 0 </USE_FACE_MTFC>
+          </QUAD_MODE>
+          <FOV_MODE>
+            <VGG_GAN_ISO_TH> 100 </VGG_GAN_ISO_TH>
+            <ADD_MTFC_MASK> 1 </ADD_MTFC_MASK>
+            <widthCenterShift> 0 </widthCenterShift>
+            <heightCenterShift> 0 </heightCenterShift>
+            <!--         iso0   iso1   iso2   iso3   iso4   iso5    iso6    iso7    iso8    iso9-->
+            <ISO_SECTION> 50    100    200    400    700    1000    3000    5000    5800    6400 </ISO_SECTION>
+            <!--sigmaInit  sigmaMax  rInit       rEnd        lpf_sigma   lf_ratio    skin_mf_ratio   skin_hf_ratio  body_mf_ratio   body_hf_ratio   background_mf_ratio   background_hf_ratio-->
+            <!--[0,255]    [0,255]   [0,width]   [0,height]  [0,128]     [0,128]     [0,128]         [0,128]        [0,128]         [0,128]         [0,128]               [0,128]-->
+            <iso0>128      192       350         500         128         128          100             100           100             118             100                   118 </iso0>
+            <iso1>128      192       350         500         128         128          100             100           100             118             100                   118 </iso1>
+            <iso2>128      192       350         500         128         128          100             100           100             118             100                   118 </iso2>
+            <iso3>128      192       350         500         128         128          100             100           100             118             100                   118 </iso3>
+            <iso4>128      192       350         500         128         128          100             100           100             118             100                   118 </iso4>
+            <iso5>128      192       350         500         128         128          100             100           100             118             100                   118 </iso5>
+            <iso6>128      192       350         500         128         128          100             100           100             118             100                   118 </iso6>
+            <iso7>128      192       350         500         128         128          100             100           100             118             100                   118 </iso7>
+            <iso8>128      192       350         500         128         128          100             100           100             118             100                   118 </iso8>
+            <iso9>128      192       350         500         128         128          100             100           100             118             100                   118 </iso9>
+            <USE_FACE_MTFC> 0 </USE_FACE_MTFC>
+          </FOV_MODE>
+          <FORE_MODE>
+            <ADD_MTFC_MASK> 1 </ADD_MTFC_MASK>
+            <widthCenterShift> 0 </widthCenterShift>
+            <heightCenterShift> 0 </heightCenterShift>
+            <!--         iso0   iso1   iso2   iso3   iso4   iso5    iso6    iso7    iso8    iso9-->
+            <ISO_SECTION> 50    100    200    400    700    1000    3000    4000    5800    6400 </ISO_SECTION>
+            <!--sigmaInit  sigmaMax  rInit       rEnd        lpf_sigma   lf_ratio    skin_mf_ratio   skin_hf_ratio  body_mf_ratio   body_hf_ratio   background_mf_ratio   background_hf_ratio-->
+            <!--[0,128]    [0,128]   [0,width]   [0,height]  [0,128]     [0,128]     [0,128]         [0,128]        [0,128]         [0,128]         [0,128]               [0,128]-->
+            <iso0>128      128       100         1000        200         128         80              80             120             120             120                   120 </iso0>
+            <iso1>128      128       100         1000        200         128         80              80             120             120             120                   120 </iso1>
+            <iso2>128      128       100         1000        200         128         80              80             120             120             120                   120 </iso2>
+            <iso3>128      128       100         1000        200         128         80              100            120             120             120                   120 </iso3>
+            <iso4>128      128       100         1000        200         128         100             100            120             120             120                   120 </iso4>
+            <iso5>128      128       100         1000        200         128         100             100            140             140             140                   140 </iso5>
+            <iso6>128      128       100         1000        200         128         128             128            140             140             140                   140 </iso6>
+            <iso7>128      128       100         1000        200         128         128             128            140             140             140                   140 </iso7>
+            <iso8>128      128       100         1000        200         128         128             128            140             140             140                   140 </iso8>
+            <iso9>128      128       100         1000        200         128         128             128            140             140             140                   140 </iso9>
+            <USE_FACE_MTFC> 1 </USE_FACE_MTFC>
+          </FORE_MODE>
+        </MTFC>
+        <GPU_ENABLE>0</GPU_ENABLE>
+        <PATCH_NUM>1</PATCH_NUM>
+        <NPU_TASK_NUM>2</NPU_TASK_NUM>
+        <NET_DATA_SHAPE>1</NET_DATA_SHAPE>
+        <NPU_MODEL_SUFFIX>dla</NPU_MODEL_SUFFIX>
+        <!--         fore       0.6x    1x      2x   tele0_1x tele0_2x lfnet   lfnet_big    tele1_1x   tele1_2x  HighRes   1x_ellip-->
+        <QUANTED_NET>0          0       1       0       0         0       0       0            0         0         0       0</QUANTED_NET>
+        <SRC_SCALE>1.0          1.0     0.00003051804378628731      1.0     1.0     1.0     1.0       1.0          1.0       1.0       1.0     1.0</SRC_SCALE>
+        <DST_SCALE>1.0          1.0     0.00003304088386357762      1.0     1.0     1.0     1.0       1.0          1.0       1.0       1.0     1.0</DST_SCALE>
+        <PATCH_WIDTH>448        576     480     480     544     576     512       676          544       576       544     576</PATCH_WIDTH>
+        <PATCH_HEIGHT>448       576     480     480     544     576     416       460          544       576       544     576</PATCH_HEIGHT>
+        <OVERLAP_WIDTH>32       32      32      32      32      48      0         0            32        32        32      128</OVERLAP_WIDTH>
+        <OVERLAP_HEIGHT>32      32      32      32      32      48      0         0            32        32        32      128</OVERLAP_HEIGHT>
+        <HDRP_MODEL_ISO_THRESH>800</HDRP_MODEL_ISO_THRESH>
+        <WIDE_BAYER_ISO_TH> 200 </WIDE_BAYER_ISO_TH>
+        <WIDE_MODE_ISO_TH> 3000 </WIDE_MODE_ISO_TH>
+        <threshCancelWarpS>-1000</threshCancelWarpS>
+        <threshCancelWarpL>1000</threshCancelWarpL>
+        <!--网络模型目录和文件名-->
+        <MODEL_PATH>/odm/etc/camera/cnnmodel/AIRAW_V2/</MODEL_PATH>
+        <MODEL_NAME>
+            <!--1x~1.9x-->
+            <QRF_MODE>airaw_qrf</QRF_MODE>
+            <HDRP_MODE>    <!--hdrp AE上与lite合一-->
+                <HDRP_NORMAL>airaw_lite</HDRP_NORMAL>
+                <HDRP_SINGLE_FRAME>airaw_lite_sf</HDRP_SINGLE_FRAME>
+            </HDRP_MODE>
+            <LITE_MODE>
+                <LITE_NORMAL>airaw_lite</LITE_NORMAL>
+                <LITE_SINGLE_FRAME>airaw_lite_sf</LITE_SINGLE_FRAME>
+            </LITE_MODE>
+            <MAIN_ELLIP_MODE>airaw_ellip</MAIN_ELLIP_MODE>
+            <WIDE_ELLIP_MODE>airaw_wide_mtfc_highiso</WIDE_ELLIP_MODE>
+            <!--2x~5.5x-->
+            <QUADRA_MODE>
+                <QUADRA_NORMAL>airaw_quad_hdr</QUADRA_NORMAL>
+                <QUADRA_HDR>airaw_quad_hdr</QUADRA_HDR>
+                <QUADRA_MTFC>airaw_quad_hdr</QUADRA_MTFC>
+                <QUADRA_MTFC_VGG_GAN>airaw_quad_hdr</QUADRA_MTFC_VGG_GAN>
+                <QUADRA_MTFC_HIGH_RES>airaw_quad_mtfc_high_res</QUADRA_MTFC_HIGH_RES>
+            </QUADRA_MODE>
+            <!--广角0.6x~1x-->
+            <WIDE_MODE>
+                <WIDE_NORMAL>airaw_wide</WIDE_NORMAL>
+                <WIDE_NORMAL_HIGHISO>airaw_wide_highiso</WIDE_NORMAL_HIGHISO>
+                <WIDE_MTFC>airaw_wide_mtfc</WIDE_MTFC>
+                <WIDE_MTFC_HIGHISO>airaw_wide_mtfc_highiso</WIDE_MTFC_HIGHISO>
+                <WIDE_SEG>airaw_wide_481_seg</WIDE_SEG>
+            </WIDE_MODE>
+            <!--tele-->
+            <TELE_MODE>
+                <TELE0>
+                    <TELE_1X>airaw_Noah_tele0_1x</TELE_1X>
+                </TELE0>
+            </TELE_MODE>
+            <!--前置-->
+            <FORE_MODE>
+                <FORE_NORMAL>airaw_fore</FORE_NORMAL>
+                <FORE_MTFC>airaw_fore_mtfc</FORE_MTFC>
+            </FORE_MODE>
+            <!--lfnet-->
+            <LFNET>
+                <LFNET_MAIN>airaw_lfnet</LFNET_MAIN>
+                <LFNET_CONVOUT>airaw_lfConvOut</LFNET_CONVOUT>
+            </LFNET>
+            <!--slcc-->
+            <SLCC>
+              <SLCC_MAIN>slcc_merge</SLCC_MAIN>
+            </SLCC>
+        </MODEL_NAME>
+    </NET>
+</Config>

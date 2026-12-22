@@ -1,0 +1,9 @@
+service neuralnetworks_hal_service_neuron_ann /vendor/bin/hw/android.hardware.neuralnetworks@1.2-service-neuron-ann-lazy
+    interface android.hardware.neuralnetworks@1.0::IDevice neuron-ann
+    interface android.hardware.neuralnetworks@1.1::IDevice neuron-ann
+    interface android.hardware.neuralnetworks@1.2::IDevice neuron-ann
+    class hal
+    user system
+    group system readproc
+    oneshot
+    disabled

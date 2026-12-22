@@ -1,0 +1,5 @@
+service nnx_service /vendor/bin/hw/vendor.huawei.hardware.nnx@1.0-service
+    interface vendor.huawei.hardware.nnx@1.0::INnxService default
+    class hal
+    user system
+    group system

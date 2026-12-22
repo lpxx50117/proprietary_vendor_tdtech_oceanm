@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CONFIG_PARA>
+        <front_rawhdr_ev value="0 -2 -4 -5 -1"/>
+        <YUV_INDEX value="1"/>
+        <NIGHT_ISO_THRESH value="5000"/>
+        <DAY_CLOSE_DRC value="0"/>
+        <DAY_CLOSE_RAWNF value="0"/>
+        <DAY_CLOSE_LSC value="0"/>
+        <NIGHT_CLOSE_DRC value="0"/>
+        <NIGHT_CLOSE_RAWNF value="1"/>
+        <NIGHT_CLOSE_LSC value="0"/>
+</CONFIG_PARA>

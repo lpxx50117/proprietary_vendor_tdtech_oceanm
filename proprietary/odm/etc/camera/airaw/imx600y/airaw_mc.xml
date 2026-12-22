@@ -1,0 +1,869 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--HDR+2.0 Cmode_3.1_xml_3.6_1810061904-->
+<Config>
+    <Global>
+        <!--0,1-->
+        <MFNRBypass>0</MFNRBypass>
+        <SLFBypass>0</SLFBypass>
+        <HDRBypass>0</HDRBypass>
+        <VividHDRBypass>1</VividHDRBypass>
+        <NetProcessBypass>0</NetProcessBypass>
+        <EISBypass>1</EISBypass>
+        <SegMaskBypass>0</SegMaskBypass>
+        <SLCCBypass>1</SLCCBypass>
+   </Global>
+
+    <BypassNet>
+        <lvThresh>400</lvThresh>
+    </BypassNet>
+
+    <FrameAbnomal>
+        <thLV>0.8 1.2</thLV>
+    </FrameAbnomal>
+
+    <LOWRES>
+      <WIDE_MODE>
+        <UseLowRes>1</UseLowRes>
+        <!--[0 , 1]-->
+        <DownSampleRatio>1.414</DownSampleRatio>
+        <!--[0 , 2]-->
+      </WIDE_MODE>
+      <WIDE_BAYER_MODE>
+        <UseLowRes>1</UseLowRes>
+        <!--[0 , 1]-->
+        <DownSampleRatio>1.414</DownSampleRatio>
+        <!--[0 , 1]-->
+      </WIDE_BAYER_MODE>
+      <WIDE_ELLIP_MODE>
+        <UseLowRes>1</UseLowRes>
+        <!--[0 , 1]-->
+        <DownSampleRatio>1.414</DownSampleRatio>
+        <!--[0 , 1]-->
+      </WIDE_ELLIP_MODE>
+    </LOWRES>
+  
+    <SLCC>
+        <MaskSwitch>1</MaskSwitch>
+        <HDRP>
+            <Thr1>150</Thr1>  <!--[0 , 255]-->
+            <Delt>50</Delt>  <!--[0 , 255]-->
+        </HDRP>
+        <MAIN_ELLIP>
+            <Thr1>150</Thr1>  <!--[0 , 255]-->
+            <Delt>50</Delt>  <!--[0 , 255]-->
+        </MAIN_ELLIP>
+        <WIDE_ELLIP>
+            <Thr1>150</Thr1>  <!--[0 , 255]-->
+            <Delt>50</Delt>  <!--[0 , 255]-->
+        </WIDE_ELLIP>
+        <TELE>
+            <Thr1>150</Thr1>  <!--[0 , 255]-->
+            <Delt>50</Delt>  <!--[0 , 255]-->
+        </TELE>
+    </SLCC>
+  
+    <BLC>
+        <LENS_TYPE_A>_largen_1d0</LENS_TYPE_A> <!--LENS_TYPE_LARGEN-->
+        <LENS_TYPE_B></LENS_TYPE_B> <!--LENS_TYPE_KT-->
+        <LENS_TYPE_C>_largen_1d1</LENS_TYPE_C> <!--LENS_TYPE_SUNNY-->
+        <LENS_TYPE_D></LENS_TYPE_D> <!--LENS_TYPE_GSEO-->
+        <QUADRA>
+            <UseBlMap>0</UseBlMap>
+            <BlendIsoTh>800</BlendIsoTh>  <!--[0 , 6400]-->
+            <UseManualBlMap>0</UseManualBlMap>
+            <ManualBlMapIsoTh>0</ManualBlMapIsoTh> <!--[0 , 6400]-->
+            <FixedBl>
+                <iso>   50        100      200      400      800      1200     1600     2000     2400     2800     6400</iso>
+                <iso_bl_r> 63.6860  63.6624  63.6271  63.6650  63.7969  63.6488  63.5446  63.4389  63.2726  63.0039 </iso_bl_r>
+                <iso_bl_gr>63.6830  63.6669  63.6443  63.7139  63.9307  63.8347  63.8552  63.7990  63.6906  63.5308 </iso_bl_gr>
+                <iso_bl_gb>63.6761  63.6544  63.6238  63.6819  63.8656  63.7322  63.7118  63.6186  63.4674  63.2769 </iso_bl_gb>
+                <iso_bl_b> 63.6907  63.6709  63.6429  63.6911  63.8477  63.7280  63.6479  63.5632  63.4240  63.1825 </iso_bl_b>
+            </FixedBl>
+        </QUADRA>
+        <HDRP>
+            <UseBlMap>0</UseBlMap>
+            <BlendIsoTh>800</BlendIsoTh> <!--[0 , 6400]-->
+            <UseManualBlMap>0</UseManualBlMap> 
+            <ManualBlMapIsoTh>0</ManualBlMapIsoTh> <!--[0 , 6400]-->
+            <FixedBl>
+                <!--<iso>    50       50       100      200      250      400      450      800       850     1600     1650     2400     2450     3200    4800      4850     6400    30000       </iso>
+                <iso_bl_r> 64.0625  64.0625   64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  63.9375  63.9375  63.8750  63.9375  63.9375  63.8750  63.8750  63.8750 </iso_bl_r>
+                <iso_bl_gr>64.0625  64.0625   64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  63.9375  63.9375  63.8750  63.9375  63.9375  63.8750  63.8750  63.8750 </iso_bl_gr>
+                <iso_bl_gb>64.0625  64.0625   64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  63.9375  63.9375  63.8750  63.9375  63.9375  63.8750  63.8750  63.8750 </iso_bl_gb>
+                <iso_bl_b> 64.0625  64.0625   64 .0625  64.0625  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  63.9375  64.0000  64.0000  64.0000  64.0000  64.0000 </iso_bl_b>-->
+                <iso>    50       100      200      400      800      1600      2400      3200       4800       6400      </iso>
+                <iso_bl_r> 64.0000  64.0000  64.0000  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_r>
+                <iso_bl_gr>64.0000  64.0000  63.7500  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_gr>
+                <iso_bl_gb>64.0000  64.0000  63.7500  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_gb>
+                <iso_bl_b> 64.0000  64.0000  64.0000  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_b>
+            </FixedBl>
+        </HDRP>
+        <LITE>
+            <UseBlMap>0</UseBlMap>
+            <BlendIsoTh>800</BlendIsoTh> <!--[0 , 6400]-->
+            <UseManualBlMap>0</UseManualBlMap> 
+            <ManualBlMapIsoTh>0</ManualBlMapIsoTh> <!--[0 , 6400]-->
+            <FixedBl>
+                <iso>    50       100      200      400      800      1600      2400      3200       4800       6400      </iso>
+                <iso_bl_r> 64.0000  64.0000  64.0000  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_r>
+                <iso_bl_gr>64.0000  64.0000  63.7500  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_gr>
+                <iso_bl_gb>64.0000  64.0000  63.7500  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_gb>
+                <iso_bl_b> 64.0000  64.0000  64.0000  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_b>
+            </FixedBl>
+        </LITE>
+        <MAIN_ELLIP>
+            <UseBlMap>0</UseBlMap>
+            <BlendIsoTh>800</BlendIsoTh> <!--[0 , 6400]-->
+            <UseManualBlMap>0</UseManualBlMap> 
+            <ManualBlMapIsoTh>0</ManualBlMapIsoTh> <!--[0 , 6400]-->
+            <FixedBl>
+                <!--<iso>    50       50       100      200      250      400      450      800       850     1600     1650     2400     2450     3200    4800      4850     6400    30000       </iso>
+                <iso_bl_r> 64.0625  64.0625   64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  63.9375  63.9375  63.8750  63.9375  63.9375  63.8750  63.8750  63.8750 </iso_bl_r>
+                <iso_bl_gr>64.0625  64.0625   64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  63.9375  63.9375  63.8750  63.9375  63.9375  63.8750  63.8750  63.8750 </iso_bl_gr>
+                <iso_bl_gb>64.0625  64.0625   64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  63.9375  63.9375  63.8750  63.9375  63.9375  63.8750  63.8750  63.8750 </iso_bl_gb>
+                <iso_bl_b> 64.0625  64.0625   64 .0625  64.0625  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  64.0000  63.9375  64.0000  64.0000  64.0000  64.0000  64.0000 </iso_bl_b>-->
+                <iso>    50       100      200      400      800      1600      2400      3200       4800       6400      </iso>
+                <iso_bl_r> 64.0000  64.0000  64.0000  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_r>
+                <iso_bl_gr>64.0000  64.0000  63.7500  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_gr>
+                <iso_bl_gb>64.0000  64.0000  63.7500  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_gb>
+                <iso_bl_b> 64.0000  64.0000  64.0000  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_b>
+            </FixedBl>
+        </MAIN_ELLIP>
+        <WIDE_ELLIP>
+            <UseBlMap>0</UseBlMap>
+            <BlendIsoTh>800</BlendIsoTh> <!--[0 , 6400]-->
+            <UseManualBlMap>0</UseManualBlMap> 
+            <ManualBlMapIsoTh>0</ManualBlMapIsoTh> <!--[0 , 6400]-->
+            <FixedBl>
+                <iso>    50       100      200      400      800      1600      2400      3200       4800       6400      </iso>
+                <iso_bl_r> 64.0000  64.0000  64.0000  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.5000 </iso_bl_r>
+                <iso_bl_gr>64.0000  64.0000  63.7500  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_gr>
+                <iso_bl_gb>64.0000  64.0000  63.7500  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_gb>
+                <iso_bl_b> 64.0000  64.0000  64.0000  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.5000 </iso_bl_b>
+            </FixedBl>
+        </WIDE_ELLIP>
+        <QRF>
+            <UseBlMap>0</UseBlMap>
+            <BlendIsoTh>800</BlendIsoTh> <!--[0 , 6400]-->
+            <UseManualBlMap>0</UseManualBlMap> <!--[0]-->
+            <ManualBlMapIsoTh>800</ManualBlMapIsoTh> <!--[0 , 6400]-->
+            <FixedBl>
+                <iso>    50       100      200      400      800      1600      2400      3200       4800       6400      </iso>
+                <iso_bl_r> 64.0000  64.0000  64.0000  64.0000  64.0000   64.0000   63.7500    63.7500    63.7500    63.5000 </iso_bl_r>
+                <iso_bl_gr>64.0000  64.0000  64.0000  64.0000  64.0000   64.0000   63.7500    63.7500    63.7500    63.5000 </iso_bl_gr>
+                <iso_bl_gb>64.0000  64.0000  64.0000  64.0000  64.0000   64.0000   63.7500    63.7500    63.7500    63.5000 </iso_bl_gb>
+                <iso_bl_b> 64.0000  64.0000  64.0000  64.0000  64.0000   64.0000   63.7500    64.0000    63.7500    63.7500 </iso_bl_b>
+            </FixedBl>
+        </QRF>
+        <TELE>
+            <UseBlMap>0</UseBlMap>
+            <BlendIsoTh>800</BlendIsoTh> <!--[0 , 6400]-->
+            <UseManualBlMap>0</UseManualBlMap> <!--[0]-->
+            <ManualBlMapIsoTh>800</ManualBlMapIsoTh> <!--[0 , 6400]-->
+            <FixedBl>
+                <iso>   2400   2800   3200   6400   </iso>
+                <iso_bl_r> 64.0   64.0   64.0   64.0</iso_bl_r>
+                <iso_bl_gr>64.0   64.0   64.0   64.0</iso_bl_gr>
+                <iso_bl_gb>64.0   64.0   64.0   64.0</iso_bl_gb>
+                <iso_bl_b> 64.0   64.0   64.0   64.0</iso_bl_b>
+                <expo>         100   300   600   1000   2000</expo>
+                <expo_bl_r> 64.0  64.0  64.0  64.0  64.0   64.0</expo_bl_r>
+                <expo_bl_gr>64.0  64.0  64.0  64.0  64.0   64.0</expo_bl_gr>
+                <expo_bl_gb>64.0  64.0  64.0  64.0  64.0   64.0</expo_bl_gb>
+                <expo_bl_b> 64.0  64.0  64.0  64.0  64.0   64.0</expo_bl_b>
+            </FixedBl>
+        </TELE>
+        <WIDE>
+            <UseBlMap>0</UseBlMap>
+            <BlendIsoTh>800</BlendIsoTh>
+            <!--[0 , 6400]-->
+            <UseManualBlMap>0</UseManualBlMap>
+            <!--[0]-->
+            <ManualBlMapIsoTh>800</ManualBlMapIsoTh>
+            <!--[0 , 6400]-->
+            <FixedBl>
+              <iso>    50       100      200      400      800      1600      2400      3200       4800       6400      </iso>
+              <iso_bl_r> 64.0000  64.0000  64.0000  64.0000  64.0000   64.0000   63.7500    63.7500    63.7500    63.5000 </iso_bl_r>
+              <iso_bl_gr>64.0000  64.0000  64.0000  64.0000  64.0000   64.0000   63.7500    63.7500    63.7500    63.5000 </iso_bl_gr>
+              <iso_bl_gb>64.0000  64.0000  64.0000  64.0000  64.0000   64.0000   63.7500    63.7500    63.7500    63.5000 </iso_bl_gb>
+              <iso_bl_b> 64.0000  64.0000  64.0000  64.0000  64.0000   64.0000   63.7500    64.0000    63.7500    63.7500 </iso_bl_b>
+            </FixedBl>
+        </WIDE>
+        <WIDE_BAYER>
+            <UseBlMap>0</UseBlMap>
+            <BlendIsoTh>800</BlendIsoTh>
+            <!--[0 , 6400]-->
+            <UseManualBlMap>0</UseManualBlMap>
+            <ManualBlMapIsoTh>800</ManualBlMapIsoTh>
+            <!--[0 , 6400]-->
+            <FixedBl>
+                <iso>    50       100      200      400      800      1600      2400      3200       4800       6400      </iso>
+                <iso_bl_r> 64.0000  64.0000  64.0000  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_r>
+                <iso_bl_gr>64.0000  64.0000  63.7500  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_gr>
+                <iso_bl_gb>64.0000  64.0000  63.7500  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_gb>
+                <iso_bl_b> 64.0000  64.0000  64.0000  63.7500  63.7500   64.0000   64.0000    64.0000    64.0000    64.0000 </iso_bl_b>
+            </FixedBl>
+        </WIDE_BAYER>
+        <FORE>
+            <UseBlMap>0</UseBlMap>
+            <BlendIsoTh>800</BlendIsoTh> <!--[0 , 6400]-->
+            <UseManualBlMap>0</UseManualBlMap> <!--[0]-->
+            <ManualBlMapIsoTh>2400</ManualBlMapIsoTh> <!--[0 , 6400]-->
+            <FixedBl>
+                <iso>    50       100      200      400      800      1600      2400      3200       4800       6400      </iso>
+                <iso_bl_r> 64.0000  64.0625  64.1250  64.1250  64.1250   64.3125   64.5000    64.6875    64.8125    64.8750 </iso_bl_r>
+                <iso_bl_gr>64.0000  64.0625  64.1250  64.1250  64.1250   64.3125   64.5625    64.8125    64.9375    65.0000 </iso_bl_gr>
+                <iso_bl_gb>64.0000  64.0625  64.1250  64.1250  64.1250   64.1875   64.3750    64.5625    64.6875    64.6875 </iso_bl_gb>
+                <iso_bl_b> 64.0000  64.0625  64.1250  64.1250  64.1250   64.2500   64.3750    64.6250    64.7500    64.7500 </iso_bl_b>
+            </FixedBl>
+        </FORE>
+    </BLC>
+
+    <MFNR>
+        <TC>
+            <min_eigenvalue>3</min_eigenvalue>  <!--[0 , 255]-->
+            <min_determinant>0.01</min_determinant>   <!--[0.001f , 8.0f]-->
+            <min_displacement>0.01</min_displacement>  <!--[0.01f , 1.0f]-->
+            <max_iterations>30</max_iterations>   <!--[1 , 255]-->
+            <max_residue>20.0</max_residue>   <!--[0.0f , 255.0f]-->
+            <step_factor>1.0</step_factor>    <!--[1.0f , 16.0f]-->
+            <subsampling>2</subsampling>   <!--[2 , 4]-->
+            <divnum_x>16</divnum_x>    <!--[2 , 20] -->
+            <divnum_y>16</divnum_y>    <!--[2 , 20]-->
+            <fnum_block>3</fnum_block>  <!--[1 , 8]-->
+            <multipleBackPoint>1</multipleBackPoint><!--[0 , ]-->
+            <sizeParams>
+                <!--        thSize     mindist    windowWidth   windowHeight   nPyramidLevels  -->
+                <!--                  [3 , 21]    [3 , 21]       [3 , 21]         [1, 8]     -->
+                <param0>     1200        11          11             11                4      </param0>
+                <param1>     600         11          11             11                4      </param1>
+                <param2>     280          7          11             11                2      </param2>
+                <param3>     160          7          11             11                1      </param3>
+                <param4>      60          7          11             11                1      </param4>
+            </sizeParams>
+        </TC>
+        <RANSAC_PARAM>
+            <max_iters>150</max_iters>   <!--[1 , 1024]-->
+            <threshold>3.0</threshold>   <!--[0.1f , 16.0f]-->
+            <confidence>0.9995</confidence>   <!--(0.0f , 1.0f]-->
+        </RANSAC_PARAM>
+        <GHOST_PARAMS>
+            <iso>       100     200   400    800    1600   2400   3200   6400     </iso> <!-- iso threshold for th0~th7 -->
+            <factor>    1.000   1.000 1.000  1.000  1.000  1.000  1.000  1.000    </factor>  <!-- factor,dark_level:[1.0,2.0]; c:(0,2047] -->
+            <dark_level>1.500   2.000 2.000  2.000  2.000  2.000  2.000  2.000    </dark_level>
+            <c>         5.000   6.000 8.000  12.000 18.000 28.000 36.000 72.000   </c>
+        </GHOST_PARAMS>
+        <EXCEPTION_HANDLER>
+            <iso>                 100     200     400     800     1600    2400    3200    6400  </iso> <!-- iso threshold for th0~th7 -->
+            <thresh_rotate>       0.05    0.05    0.05    0.05    0.05    0.05    0.05    0.05   </thresh_rotate>   <!--[0.0,9.0]-->
+            <thresh_translate>    50      50      50      50      50      50      50      50 </thresh_translate><!--[0.0,1024.0]-->
+            <thresh_zoom>         0.0001  0.0001  0.0001  0.0001  0.0001  0.0001  0.0001  0.0001</thresh_zoom><!--[0.0,0.00025]-->
+            <thresh_num_feature>  10      10      10      10      10      10      10      10     </thresh_num_feature><!--[5,255]-->
+            <thresh_contrast>     50      50      50      50      50      50      50      50    </thresh_contrast><!--[0,100]-->
+        </EXCEPTION_HANDLER>
+        <SMALL_MOVEMENT>
+            <ratioMinimal>  0.25 0.2 0.4 </ratioMinimal>
+            <iso>                 100        200       400       800       1600      2400      3200       6400  </iso>
+            <!-- iso threshold for th0~th7 -->
+            <threshRotate>        0.004     0.004     0.004     0.004     0.004     0.004      0.004     0.004  </threshRotate>
+            <!--[0.0,9.0]-->
+            <threshTranslate>      4            4          4         4        4        4          4         4 </threshTranslate>
+            <!--[0.0,1024.0]-->
+            <threshZoom>         0.000002  0.000002   0.000002  0.000002  0.000002  0.000002  0.000002  0.000002</threshZoom>
+            <!--[0.0,0.00025]-->
+        </SMALL_MOVEMENT>
+        <slf_t>
+            <well_expo_long>  0.5 </well_expo_long>    <!--[0.0,1.0]-->
+            <well_expo_short> 0.5 </well_expo_short>   <!--[0.0,1.0]-->
+            <onlyLongDebug>  0  </onlyLongDebug>   <!--{0,1}-->
+        </slf_t>
+        <!--[0,20]-->
+        <single_frameIndex>  2  </single_frameIndex>
+        <bypassTripod>  1  </bypassTripod>
+        <!--         ISO         Luma    thresh-->
+        <!--        [50,3200]   [0,255]  [0,255] -->
+        <seg_params> 50  100    80  120  1  54</seg_params>
+        <!--                    run       gamma          -->
+        <!--                   {0,1}      [0, ]/1000     -->
+        <BrightnessNormalize>    1         450       </BrightnessNormalize>
+    </MFNR>
+
+    <FovFusion>
+      <ISO0>
+          <iso_value>512</iso_value>
+          <transition_size>96</transition_size>
+          <of_error_var_low>3</of_error_var_low>
+          <of_error_var_high>60</of_error_var_high>
+          <of_error_diff_low>4</of_error_diff_low>
+          <of_error_diff_high>255</of_error_diff_high>
+          <of_error_min>0</of_error_min>
+          <dif_contrast_thr>0.57</dif_contrast_thr>
+          <adddetail_ratio>5.0</adddetail_ratio>
+          <adddetail_gf_eps>0.05</adddetail_gf_eps>
+          <eps_scale>10</eps_scale>
+          <pat_size>512</pat_size>
+          <over_lap>32</over_lap>
+          <fov_model_version>FUSION_HDRP_NET_V8_RGB1</fov_model_version>
+          <dumpFovEnable>0</dumpFovEnable>
+          <use_colorbase>0</use_colorbase>
+          <fov_tele_airaw>1</fov_tele_airaw>
+          <use_de_net>0</use_de_net>
+          <de_model_version>v3fd_v4</de_model_version>
+          <de_checkpoint>v3fd_v4_outdoor</de_checkpoint>
+          <fusion_net>
+              <subfix>.om</subfix>
+              <name>/odm/etc/camera/cnnmodel/AIRAW_V2/FUSION_HDRP_NET_RGB</name>
+              <patch_w>576</patch_w>
+              <patch_h>800</patch_h>
+              <padding>32</padding>
+          </fusion_net>
+      </ISO0>
+      <ISO1>
+          <iso_value>1024</iso_value>
+          <transition_size>96</transition_size>
+          <of_error_var_low>3</of_error_var_low>
+          <of_error_var_high>60</of_error_var_high>
+          <of_error_diff_low>4</of_error_diff_low>
+          <of_error_diff_high>255</of_error_diff_high>
+          <of_error_min>0</of_error_min>
+          <dif_contrast_thr>0.57</dif_contrast_thr>
+          <adddetail_ratio>5.0</adddetail_ratio>
+          <adddetail_gf_eps>0.05</adddetail_gf_eps>
+          <eps_scale>10</eps_scale>
+          <pat_size>512</pat_size>
+          <over_lap>32</over_lap>
+          <fov_model_version>FUSION_HDRP_NET_V8_RGB1</fov_model_version>
+          <dumpFovEnable>0</dumpFovEnable>
+          <use_colorbase>0</use_colorbase>
+          <fov_tele_airaw>1</fov_tele_airaw>
+          <use_de_net>0</use_de_net>
+          <de_model_version>v3fd_v4</de_model_version>
+          <de_checkpoint>v3fd_v4_indoor</de_checkpoint>
+          <fusion_net>
+              <subfix>.om</subfix>
+              <name>/odm/etc/camera/cnnmodel/AIRAW_V2/FUSION_HDRP_NET_RGB</name>
+              <patch_w>576</patch_w>
+              <patch_h>800</patch_h>
+              <padding>32</padding>
+          </fusion_net>
+      </ISO1>
+      <ISO2>
+          <iso_value>2048</iso_value>
+          <transition_size>96</transition_size>
+          <of_error_var_low>3</of_error_var_low>
+          <of_error_var_high>60</of_error_var_high>
+          <of_error_diff_low>4</of_error_diff_low>
+          <of_error_diff_high>255</of_error_diff_high>
+          <of_error_min>0</of_error_min>
+          <dif_contrast_thr>0.57</dif_contrast_thr>
+          <adddetail_ratio>5.0</adddetail_ratio>
+          <adddetail_gf_eps>0.05</adddetail_gf_eps>
+          <eps_scale>10</eps_scale>
+          <pat_size>512</pat_size>
+          <over_lap>32</over_lap>
+          <fov_model_version>FUSION_HDRP_NET_V8_RGB1</fov_model_version>
+          <dumpFovEnable>0</dumpFovEnable>
+          <use_colorbase>0</use_colorbase>
+          <fov_tele_airaw>1</fov_tele_airaw>
+          <use_de_net>0</use_de_net>
+          <de_model_version>v3fd_v4</de_model_version>
+          <de_checkpoint>v3fd_v4_indoor</de_checkpoint>
+          <fusion_net>
+              <subfix>.om</subfix>
+              <name>/odm/etc/camera/cnnmodel/AIRAW_V2/FUSION_HDRP_NET_RGB</name>
+              <patch_w>576</patch_w>
+              <patch_h>800</patch_h>
+              <padding>32</padding>
+          </fusion_net>
+      </ISO2>
+    </FovFusion>
+  
+    <DgainFusion>
+        <!--         light_lev    run    dgain   weightRefine   weightFusion  -->
+        <!--        [0,1280000]   {0,1}  [1,256]  [0, 1024]       [0, 1024]    -->
+        <param0>        0          1      16     20 28 0 1024    300 600 0 1024      </param0>
+        <param1>        4          1      16     20 28 0 1024    300 600 0 1024      </param1>
+        <param2>        8          1      16     20 28 0 1024    300 600 0 1024      </param2>
+        <param3>        20         1      16     20 28 0 1024    300 600 0 1024      </param3>
+        <param4>        50         1      16     20 28 0 1024    300 600 0 1024      </param4>
+        <param5>        100        1      16     20 28 0 1024    300 600 0 1024      </param5>
+        <param6>        600        1      16     20 28 0 1024    300 600 0 1024      </param6>
+        <param7>        4000       1      16     20 28 0 1024    300 600 0 1024      </param7>
+        <param8>        20000      1      16     20 28 0 1024    300 600 0 1024      </param8>
+        <param9>        40000      1      16     20 28 0 1024    300 600 0 1024      </param9>
+        <param10>       80000      1      16     20 28 0 1024    300 600 0 1024      </param10>
+        <param11>       160000     1      16     20 28 0 1024    300 600 0 1024      </param11>
+        <param12>       320000     1      16     20 28 0 1024    300 600 0 1024      </param12>
+        <param13>       640000     1      16     20 28 0 1024    300 600 0 1024      </param13>
+    </DgainFusion>
+    <DRE>
+        <BAYER_MODE>
+            <!--      runHoleFill  thMaskHole    windowSize  erosionR   dilationR   surfaceR boxfilterR   holeMaskTh   -->
+            <!--         {0,1}     [0,255]       [0,3000]    [1,3000]   [1, 3000]   [1,100]  [1, 50]    [1, 100000]  -->
+            <HOLE_FILL>   1         240            326          1          150       35         20          100       </HOLE_FILL>
+          
+            <LONG_FUSION>
+                <!--      expo & iso    run    dark_ratio*256    thresh_binary      r_dil   betaDarkLevel*256 betaSigma*256   weight_lut_fusion   th_fusion_sl   coef_dark_level  ev_th    flagFusionYUV      weightParamsSLF    betaC   numValidPoints  thExpoValid-->
+            <!--  0~2 expo; others iso {0,1}     [0,4096]         [0,256]           [1,8]      [1, ]                  [1,]          [0  1024]           [0  1024]        [0  1024]     [0  2000]    {0,1}       [0,1024]/1024     [1, 16383]               [0, ]    -->
+            <param0>    5000             1        256               150               3          160                 3000        10  20  0   1024          10               100         30  50     1  1  1      8  15  10 1024     30           4           45   </param0>
+            <param1>    1000             1        256               150               2          180                 3000        10  20  0   1024          10               100         30  50     1  1  1      8  15  10 1024     30           5           45   </param1>
+            <param2>    200              1        256               180               3          280                 3500        10  20  0   1024          10               256         30  50     1  1  1      8  15  10 1024     30           5           45   </param2>
+            <param3>    50               1        256               180               3          220                 2800        10  20  0   1024          10               256         30  50     1  1  1      8  15  10 1024     30           5           45   </param3>
+            <param4>    100              1        256               180               3          200                 2000        10  20  0   1024          10               256         30  50     1  1  1      8  15  10 1024     30           5           45   </param4>
+            <param5>    200              0        256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param5>
+            <param6>    400              0        256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param6>
+            <param7>    700              0        256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param7>
+            <param8>    1000             0        256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param8>
+            <param9>    3000             0        256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param9>
+            <param10>   6000             0        256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param10>
+            <param11>   12800            0        256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param11>
+            <param12>   26000            0        256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param12>
+            </LONG_FUSION>
+            <ESHORT_FUSION>
+                <!--         light_lev         run     threshExpo overExposureThCoef    sigma           kLength  weightMultiScale      rangeValid  Red light diffChRB  rDil   betaDarkLevel*256 betaSigma*256   betaC       weightFusion      BlendEShortCFGParam: rDil kLength sigma   weightBlend   H_Matrix_Thresh PointTraceCheck   ratioHoleCheck EroDilParams         SmoothWeightValue          -->
+                <!--            [0,1280000]   {0,1}     {0, }    [1,100000]/1000     [0,  ]/100       [1, 52]     [0, 256]          [0, 1000]/1000  [0, 1000]/1000    [1,10]     [1, ]                  [1,]     [1, 16383]      [0, 10000]/1000  [1,100]   [1, 52] [0,  ]/100      [1,16383]                            /100              /1000         [0, ]        [0, ]  [1,52]  /100   [0, ]  -->
+                <param0>            0           1        6000        950              500 1000         13 49      80 100 76             400 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500        0 0 0        900 900  15     500    0 3840   </param0>
+                <param1>            4           1        6000        950              500 1000         13 49      80 100 76             400 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500        0 0 0        900 900  15     500    0 3840   </param1>
+                <param2>            8           1        6000        950              500 1000         13 49      80 100 76             400 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500        0 0 0        900 900  15     500    0 3840   </param2>
+                <param3>            20          1        6000        950              500 1000         13 49      80 100 76             300 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500        0 0 0        900 900  15     500    0 3840   </param3>
+                <param4>            50          1        6000        950              500 1000         13 49      80 100 76             300 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500        0 0 0        900 900  15     500    0 3840   </param4>
+                <param5>            100         1        6000        950              500 1000         13 49      80 100 76             200 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500        0 0 0        900 900  15     500    0 3840   </param5>
+                <param6>            600         1        6000        950              500 1000         13 49      80 100 76             150 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500        0 0 0        900 900  15     500    0 3840   </param6>
+                <param7>            4000        1        6000        950              500 1000         13 49      80 100 76             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500        0 0 0        900 900  15     500    0 3840   </param7>
+                <param8>            20000       1        6000        950              500 1000         13 49      80 100 76             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500        0 0 0        900 900  15     500    0 3840   </param8>
+                <param9>            40000       1        6000        950              500 1000         13 49      80 100 76             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500        0 0 0        900 900  15     500    0 3840   </param9>
+                <param10>           80000       1        6000        950              500 1000         13 49      80 100 76             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500        0 0 0        900 900  15     500    0 3840   </param10>
+                <param11>           160000      1        6000        950              500 1000         13 49      80 100 76             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500        0 0 0        900 900  15     500    0 3840   </param11>
+                <param12>           320000      1        6000        950              500 1000         13 49      80 100 76             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500        0 0 0        900 900  15     500    0 3840   </param12>
+                <param13>           640000      1        6000        950              500 1000         13 49      80 100 76             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500        0 0 0        900 900  15     500    0 3840   </param13>
+            </ESHORT_FUSION>
+        </BAYER_MODE>
+        <QUADRA_MODE>
+          <!--      runHoleFill  thMaskHole    windowSize  erosionR   dilationR   surfaceR boxfilterR   holeMaskTh   -->
+          <!--         {0,1}     [0,255]       [0,3000]    [1,3000]   [1, 3000]   [1,100]  [1, 50]    [1, 100000]  -->
+          <HOLE_FILL>   1         240            326          1          150       35         20          100       </HOLE_FILL>
+
+          <LONG_FUSION>
+                <!--      expo & iso    run  dark_ratio*256    thresh_binary      r_dil   betaDarkLevel*256 betaSigma*256   weight_lut_fusion   th_fusion_sl   coef_dark_level  ev_th    flagFusionYUV      weightParamsSLF    betaC   numValidPoints thExpoValid-->
+          <!--  0~2 expo; others iso {0,1}   [0,4096]         [0,256]           [1,8]      [1, ]                  [1,]          [0  1024]           [0  1024]        [0  1024]     [0  2000]    {0,1}       [0,1024]/1024     [1, 16383]                [0, ]    -->
+          <param0>    5000             0      256               150               3          160                 3000        10  20  0   1024          10               100         30  50     0  1  1      8  15  10 1024     30           4            45   </param0>
+          <param1>    1000             0      256               150               2          180                 3000        10  20  0   1024          10               100         30  50     0  1  1      8  15  10 1024     30           5            45   </param1>
+          <param2>    200              0      256               180               3          280                 3500        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5            45   </param2>
+          <param3>    50               0      256               180               3          220                 2800        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5            45   </param3>
+          <param4>    100              0      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5            45   </param4>
+          <param5>    200              0      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5            45   </param5>
+          <param6>    400              0      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5            45   </param6>
+          <param7>    700              0      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5            45   </param7>
+          <param8>    1000             0      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5            45   </param8>
+          <param9>    3000             0      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5            45   </param9>
+          <param10>   6000             0      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5            45   </param10>
+          <param11>   12800            0      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5            45   </param11>
+          <param12>   26000            0      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5            45   </param12>
+            </LONG_FUSION>
+            <ESHORT_FUSION>
+                <!--         light_lev         run     threshExpo overExposureThCoef    sigma           kLength  weightMultiScale      rangeValid  Red light diffChRB  rDil   betaDarkLevel*256 betaSigma*256   betaC       weightFusion      BlendEShortCFGParam: rDil kLength sigma   weightBlend   H_Matrix_Thresh  PointTraceCheck    ratioHoleCheck EroDilParams        SmoothWeightValue          -->
+                <!--            [0,1280000]   {0,1}     {0, }    [1,100000]/1000     [0,  ]/100       [1, 52]     [0, 256]          [0, 1000]/1000  [0, 1000]/1000    [1,10]     [1, ]                  [1,]     [1, 16383]      [0, 10000]/1000  [1,100]   [1, 52] [0,  ]/100      [1,16383]                             /100               /1000         [0, ]       [0, ]  [1,52]  /100   [0, ]  -->
+                <param0>            0           0        6000        950              500 1000         13 49      153 76 27             400 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10        1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param0>
+                <param1>            4           0        6000        950              500 1000         13 49      153 76 27             400 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10        1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param1>
+                <param2>            8           0        6000        950              500 1000         13 49      153 76 27             400 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10        1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param2>
+                <param3>            20          0        6000        950              500 1000         13 49      153 76 27             300 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10        1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param3>
+                <param4>            50          0        6000        950              500 1000         13 49      153 76 27             300 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10        1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param4>
+                <param5>            100         0        6000        950              500 1000         13 49      153 76 27             200 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10        1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param5>
+                <param6>            600         0        6000        950              500 1000         13 49      153 76 27             150 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10        1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param6>
+                <param7>            4000        0        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10        1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param7>
+                <param8>            20000       0        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10        1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param8>
+                <param9>            40000       0        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10        1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param9>
+                <param10>           80000       0        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10        1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param10>
+                <param11>           160000      0        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10        1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param11>
+                <param12>           320000      0        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10        1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param12>
+                <param13>           640000      0        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10        1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param13>
+            </ESHORT_FUSION>
+        </QUADRA_MODE>
+        <TELE_MODE>
+          <!--      runHoleFill  thMaskHole    windowSize  erosionR   dilationR   surfaceR boxfilterR  holeMaskTh    -->
+          <!--         {0,1}     [0,255]       [0,3000]    [1,3000]   [1, 3000]   [1,100]  [1, 50]   [1, 100000]   -->
+          <HOLE_FILL>   1         240            326          1          150       35         20         100       </HOLE_FILL>
+
+          <LONG_FUSION>
+                <!--      expo & iso    run  dark_ratio*256    thresh_binary      r_dil   betaDarkLevel*256 betaSigma*256   weight_lut_fusion   th_fusion_sl   coef_dark_level  ev_th    flagFusionYUV      weightParamsSLF    betaC   numValidPoints  thExpoValid-->
+            <!--  0~2 expo; others iso {0,1}   [0,4096]         [0,256]           [1,8]      [1, ]                  [1,]          [0  1024]           [0  1024]        [0  1024]     [0  2000]    {0,1}       [0,1024]/1024     [1, 16383]               [0, ]    -->
+            <param0>    5000             1      256               150               3          160                 3000        10  20  0   1024          10               100         30  50     1  1  1      8  15  10 1024     30           4           45   </param0>
+            <param1>    1000             1      256               150               2          180                 3000        10  20  0   1024          10               100         30  50     1  1  1      8  15  10 1024     30           5           45   </param1>
+            <param2>    200              1      256               180               3          280                 3500        10  20  0   1024          10               256         30  50     1  1  1      8  15  10 1024     30           5           45   </param2>
+            <param3>    50               1      256               180               3          220                 2800        10  20  0   1024          10               256         30  50     1  1  1      8  15  10 1024     30           5           45   </param3>
+            <param4>    100              1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     1  1  1      8  15  10 1024     30           5           45   </param4>
+            <param5>    200              1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param5>
+            <param6>    400              1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param6>
+            <param7>    700              1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param7>
+            <param8>    1000             1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param8>
+            <param9>    3000             1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param9>
+            <param10>   6000             1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param10>
+            <param11>   12800            1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param11>
+            <param12>   26000            1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param12>
+            </LONG_FUSION>
+            <ESHORT_FUSION>
+                <!--         light_lev         run     threshExpo overExposureThCoef    sigma           kLength  weightMultiScale      rangeValid  Red light diffChRB  rDil   betaDarkLevel*256 betaSigma*256   betaC       weightFusion      BlendEShortCFGParam: rDil kLength sigma   weightBlend   H_Matrix_Thresh PointTraceCheck     ratioHoleCheck EroDilParams        SmoothWeightValue          -->
+                <!--            [0,1280000]   {0,1}     {0, }    [1,100000]/1000     [0,  ]/100       [1, 52]     [0, 256]          [0, 1000]/1000  [0, 1000]/1000    [1,10]     [1, ]                  [1,]     [1, 16383]      [0, 10000]/1000  [1,100]   [1, 52] [0,  ]/100      [1,16383]                            /100                /1000         [0, ]       [0, ]  [1,52]  /100   [0, ]  -->
+                <param0>            0           1        6000        950              500 1000         13 49      153 76 27             400 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500          0 0 0       900 900  15     500    0 3840   </param0>
+                <param1>            4           1        6000        950              500 1000         13 49      153 76 27             400 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500          0 0 0       900 900  15     500    0 3840   </param1>
+                <param2>            8           1        6000        950              500 1000         13 49      153 76 27             400 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500          0 0 0       900 900  15     500    0 3840   </param2>
+                <param3>            20          1        6000        950              500 1000         13 49      153 76 27             300 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500          0 0 0       900 900  15     500    0 3840   </param3>
+                <param4>            50          1        6000        950              500 1000         13 49      153 76 27             300 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500          0 0 0       900 900  15     500    0 3840   </param4>
+                <param5>            100         1        6000        950              500 1000         13 49      153 76 27             200 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500          0 0 0       900 900  15     500    0 3840   </param5>
+                <param6>            600         1        6000        950              500 1000         13 49      153 76 27             150 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500          0 0 0       900 900  15     500    0 3840   </param6>
+                <param7>            4000        1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500          0 0 0       900 900  15     500    0 3840   </param7>
+                <param8>            20000       1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500          0 0 0       900 900  15     500    0 3840   </param8>
+                <param9>            40000       1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500          0 0 0       900 900  15     500    0 3840   </param9>
+                <param10>           80000       1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500          0 0 0       900 900  15     500    0 3840   </param10>
+                <param11>           160000      1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500          0 0 0       900 900  15     500    0 3840   </param11>
+                <param12>           320000      1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500          0 0 0       900 900  15     500    0 3840   </param12>
+                <param13>           640000      1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500          0 0 0       900 900  15     500    0 3840   </param13>
+            </ESHORT_FUSION>
+        </TELE_MODE>
+        <WIDE_MODE>
+          <!--      runHoleFill  thMaskHole    windowSize  erosionR   dilationR   surfaceR boxfilterR  holeMaskTh  -->
+          <!--         {0,1}     [0,255]       [0,3000]    [1,3000]   [1, 3000]   [1,100]  [1, 50]   [1, 100000] -->
+          <HOLE_FILL>   1         240            326          1          150       35         20         100      </HOLE_FILL>
+
+          <LONG_FUSION>
+                <!--      expo & iso    run  dark_ratio*256    thresh_binary      r_dil   betaDarkLevel*256 betaSigma*256   weight_lut_fusion   th_fusion_sl   coef_dark_level  ev_th    flagFusionYUV      weightParamsSLF    betaC   numValidPoints  thExpoValid-->
+            <!--  0~2 expo; others iso {0,1}   [0,4096]         [0,256]           [1,8]      [1, ]                  [1,]          [0  1024]           [0  1024]        [0  1024]     [0  2000]    {0,1}       [0,1024]/1024     [1, 16383]               [0, ]    -->
+            <param0>    5000             1      256               150               3          160                 3000        10  20  0   1024          10               100         30  50     0  1  1      8  15  10 1024     30           4           45   </param0>
+            <param1>    1000             1      256               150               2          180                 3000        10  20  0   1024          10               100         30  50     0  1  1      8  15  10 1024     30           5           45   </param1>
+            <param2>    200              1      256               180               3          280                 3500        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param2>
+            <param3>    50               1      256               180               3          220                 2800        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param3>
+            <param4>    100              1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param4>
+            <param5>    200              1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param5>
+            <param6>    400              1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param6>
+            <param7>    700              1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param7>
+            <param8>    1000             1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param8>
+            <param9>    3000             1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param9>
+            <param10>   6000             1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param10>
+            <param11>   12800            1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param11>
+            <param12>   26000            1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param12>
+            </LONG_FUSION>
+            <ESHORT_FUSION>
+                <!--         light_lev         run     threshExpo overExposureThCoef    sigma           kLength  weightMultiScale      rangeValid  Red light diffChRB  rDil   betaDarkLevel*256 betaSigma*256   betaC       weightFusion      BlendEShortCFGParam: rDil kLength sigma   weightBlend   H_Matrix_Thresh PointTraceCheck   ratioHoleCheck  EroDilParams        SmoothWeightValue          -->
+                <!--            [0,1280000]   {0,1}     {0, }    [1,100000]/1000     [0,  ]/100       [1, 52]     [0, 256]          [0, 1000]/1000  [0, 1000]/1000    [1,10]     [1, ]                  [1,]     [1, 16383]      [0, 10000]/1000  [1,100]   [1, 52] [0,  ]/100      [1,16383]                            /100              /1000          [0, ]       [0, ]  [1,52]  /100   [0, ]  -->
+                <param0>            0           1        6000        950              500 1000         13 49      153 76 27             400 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param0>
+                <param1>            4           1        6000        950              500 1000         13 49      153 76 27             400 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param1>
+                <param2>            8           1        6000        950              500 1000         13 49      153 76 27             400 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param2>
+                <param3>            20          1        6000        950              500 1000         13 49      153 76 27             300 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param3>
+                <param4>            50          1        6000        950              500 1000         13 49      153 76 27             300 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param4>
+                <param5>            100         1        6000        950              500 1000         13 49      153 76 27             200 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param5>
+                <param6>            600         1        6000        950              500 1000         13 49      153 76 27             150 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560      50   50   10       1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param6>
+                <param7>            4000        1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param7>
+                <param8>            20000       1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param8>
+                <param9>            40000       1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param9>
+                <param10>           80000       1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param10>
+                <param11>           160000      1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param11>
+                <param12>           320000      1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param12>
+                <param13>           640000      1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240     50   50   10       1000   50          100 500         0 0 0       900 900  15     500    0 3840   </param13>
+            </ESHORT_FUSION>
+        </WIDE_MODE>
+        <FORE_MODE>
+          <!--      runHoleFill  thMaskHole    windowSize  erosionR   dilationR   surfaceR boxfilterR  holeMaskTh    -->
+          <!--         {0,1}     [0,255]       [0,3000]    [1,3000]   [1, 3000]   [1,100]  [1, 50]   [1, 100000]   -->
+          <HOLE_FILL>   1         240            326          1          150       35         20         100       </HOLE_FILL>
+
+          <LONG_FUSION>
+                <!--      expo & iso    run  dark_ratio*256    thresh_binary      r_dil   betaDarkLevel*256 betaSigma*256   weight_lut_fusion   th_fusion_sl   coef_dark_level  ev_th    flagFusionYUV      weightParamsSLF    betaC   numValidPoints  thExpoValid-->
+            <!--  0~2 expo; others iso {0,1}   [0,4096]         [0,256]           [1,8]      [1, ]                  [1,]          [0  1024]           [0  1024]        [0  1024]     [0  2000]    {0,1}       [0,1024]/1024     [1, 16383]               [0, ]    -->
+            <param0>    5000             1      256               150               3          160                 3000        10  20  0   1024          10               100         30  50     0  1  1      8  15  10 1024     30           4           45   </param0>
+            <param1>    1000             1      256               150               2          180                 3000        10  20  0   1024          10               100         30  50     0  1  1      8  15  10 1024     30           5           45   </param1>
+            <param2>    200              1      256               180               3          280                 3500        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param2>
+            <param3>    50               1      256               180               3          220                 2800        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param3>
+            <param4>    100              1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param4>
+            <param5>    200              1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param5>
+            <param6>    400              1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param6>
+            <param7>    700              1      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  1  1      8  15  10 1024     30           5           45   </param7>
+            <param8>    1000             0      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  0  0      8  15  10 1024     30           5           45   </param8>
+            <param9>    3000             0      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  0  0      8  15  10 1024     30           5           45   </param9>
+            <param10>   6000             0      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  0  0      8  15  10 1024     30           5           45   </param10>
+            <param11>   12800            0      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  0  0      8  15  10 1024     30           5           45   </param11>
+            <param12>   26000            0      256               180               3          200                 2000        10  20  0   1024          10               256         30  50     0  0  0      8  15  10 1024     30           5           45   </param12>
+            </LONG_FUSION>
+            <ESHORT_FUSION>
+                <!--         light_lev         run     threshExpo overExposureThCoef    sigma           kLength  weightMultiScale      rangeValid  Red light diffChRB  rDil   betaDarkLevel*256 betaSigma*256   betaC       weightFusion      BlendEShortCFGParam: rDil kLength sigma   weightBlend    H_Matrix_Thresh  PointTraceCheck   ratioHoleCheck  EroDilParams         SmoothWeightValue          -->
+                <!--            [0,1280000]   {0,1}     {0, }    [1,100000]/1000     [0,  ]/100       [1, 52]     [0, 256]          [0, 1000]/1000  [0, 1000]/1000    [1,10]     [1, ]                  [1,]     [1, 16383]      [0, 10000]/1000  [1,100]   [1, 52] [0,  ]/100      [1,16383]                              /100              /1000          [0, ]        [0, ]  [1,52]  /100   [0, ]  -->
+                <param0>            0           1        6000        950              500 1000         13 49      153 76 27             400 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560       50   50   10        1000   50          100 500         0 0 0        900 900  15     500    0 3840   </param0>
+                <param1>            4           1        6000        950              500 1000         13 49      153 76 27             400 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560       50   50   10        1000   50          100 500         0 0 0        900 900  15     500    0 3840   </param1>
+                <param2>            8           1        6000        950              500 1000         13 49      153 76 27             400 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560       50   50   10        1000   50          100 500         0 0 0        900 900  15     500    0 3840   </param2>
+                <param3>            20          1        6000        950              500 1000         13 49      153 76 27             300 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560       50   50   10        1000   50          100 500         0 0 0        900 900  15     500    0 3840   </param3>
+                <param4>            50          1        6000        950              500 1000         13 49      153 76 27             300 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560       50   50   10        1000   50          100 500         0 0 0        900 900  15     500    0 3840   </param4>
+                <param5>            100         1        6000        950              500 1000         13 49      153 76 27             200 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560       50   50   10        1000   50          100 500         0 0 0        900 900  15     500    0 3840   </param5>
+                <param6>            600         1        6000        950              500 1000         13 49      153 76 27             150 900         300            3           1000                1250       30            500 900             40         27     500     512 513 2560  2560       50   50   10        1000   50          100 500         0 0 0        900 900  15     500    0 3840   </param6>
+                <param7>            4000        1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240      50   50   10        1000   50          100 500         0 0 0        900 900  15     500    0 3840   </param7>
+                <param8>            20000       1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240      50   50   10        1000   50          100 500         0 0 0        900 900  15     500    0 3840   </param8>
+                <param9>            40000       1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240      50   50   10        1000   50          100 500         0 0 0        900 900  15     500    0 3840   </param9>
+                <param10>           80000       1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240      50   50   10        1000   50          100 500         0 0 0        900 900  15     500    0 3840   </param10>
+                <param11>           160000      1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240      50   50   10        1000   50          100 500         0 0 0        900 900  15     500    0 3840   </param11>
+                <param12>           320000      1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240      50   50   10        1000   50          100 500         0 0 0        900 900  15     500    0 3840   </param12>
+                <param13>           640000      1        6000        950              500 1000         13 49      153 76 27             100 900         300            3           1000                1250       30            500 900             40         27     500     512 513 10240 10240      50   50   10        1000   50          100 500         0 0 0        900 900  15     500    0 3840   </param13>
+            </ESHORT_FUSION>
+        </FORE_MODE>
+    </DRE>
+    <RAWNR>
+      <!--不变-->
+        <NOISE_PROFILE>
+            <K_A>0.00023953</K_A>
+            <K_B>0.00000000</K_B>
+            <B_A>0.00000027</B_A>
+            <B_B>0.00015180</B_B>
+
+            <BLC>16</BLC>
+
+            <LAYER0_NOISE_SCALE>400 600 0.95   0.8   </LAYER0_NOISE_SCALE> <!-- 2ISO 2nrs-->
+            <LAYER1_NOISE_SCALE>400 800 0.25   0.2   </LAYER1_NOISE_SCALE> <!-- 2ISO 2nrs-->
+            <LAYER2_NOISE_SCALE>400 800 0.0625 0.0625</LAYER2_NOISE_SCALE> <!-- 2ISO 2nrs-->
+
+        <TUNING_DARK_NOISE>100 400 1.0 1.0  16 24 </TUNING_DARK_NOISE><!-- 2ISO 2nrs 2luma--><!--ISO[0, 6400]--><!--nrs[0, 1.5]--><!--luma[0, 64]-->
+        </NOISE_PROFILE>
+
+              <!--     /exp0   exp1   exp2 /iso0 iso1 iso2 iso3 iso4 iso5 iso6 iso7 iso8 iso9    -->
+              <!--     3[50,5000]          10[0,15000]                                    -->
+        <ISO_SECTIONS> 5000   1000   200   50   100  200  400  700  1000 3000 5000 5800 6400</ISO_SECTIONS>
+
+        <NLM>
+            <Layer0>
+                <!--    /gradation_nr_4     /luma_nr_4         /luma_sub_4         /face_details_8                    -->
+                <!--                                                               2hue     1nonFaceW 4detailsTH  3nrs -->
+                <!--   2[0,255] 2[0,3.5]    2[0,255] 2[0,3.5]       2[0,255] 2[0,128]  2[0,255] [0,2]     4[0,255]    3[0~3.5]  -->
+                <exp0>  52  120 2.0 1.0    16 32    1.5 1.4    25 42    38 49     164 240  1.0       0 25 60 120 2.5 1.2 1.0 </exp0>
+                <exp1>  52  120 2.0 1.0    16 32    1.5 1.4    25 42    38 49     164 240  1.0       0 25 60 120 2.5 1.2 1.0 </exp1>
+                <exp2>  52  120 2.0 1.0    16 32    1.5 1.4    25 42    38 49     164 240  1.0       0 25 60 120 2.5 1.3 1.0 </exp2>
+                <iso0>  52  120 2.5 1.0    16 32    1.5 1.4    25 42    38 49     164 240  1.0       0 25 60 120 2.5 1.3 3.2 </iso0>
+                <iso1>  62  120 2.5 1.0    16 32    1.4 1.3    25 42    38 49     164 240  1.0       0 25 60 120 3.2 1.0 3.2 </iso1>
+                <iso2>  62  120 2.5 1.0    16 32    1.4 1.3    25 42    41 49     164 240  1.0       0 25 60 120 2.5 1.0 2.5 </iso2>
+                <iso3>  62  120 2.5 1.0    16 32    1.4 1.3    25 42    41 49     164 240  1.0       0 25 60 120 2.0 1.0 2.0 </iso3>
+                <iso4>  62  120 2.5 1.0    16 32    1.4 1.3    25 42    41 49     164 240  1.0       0 25 60 120 2.0 1.0 2.0 </iso4>
+                <iso5>  62  120 2.5 1.0    16 32    1.4 1.3    25 42    41 49     164 240  1.0       0 25 60 120 2.0 1.0 2.0 </iso5>
+                <iso6>  62  120 2.5 1.0    16 32    1.4 1.3    25 42    49 49     164 240  1.0       0 25 60 120 2.0 1.0 2.0 </iso6>
+                <iso7>  62  120 2.5 1.0    16 32    1.4 1.3    25 42    49 49     164 240  1.0       0 25 60 120 2.0 1.0 2.0 </iso7>
+                <iso8>  62  120 2.5 1.0    16 32    1.4 1.3    25 42    49 49     164 240  1.0       0 25 60 120 2.0 1.0 2.0 </iso8>
+                <iso9>  62  120 2.5 1.0    16 32    1.4 1.3    25 42    49 49     164 240  1.0       0 25 60 120 2.0 1.0 2.0 </iso9>
+            </Layer0>
+            <Layer1>
+                <!--    gradation_nr_4     luma_nr_4        luma_sub_4    /face_details_8                         -->
+                <exp0>   52  120 2.0 1.0    16 25 2.9 2.0    25 42 49 49   168 240 1.0 0 25 50 100 3.0  1.5  3.0 </exp0>
+                <exp1>   52  120 2.0 1.0    16 25 2.9 2.0    25 42 49 49   168 240 1.0 0 25 50 100 2.0  1.5  2.0 </exp1>
+                <exp2>   52  120 2.0 1.0    16 25 2.9 2.0    25 42 49 49   168 240 1.0 0 25 50 100 2.5  1.5  2.5 </exp2>
+                <iso0>   52  120 2.5 1.0    16 25 2.9 2.0    25 42 49 49   168 240 1.0 0 25 50 100 2.2  1.5  2.2 </iso0>
+                <iso1>   52  120 2.5 1.0    22 50 2.5 1.8    25 42 49 49   168 240 1.0 0 25 50 100 3.0  1.3  3.0 </iso1>
+                <iso2>   62  120 2.5 1.0    22 60 2.5 1.8    25 42 49 49   168 240 1.0 0 25 50 100 2.0  1.2  2.0 </iso2>
+                <iso3>   62  120 2.5 1.0    22 60 2.5 1.5    25 42 49 49   168 240 1.0 0 25 50 100 1.5  1.2  1.5 </iso3>
+                <iso4>   62  120 2.5 1.0    22 60 2.5 1.5    25 42 49 49   168 240 1.0 0 25 50 100 1.5  1.2  1.5 </iso4>
+                <iso5>   62  120 2.5 1.0    20 25 2.5 1.5    25 42 49 49   168 240 1.0 0 25 50 100 1.5  1.2  1.5 </iso5>
+                <iso6>   62  120 2.5 1.0    16 25 2.5 1.5    25 42 49 49   168 240 1.0 0 25 50 100 1.5  1.2  1.5 </iso6>
+                <iso7>   62  120 2.5 1.0    16 25 2.5 1.5    25 42 49 49   168 240 1.0 0 25 50 100 1.5  1.2  1.5 </iso7>
+                <iso8>   62  120 2.5 1.0    16 25 2.5 1.5    25 42 49 49   168 240 1.0 0 25 50 100 1.5  1.2  1.5 </iso8>
+                <iso9>   62  120 2.5 1.0    16 25 2.5 1.5    25 42 49 49   168 240 1.0 0 25 50 100 1.5  1.2  1.5 </iso9>
+            </Layer1>
+            <Layer2>
+                <!--    gradation_nr_4     luma_nr_4        luma_sub_4   /face_details_8                 -->
+                <exp0>  60  120 2.0 1.0    16 32 1.5 1.4    25 42 32 49  128 200 1.0 15 25 32 100 1.0 1.0 1.0 </exp0>
+                <exp1>  60  120 2.0 1.0    16 32 1.5 1.4    25 42 32 49  128 200 1.0 15 25 32 100 1.0 1.0 1.0 </exp1>
+                <exp2>  60  120 2.0 1.0    16 32 1.5 1.4    25 42 32 49  128 200 1.0 15 25 32 100 1.0 1.0 1.0 </exp2>
+                <iso0>  60  120 2.0 1.0    16 32 1.5 1.4    25 42 32 49  128 200 1.0 15 25 32 100 1.0 1.0 1.0 </iso0>
+                <iso1>  60  120 2.0 1.0    16 32 1.5 1.4    25 42 32 49  128 200 1.0 15 25 32 100 1.0 1.0 1.0 </iso1>
+                <iso2>  60  120 2.0 1.0    16 32 1.5 1.4    25 42 41 49  128 200 1.0 15 25 32 100 1.0 1.0 1.0 </iso2>
+                <iso3>  60  120 2.0 1.0    16 32 1.5 1.4    25 42 41 49  128 200 1.0 15 25 32 100 1.0 1.0 1.0 </iso3>
+                <iso4>  60  120 2.0 1.0    16 32 1.5 1.4    25 42 41 49  128 200 1.0 15 25 32 100 1.0 1.0 1.0 </iso4>
+                <iso5>  60  120 2.0 1.0    16 32 1.4 1.4    25 42 41 49  128 200 1.0 15 25 32 100 1.0 1.0 1.0 </iso5>
+                <iso6>  60  120 2.0 1.0    16 32 1.4 1.4    25 42 41 49  128 200 1.0 15 25 32 100 1.0 1.0 1.0 </iso6>
+                <iso7>  60  120 2.0 1.0    16 32 1.4 1.4    25 42 41 49  128 200 1.0 15 25 32 100 1.0 1.0 1.0 </iso7>
+                <iso8>  60  120 2.0 1.0    16 32 1.4 1.4    25 42 41 49  128 200 1.0 15 25 32 100 1.0 1.0 1.0 </iso8>
+                <iso9>  60  120 2.0 1.0    16 32 1.4 1.4    25 42 41 49  128 200 1.0 15 25 32 100 1.0 1.0 1.0 </iso9>
+            </Layer2>
+        </NLM>
+        <SKIN_TH>
+            <!--   /skin_th           /avghue_th  /faceHueM /hue_range   /face_rect_ratio  /center_hue  /center_cr /Cr_scale /hue_range_sc   /Cr_range_sc  /hist_weight_sc  -->
+            <!--   4th_ratio                                low high                                                                                                        -->
+            <!--   4[0,1.0]            [0,255]     [0,255]  2[0,255]      2[0,255] 2[0,1]     [0,255]    [128,255]   [0,255]   4[0,255]       4[0,255]      4[0,255]        -->
+            <exp0> 0.2 0.75 0.85  1.0  160         230       30 140      50 170   0.85 1.0       0          160        10    4 16 55 45    150 200 40 60    10 16 10 16 </exp0>
+            <exp1> 0.2 0.75 0.85  1.0  160         230       30 140      50 170   0.85 1.0       0          160        10    4 16 55 45    150 200 40 60    10 16 10 16 </exp1>
+            <exp2> 0.2 0.75 0.85  1.0  160         230       30 140      50 170   0.85 1.0       0          160        10    4 16 55 45    150 200 40 60    10 16 10 16 </exp2>
+            <iso0> 0.2 0.75 0.85  1.0  160         230       30 140      50 170   0.85 1.0       0          160        10    4 16 55 45    150 200 40 60    04 16 04 16 </iso0>
+            <iso1> 0.2 0.75 0.85  1.0  160         230       30 140      50 170   0.85 1.0       0          160        10    4 16 55 45    150 200 40 60    00 16 00 16 </iso1>
+            <iso2> 0.2 0.75 0.85  1.0  160         230       30 140      50 170   0.85 1.0       0          160        10    4 16 55 45    150 200 40 60    00 16 00 16 </iso2>
+            <iso3> 0.2 0.75 0.85  1.0  160         230       30 140      50 170   0.85 1.0       0          160        10    4 16 55 45    150 200 40 60    00 16 00 16 </iso3>
+            <iso4> 0.2 0.75 0.85  1.0  160         230       30 140      50 170   0.85 1.0       0          160        10    4 16 55 45    150 200 40 60    00 16 00 16 </iso4>
+            <iso5> 0.2 0.75 0.85  1.0  150         230       30 140      50 170   0.85 1.0       0          160        10    4 16 55 45    150 200 40 60    00 16 00 16 </iso5>
+            <iso6> 0.2 0.75 0.85  1.0  140         230       30 140      50 170   0.85 1.0       0          160        10    4 16 55 45    150 200 40 60    00 16 00 16 </iso6>
+            <iso7> 0.2 0.75 0.85  1.0  140         230       30 140      50 170   0.85 1.0       0          160        10    4 16 55 45    150 200 40 60    00 16 00 16 </iso7>
+            <iso8> 0.2 0.75 0.85  1.0  140         230       30 140      50 170   0.85 1.0       0          160        10    4 16 55 45    150 200 40 60    00 16 00 16 </iso8>
+            <iso9> 0.2 0.75 0.85  1.0  140         230       30 140      50 170   0.85 1.0       0          160        10    4 16 55 45    150 200 40 60    00 16 00 16 </iso9>
+        </SKIN_TH>
+
+        <DetailAddBack>
+            <Layer0>
+                <CurrentLayer>
+                    <!--  /weak detail sensor        /weak_cpl_detail_th_4  /strong_cpl_detail_th2  /weight_for_non_detail_region_y4  /weight_for_detail_region_y5          /weight_c_depend_on_y  /weight_d_depend_on_y  /weight_depend_on_ghost7                         /weight_depend_on_skin_1L3 /weight_depend_on_var /gf_kernel3      /sub_noise      /noise_shift-->
+                    <!--   2var 2w                   4 th                   2 th                    l_min  l_max  2 weight 1scale     l_min  l_max  3 weight      1scale     weight                   weight               2detail_th  2ghost_th  nonG sd  wd    1scale    nonFace     Face           2var 2w               k       LF  HF   2detail 2subn               -->
+                    <!--   2[0,255]  2[0,1.0]        4[0,255]               2[0,255]                2[0,255]     2[0,1.0]  1[0,4]    2[0,255]      3[0,2.0]       1[0,4]    [0,2.0]                   [0,2.0]               2[0,255]  2[0,255]    3[0,2.0]       1[0,1.0]   3[0,2.0]                 2[0,255] 2[0,1.0]       1[0~15] 2[0,2.0]  2[0,64] 2[1,8] 1[-4~6]-->
+                    <exp0> 7 15      0.08 0.3        35 55 65 85            14 25                   16    25     0.5  0.6  1.0        16     25     0.8  0.8  1.4   1.0         0.7                      0.8                   70 200     135 200    1.0  0.8 0.6   0.4      1.0    0.85 0.7           60  160 1.0 0.8        10      0.95 0.7    32 40 1.5 6      4     </exp0>
+                    <exp1> 7 15      0.08 0.3        35 55 65 85            14 25                   16    25     0.5  0.6  1.2        16     25     0.8  0.8  1.4   1.0         0.7                      0.8                   70 200     135 200    1.0  0.8 0.6   0.6      1.0    0.85 0.8           60  160 1.0 0.8        10      0.95 0.7    32 40 1.5 6      4     </exp1>
+                    <exp2> 7 15      0.08 0.3        39 55 65 85            14 25                   16    25     0.5  0.6  1.2        16     25     0.8  0.8  1.5   1.2         0.7                      0.8                   70 200     135 200    1.0  0.8 0.6   0.6      1.0    0.85 0.8           60  160 1.0 0.8        10      0.9  0.7    32 40 1.5 6      4     </exp2>
+                    <iso0> 7 15      0.08 0.3        39 55 60 70            14 25                   16    29     0.5  0.6  1.2        16     29     0.8  0.8  1.5   1.2         0.7                      0.8                   70 200     135 160    1.0  0.8 0.6   0.6      1.0    0.85 0.8           60  160 1.0 0.8        10      0.9  0.7    32 40 1.5 6      4     </iso0>
+                    <iso1> 7 15      0.08 0.3        31 50 55 70            14 25                   16    29     0.5  0.6  1.0        16     29     0.7  0.8  1.3   1.0         0.5                      0.6                   50 200     128 160    1.0  0.8 0.6   1.0      1.0    0.90 0.9           60  160 1.0 0.7        10      0.9  0.7    32 40 1.5 6      4     </iso1>
+                    <iso2> 7 15      0.08 0.3        31 50 55 70            14 25                   16    29     0.5  0.6  1.0        16     29     0.7  0.7  1.3   1.0         0.4                      0.5                   50 200     128 160    1.0  0.8 0.6   1.0      1.0    0.90 0.7           60  160 1.0 0.7        10      1.0  0.7    32 40 1.5 6      3     </iso2>
+                    <iso3> 7 15      0.08 0.3        31 50 55 70            14 25                   16    29     0.5  0.6  1.0        16     29     0.7  0.7  1.3   1.0         0.4                      0.5                   50 200     128 160    1.0  0.8 0.6   1.0      1.0    0.90 0.7           60  160 1.0 0.7        10      1.0  0.7    32 40 1.5 6      2     </iso3>
+                    <iso4> 7 15      0.08 0.15       31 38 40 65            12 25                   16    29     0.5  0.6  1.0        16     29     0.7  0.7  1.3   1.0         0.4                      0.5                   50 200     128 160    1.0  0.8 0.6   1.0      1.0    0.90 0.7           60  160 1.0 0.7        10      1.0  0.6    32 40 1.5 6      1     </iso4>
+                    <iso5> 7 15      0.08 0.15       31 38 41 65            10 25                   16    29     0.5  0.6  1.0        16     29     0.7  0.7  1.3   1.0         0.3                      0.4                   50 200     128 160    1.0  0.8 0.6   1.0      1.0    0.95 0.8           60  160 1.0 0.7        10      1.0  0.6    32 40 1.5 6      0     </iso5>
+                    <iso6> 7 15      0.08 0.15       31 38 41 65            10 25                   16    25     0.5  0.6  1.0        16     29     0.6  0.6  1.2   1.0         0.3                      0.4                   50 200     128 160    1.0  0.8 0.6   1.0      1.0    0.95 0.8           60  160 1.0 0.7        15      0.8  0.5    32 40 1.5 6      0     </iso6>
+                    <iso7> 7 15      0.08 0.15       31 38 41 65            10 25                   16    25     0.5  0.6  1.0        16     29     0.6  0.6  1.2   1.0         0.2                      0.4                   50 200     128 160    1.0  0.8 0.6   1.0      1.0    0.95 0.8           60  160 1.0 0.7        15      0.8  0.4    32 40 1.5 6      0     </iso7>
+                    <iso8> 7 15      0.08 0.15       31 38 41 65            10 25                   16    25     0.5  0.6  1.0        16     29     0.5  0.5  1.2   1.0         0.2                      0.4                   50 200     128 160    1.0  0.8 0.6   1.0      1.0    0.95 0.8           60  160 1.0 0.7        15      0.8  0.4    32 40 1.5 6      0     </iso8>
+                    <iso9> 7 15      0.08 0.15       31 38 41 65            10 25                   16    25     0.5  0.6  1.0        16     29     0.5  0.5  1.2   1.0         0.2                      0.4                   50 200     128 160    1.0  0.8 0.6   1.0      1.0    0.95 0.8           60  160 1.0 0.7        15      0.8  0.4    32 40 1.5 6      0     </iso9>
+                </CurrentLayer>
+            </Layer0>
+            <Layer1>
+                <CurrentLayer>
+                    <!--  /weak detail sensor   /weak_cpl_detail_th_4  /strong_cpl_detail_th2  /weight_for_non_detail_region_y7  /weight_for_detail_region_y8          /weight_c_depend_on_y4  /weight_d_depend_on_y4  /weight_depend_on_ghost7                            /weight_depend_on_skin_1L3 /weight_depend_on_var  /gf_kernel6  /sub_noise     /noise_shift-->
+                    <!--   2var 2w              4 th                  2 th                    l_min  l_max  2 weight   1scale     l_min  l_max  3 weight       1scale  weight                   weight                   2detail_th  2ghost_th  nonG sd  wd   1scale       nonFace     Face          2var 2w                k  LF  HF   2detail 2subn              -->
+                    <exp0> 12 25 0.08 0.3        35 55 65 85            14 25                   16    25     0.5  0.6   2.0        16     25     1.00  1.0   1.3  1.0       0.9                     1.0                     40 100      135 180    1.1  0.8 0.9  0.8          1.0    0.6  0.5            60 160 1.0 0.9        6  1.2 1.3  32 40 2.5 6     6 </exp0>
+                    <exp1> 12 25 0.08 0.3        35 55 65 85            14 25                   16    25     0.5  0.6   2.0        16     25     1.00  1.0   1.3  1.0       0.9                     1.0                     40 100      135 180    1.1  0.8 0.95 0.8          1.0    0.7  0.6            60 160 1.0 0.9        6  0.9 1.1  32 40 2.5 6     6 </exp1>
+                    <exp2> 12 25 0.08 0.3        35 55 65 85            14 25                   16    27     0.5  0.6   2.0        16     25     1.00  1.0   1.3  1.0       0.9                     1.0                     40 100      135 180    1.1  0.8 0.95 0.8          1.0    0.9  0.9            60 160 1.0 0.9        6  0.9 1.1  32 40 2.5 6     6 </exp2>
+                    <iso0> 12 25 0.08 0.3        35 50 60 70            14 25                   16    29     0.5  0.6   2.0        16     25     0.9   1.0   1.3  1.0       0.8                     0.8                     40 100      135 180    1.1  0.8 0.95 0.8          1.0    0.8  0.9            60 160 1.0 0.9        8  0.9 1.1  32 40 2.0 6     6 </iso0>
+                    <iso1> 9  20 0.08 0.3        31 50 55 70            14 25                   16    29     0.5  0.6   1.0        16     25     0.9   0.9   1.3  1.0       0.8                     0.8                     70 200      128 160    1.0  0.8 0.95 1.0          1.0    0.7  1.0            60 160 1.0 0.9        8  1.0 1.1  32 40 2.5 6     5 </iso1>
+                    <iso2> 7  15 0.08 0.3        31 50 55 70            14 25                   16    29     0.5  0.6   1.0        16     25     0.85  0.9   1.3  1.0       0.8                     0.8                     70 200      128 160    1.0  0.8 0.95 1.0          1.0    0.8  0.9            60 160 1.0 0.9        10 1.1 1.2  32 40 2.5 6     5 </iso2>
+                    <iso3> 7  15 0.08 0.3        31 50 55 70            14 25                   16    29     0.5  0.6   1.0        16     22     0.85  0.9   1.3  1.0       0.8                     0.8                     70 200      128 160    1.0  0.8 0.95 1.0          1.0    0.9  0.9            60 160 1.0 0.9        10 1.1 1.2  32 40 2.5 6     5 </iso3>
+                    <iso4> 7  15 0.08 0.15       31 39 40 65            12 25                   16    29     0.5  0.6   1.0        16     22     0.85  0.9   1.3  1.0       0.8                     0.8                     70 200      128 160    1.0  0.8 0.95 1.0          1.0    0.9  0.9            60 160 1.0 0.9        10 1.1 1.2  32 40 2.5 6     4 </iso4>
+                    <iso5> 7  15 0.08 0.15       31 39 40 65            10 25                   16    29     0.5  0.6   1.0        16     22     0.85  1.0   1.3  1.0       0.7                     0.7                     70 200      128 160    1.0  0.8 0.95 1.0          1.0    1.1  1.0            60 160 1.0 0.9        8  1.1 1.3  32 40 2.5 6     2 </iso5>
+                    <iso6> 7  15 0.08 0.15       31 38 41 65            8  25                   16    25     0.5  0.6   1.0        16     22     0.85  1.0   1.3  1.0       0.7                     0.7                     70 200      128 160    1.0  0.8 0.95 1.0          1.0    1.0  1.0            60 160 1.0 0.9        8  1.1 1.3  32 40 2.5 6     0 </iso6>
+                    <iso7> 7  15 0.08 0.15       31 38 41 65            8  25                   16    25     0.5  0.6   1.0        16     22     0.85  1.0   1.3  1.0       0.7                     0.7                     70 200      128 160    1.0  0.8 0.95 1.0          1.0    1.0  1.0            60 160 1.0 0.9        8  1.1 1.3  32 40 2.5 6     0 </iso7>
+                    <iso8> 7  15 0.08 0.15       31 38 41 65            8  25                   16    25     0.5  0.6   1.0        16     22     0.85  1.0   1.3  1.0       0.7                     0.7                     70 200      128 160    1.0  0.8 0.95 1.0          1.0    1.0  1.0            60 160 1.0 0.9        8  1.1 1.3  32 40 2.5 6     0 </iso8>
+                    <iso9> 7  15 0.08 0.15       31 38 41 65            8  25                   16    25     0.5  0.6   1.0        16     22     0.85  1.0   1.3  1.0       0.7                     0.7                     70 200      128 160    1.0  0.8 0.95 1.0          1.0    1.0  1.0            60 160 1.0 0.9        8  1.1 1.3  32 40 2.5 6     0 </iso9>
+                </CurrentLayer>
+
+            </Layer1>
+            <Layer2>
+                <CurrentLayer>
+                    <!--  /weak detail sensor  /weak_cpl_detail_th_4  /strong_cpl_detail_th2  /weight_for_non_detail_region_y7  /weight_for_detail_region_y8           /weight_c_depend_on_y4  /weight_d_depend_on_y4  /weight_depend_on_ghost7                            /weight_depend_on_skin_1L3 /weight_depend_on_var     /gf_kernel6 /sub_noise    /noise_shift -->
+                    <!--   2var 2w             4 th                  2 th                    l_min  l_max  2 weight   1scale     l_min  l_max  3 weight        1scale       weight                   weight                  2detail_th  2ghost_th  nonG sd  wd   1scale    nonFace     Face            2var 2w                 k  LF  HF    2detail 2subn              -->
+                    <exp0> 7 15 0.08 0.15      35 42 45 60            14 24                   17     25    0.4  0.6    2.0       16     20     1.0  1.0  1.0   1.0          0.8                     1.0                     40 100      135 180    1.0  0.4 0.7  0.9       1.0    1.0 1.0               60 168 1.0 0.9          6  1.0 1.0  32 40 1.5 6   6 </exp0>
+                    <exp1> 7 15 0.08 0.15      35 42 45 60            14 24                   17     25    0.4  0.6    2.0       16     20     1.0  1.0  1.0   1.0          0.8                     1.0                     40 100      135 180    1.0  0.4 0.7  1.0       1.0    1.0 1.0               60 168 1.0 0.9          6  1.0 1.0  32 40 1.5 6   6 </exp1>
+                    <exp2> 7 15 0.08 0.15      35 42 45 60            14 24                   17     25    0.4  0.6    2.0       16     20     1.0  1.0  1.0   1.0          0.8                     1.0                     40 100      135 180    1.0  0.4 0.7  1.0       1.0    1.0 1.0               60 168 1.0 0.9          6  1.0 1.0  32 40 1.5 6   6 </exp2>
+                    <iso0> 7 15 0.08 0.15      35 42 45 65            14 24                   17     27    0.3  0.6    2.0       16     27     0.9  1.0  0.9   1.0          0.8                     0.8                     40 100      135 180    1.0  0.4 0.7  1.0       1.0    1.0 1.0               60 168 1.0 0.9          7  1.0 1.0  32 40 1.5 6   6 </iso0>
+                    <iso1> 7 15 0.08 0.15      35 42 45 65            14 24                   17     29    0.3  0.6    1.0       16     25     0.9  1.0  0.9   1.0          0.5                     0.6                     40 95       128 180    1.0  0.4 0.7  1.0       1.0    1.0 1.0               60 168 1.0 0.9          7  1.0 1.0  32 40 1.5 6   6 </iso1>
+                    <iso2> 7 15 0.08 0.15      30 39 45 65            14 24                   17     29    0.4  0.5    1.0       16     22     1.00 1.0  0.9   1.0          0.4                     0.5                     40 84       128 180    1.0  0.4 0.7  1.0       1.0    1.0 0.9               60 168 1.0 0.9          7  1.0 1.0  32 40 1.5 6   6 </iso2>
+                    <iso3> 7 15 0.08 0.15      30 39 45 65            14 24                   17     29    0.4  0.5    1.0       16     22     1.00 1.1  0.9   1.0          0.4                     0.5                     40 85       128 180    1.0  0.4 0.7  1.0       1.0    1.0 0.9               60 168 1.0 0.9          8  1.0 0.9  32 40 1.5 6   6 </iso3>
+                    <iso4> 7 15 0.08 0.15      31 39 45 65            12 25                   17     25    0.4  0.5    1.0       16     19     1.00 1.1  0.9   1.0          0.4                     0.5                     40 82       128 180    1.0  0.5 0.7  1.0       1.0    1.0 0.9               60 168 1.0 0.9          8  1.0 0.9  32 40 1.5 6   5 </iso4>
+                    <iso5> 7 15 0.08 0.15      29 37 45 55            10 25                   17     29    0.4  0.5    1.0       16     19     1.00 1.1  1.0   1.0          0.4                     0.8                     40 80       128 180    1.0  0.7 0.7  1.0       1.0    1.0 1.0               60 168 1.0 0.9          8  0.7 1.1  32 40 1.5 6   3 </iso5>
+                    <iso6> 7 15 0.08 0.15      30 38 45 55            10 25                   17     29    0.4  0.4    1.0       16     20     1.00 1.1  1.0   1.0          0.25                    0.5                     40 80       128 180    1.0  0.7 0.7  1.0       1.0    1.1 1.1               60 168 1.0 0.9          8  0.7 1.1  32 40 1.5 6   1 </iso6>
+                    <iso7> 7 15 0.08 0.15      30 38 45 55            10 25                   17     29    0.4  0.4    1.0       16     20     1.00 1.1  1.0   1.0          0.25                    0.5                     40 80       128 180    1.0  0.7 0.7  1.0       1.0    1.1 1.1               60 168 1.0 0.9          8  0.6 1.1  32 40 1.5 6   0 </iso7>
+                    <iso8> 7 15 0.08 0.15      30 38 45 55            10 25                   17     29    0.4  0.4    1.0       16     20     1.00 1.1  1.0   1.0          0.25                    0.5                     40 80       128 180    1.0  0.7 0.7  1.0       1.0    1.1 1.1               60 168 1.0 0.9          8  0.6 1.1  32 40 1.5 6   0 </iso8>
+                    <iso9> 7 15 0.08 0.15      30 38 45 55            10 25                   17     29    0.4  0.4    1.0       16     20     1.00 1.1  1.0   1.0          0.25                    0.5                     40 80       128 180    1.0  0.7 0.7  1.0       1.0    1.1 1.1               60 168 1.0 0.9          8  0.6 1.1  32 40 1.5 6   0 </iso9>
+                </CurrentLayer>
+            </Layer2>
+        </DetailAddBack>
+        <lanczosDe>
+            <!--    detail_read                luma               skin                              -->
+            <!--    detail nondetail detail    dark light         nonFace  Face                     -->
+            <!--    4[0,255]     3[0,512]     2[0,255] 2[0,512]   4[0,255]        3[0,512]          -->
+            <exp0>  10 25 50 70  256 32 256    16 32  80  205     10 100 150 200  256 256 256   </exp0>
+            <exp1>  10 25 50 70  256 32 256    16 32  117 205     10 100 150 200  256 256 256   </exp1>
+            <exp2>  10 25 50 70  256 32 256    16 32  117 205     10 100 150 200  256 256 256   </exp2>
+            <iso0>  10 25 50 70  256 32 256    16 32  256 256     10 100 150 200  256 256 256   </iso0>
+            <iso1>  18 25 40 50  256 64 256    16 32  256 256     10 100 150 200  256 256 256   </iso1>
+            <iso2>  18 25 40 50  256 64 256    16 32  256 256     10 100 150 200  256 256 256   </iso2>
+            <iso3>  18 25 40 50  256 64 256    16 32  256 256     10 100 150 200  256 256 256   </iso3>
+            <iso4>  18 25 40 50  256 64 256    16 32  256 256     10 100 150 200  256 256 256   </iso4>
+            <iso5>  18 25 40 50  256 64 256    16 32  256 256     10 100 150 200  256 256 256   </iso5>
+            <iso6>  18 25 40 50  256 64 256    16 32  256 256     10 100 150 200  256 256 256   </iso6>
+            <iso7>  18 25 40 50  256 64 256    16 32  256 256     10 100 150 200  256 256 256   </iso7>
+            <iso8>  18 25 40 50  256 64 256    16 32  256 256     10 100 150 200  256 256 256   </iso8>
+            <iso9>  18 25 40 50  256 64 256    16 32  256 256     10 100 150 200  256 256 256   </iso9>
+        </lanczosDe>
+        <DpcRawnr>
+            <dpcc_on_off>0</dpcc_on_off> <!-- 0 off, 1 on -->
+            <LV_th> 5 </LV_th> <!-- [0,255] -->
+            <box_radius>2</box_radius> <!-- [1,10] -->
+            <iso>                 100   800   1600   3200   6400   </iso> <!-- iso threshold [50, 1280000] -->
+            <varY_th>             10    10    10     10     15     </varY_th> <!-- [0,255] -->
+            <stdY_th>             11    11    11     11     20     </stdY_th> <!-- [0,255] -->
+            <sad_neibr_count_th>  7     7     7      7      7      </sad_neibr_count_th> <!-- [0,255] -->
+            <sad_total_count_th>  46    46    46     46     46     </sad_total_count_th> <!-- [0,255] -->
+            <sad_neibr_scale>     70    70    70     70     70     </sad_neibr_scale> <!-- [0,255] -->
+            <sad_total_scale>     64    64    64     64     64     </sad_total_scale> <!-- [0,255] -->
+            <line_sensor_scale>   3     12    12     12     20     </line_sensor_scale> <!-- [0,255] -->
+            <dpc_detail_min>      19    19    19     19     22     </dpc_detail_min> <!-- [0,255] -->
+            <dpc_detail_max>      35    35    35     35     45     </dpc_detail_max> <!-- [0,255] -->
+        </DpcRawnr>
+    </RAWNR>
+    
+    <HLR>
+        <useHlr>1</useHlr>
+        <nLev>4</nLev>
+        <hueYellowLeft>15</hueYellowLeft>
+        <hueYellowRight>55</hueYellowRight>
+        <hueRedLeft>14</hueRedLeft>
+        <hueRedRight>221</hueRedRight>
+        <param_sd0>
+            <!--    iso    centerH   centerS  sigmaH  sigmaS ratioS    ghostC  ghostStrength                ghostFusionParams                    sigmaYellow  threshH  threshS  ratioHue  saturationLeft saturationRight   -->
+            <!--  [0, 6400] [0,255]  [0, 255]   [0, 1]  [0, 1] [0,1]             [0, 255]    x_H:[0, 127]  y_H:[0, 255] x_S:[0, 127]  y_S:[0, 255]  [0,1]     [0, 255]  [0, 255] [0, 1]       [0, 255]       [0, 255]      -->
+            <param0>  50      199      245       0.13    0.08   0.1     720        0         0    127      128   128     0    127     128    0     0.01          199       199    1.0            30             70        </param0>
+            <param1> 100      199      245       0.13    0.08   0.1     720        0         0    127      128   128     0    127     128    0     0.01          199       199    1.0            30             70        </param1>
+            <param2> 150      199      245       0.13    0.08   0.1     720        0         0    127      128   128     0    127     128    0     0.01          199       199    1.0            30             70         </param2>
+            <param3> 200      199      245       0.13    0.08   0.1     720        0         0    127      128   128     0    127     128    0     0.01          199       199    1.0            30             70        </param3>
+            <param4> 400      199      245       0.13    0.08   0.1     720        0         0    127      128   128     0    127     128    0     0.01          199       199    1.0            30             70        </param4>
+            <param5> 600      199      245       0.13    0.08   0.1     720        0         0    127      128   128     0    127     128    0     0.01          199       199    1.0            30             70        </param5>
+            <param6> 800      199      245       0.13    0.08   0.1     720        0         0    127      128   128     0    127     128    0     0.01          199       199    1.0            30             70        </param6>
+            <param7>1000      199      245       0.13    0.08   0.1     720        0         0    127      128   128     0    127     128    0     0.01          199       199    1.0            30             70        </param7>
+            <param8>3200      199      245       0.13    0.08   0.1     720        0         0    127      128   128     0    127     128    0     0.01          199       199    1.0            30             70        </param8>
+            <param9>6400      199      245       0.13    0.08   0.1     720        0         0    127      128   128     0    127     128    0     0.01          199       199    1.0            30             70        </param9>
+        </param_sd0>
+        <param_sd1>
+            <param0>  50      199      245       0.13    0.08   1.0     720        0         0    127      128   128     0    127     128    0     0.01          199       200    1.0            30             70        </param0>
+            <param1> 100      199      245       0.13    0.08   1.0     720        0         0    127      128   128     0    127     128    0     0.01          199       200    1.0            30             70        </param1>
+            <param2> 150      199      245       0.13    0.08   1.0     720        0         0    127      128   128     0    127     128    0     0.01          199       200    1.0            30             70        </param2>
+            <param3> 200      199      245       0.13    0.08   1.0     720        0         0    127      128   128     0    127     128    0     0.01          199       200    1.0            30             70        </param3>
+            <param4> 400      199      245       0.13    0.08   1.0     720        0         0    127      128   128     0    127     128    0     0.01          199       200    1.0            30             70        </param4>
+            <param5> 600      199      245       0.13    0.08   0.5     720        0         0    127      128   128     0    127     128    0     0.01          199       199    1.0            30             70        </param5>
+            <param6> 800      199      245       0.13    0.08   0.05    720        0         0    127      128   128     0    127     128    0     0.01          199       199    1.0            30             70        </param6>
+            <param7>1000      199      245       0.13    0.08   0.05    720        0         0    127      128   128     0    127     128    0     0.01          199       200    1.0            30             70        </param7>
+            <param8>3200      199      245       0.13    0.08   0.05    720        0         0    127      128   128     0    127     128    0     0.01          199       200    1.0            30             70        </param8>
+            <param9>6400      199      245       0.13    0.08   0.05    720        0         0    127      128   128     0    127     128    0     0.01          199       200    1.0            30             70        </param9>
+        </param_sd1>
+    </HLR>
+
+    <GAMMA>
+      <vivid_gamma_mode>0</vivid_gamma_mode>
+      <params>0 11 25 38 52 66 80 94 109 123 138 153 168 183 198 212
+      227 242 256 271 285 299 313 327 340 353 366 378 390 402 413 424
+      435 445 455 464 473 482 491 499 507 515 523 530 538 545 551 558
+      565 571 577 583 590 595 601 607 613 618 624 629 634 640 645 650
+      655 661 665 670 675 680 685 690 694 698 703 708 712 716 720 724
+      729 733 737 740 744 748 751 755 758 761 765 768 771 774 778 781
+      784 786 789 792 795 798 800 803 806 808 811 813 816 818 821 823
+      825 828 830 832 834 837 839 841 843 845 847 849 851 853 855 857
+      859 861 863 864 866 868 870 871 873 875 876 878 879 881 883 884
+      886 888 889 891 892 894 895 897 898 900 901 902 904 905 907 908
+      909 911 912 913 914 916 917 918 919 921 922 923 925 926 927 928
+      930 931 932 934 935 937 938 939 940 942 943 944 946 947 949 950
+      952 953 954 955 956 958 959 961 962 964 965 967 968 969 970 971
+      973 974 975 977 978 980 981 982 983 985 986 987 988 990 991 992
+      994 995 996 997 998 1000 1001 1002 1003 1004 1005 1006 1007 1008 1009 1010
+      1012 1013 1013 1014 1015 1016 1017 1017 1018 1019 1019 1020 1021 1021 1022 1022 1023</params>
+    </GAMMA>
+	<QUADRA_MEF>
+		<runHoleInter>1</runHoleInter>
+		<runHoleFill>1</runHoleFill>
+		<holeInterThreshNums>240</holeInterThreshNums>
+		<holeInterErosionRadius>3</holeInterErosionRadius>
+		<holeInterDilationRadius>5</holeInterDilationRadius>
+		<holeFillErosionRadius>2</holeFillErosionRadius>
+		<holeFillDilationRadius>5</holeFillDilationRadius>
+		<!--           runHoleFill  thMaskHole    windowSize  erosionR   dilationR   surfaceR boxfilterR  holeMaskTh    -->
+		<!--             {0,1}     [0,255]       [0,3000]    [1,3000]   [1, 3000]   [1,3000]  [1, 3000]   [1, 100000]   -->
+		<MEF_HOLE_FILL>    1         240            326          1          150       35         20         100    </MEF_HOLE_FILL>
+		<weightfusion>0.5 0.9</weightfusion>
+    </QUADRA_MEF>
+
+    <RGB_DEBLUR>
+        <enable>1</enable>
+        <useMotionDetect>1</useMotionDetect>
+        <activateZoom>3.0</activateZoom>
+        <activateLen>4</activateLen>
+    </RGB_DEBLUR>
+
+</Config>

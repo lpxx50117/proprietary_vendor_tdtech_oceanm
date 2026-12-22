@@ -1,0 +1,22 @@
+// Hand-maintained: OEM Mali needs the stock libion_mtk.so on /vendor.
+// prefer:true replaces the installable:false stub from hardware/mediatek/libion_mtk
+// for this product's dependency graph and installs the real blob.
+cc_prebuilt_library_shared {
+    name: "libion_mtk",
+    owner: "tdtech",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libion_mtk.so"],
+        },
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/libion_mtk.so"],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+    check_elf_files: false,
+}

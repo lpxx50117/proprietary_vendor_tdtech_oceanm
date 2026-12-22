@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EIS_TNR>
+    <productId>20</productId>
+    <fullScreenWidth>2336</fullScreenWidth>
+    <fullScreenHeight>1080</fullScreenHeight>
+    <fullScreenWidth2nd>2560</fullScreenWidth2nd>
+    <fullScreenHeight2nd>1080</fullScreenHeight2nd>
+    <isWarpRestrictEnable>0</isWarpRestrictEnable>
+    <widthRestrictMax>1024</widthRestrictMax>
+    <heightRestrictMax>1024</heightRestrictMax>
+
+    <isDynamicRoiEnable>1</isDynamicRoiEnable>
+    
+    <senceHNNEnable>1</senceHNNEnable>
+    <imageFusionEnable>1</imageFusionEnable>
+    <orbImageMaxWidth>1024</orbImageMaxWidth>
+    <orbImageMaxHeight>1024</orbImageMaxHeight>
+</EIS_TNR>

@@ -1,0 +1,4 @@
+ro.odm.config.face_recognition=true
+ro.odm.config.support_face_mode=2
+ro.odm.config.voice_recognition=1
+ro.confg.hw_odmversion=Chipset-MT6889 102.0.0.(1L7P)_ODM_OCE

@@ -1,0 +1,45 @@
+on boot
+    chown system system /sys/class/hw_thermal/temp/ambient
+    chown system system /sys/class/hw_thermal/temp/ambient
+
+    chown system system /sys/class/hw_thermal/temp/shell_back/temp
+    chmod 0664 /sys/class/hw_thermal/temp/shell_back/temp
+    chown system system /sys/class/hw_thermal/temp/shell_frame/temp
+    chmod 0664 /sys/class/hw_thermal/temp/shell_frame/temp
+    chown system system /sys/class/hw_thermal/temp/shell_front/temp
+    chmod 0664 /sys/class/hw_thermal/temp/shell_front/temp
+
+on property:ro.board.platform=mt6873 && property:ro.vendor.user_hota_update=1
+    write /sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq 500000
+    write /sys/devices/system/cpu/cpu4/cpufreq/scaling_min_freq 774000
+    write /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq 1875000
+    write /sys/devices/system/cpu/cpu4/cpufreq/scaling_max_freq 1850000
+    write /dev/kmsg "first boot, user_hota_update = 1.  limit cpufreq."
+
+on property:ro.board.platform=mt6885 && property:ro.vendor.user_hota_update=1
+    write /sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq 500000
+    write /sys/devices/system/cpu/cpu4/cpufreq/scaling_min_freq 730000
+    write /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq 1625000
+    write /sys/devices/system/cpu/cpu4/cpufreq/scaling_max_freq 2068000
+    write /dev/kmsg "first boot, user_hota_update = 1.  limit cpufreq."
+
+on property:ro.board.platform=mt6853 && property:ro.vendor.user_hota_update=1
+    write /sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq 500000
+    write /sys/devices/system/cpu/cpu6/cpufreq/scaling_min_freq 725000
+    write /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq 1750000
+    write /sys/devices/system/cpu/cpu6/cpufreq/scaling_max_freq 1993000
+    write /dev/kmsg "first boot, user_hota_update = 1.  limit cpufreq."
+
+on property:ro.board.platform=mt6768 && property:ro.vendor.user_hota_update=1
+    write /sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq 500000
+    write /sys/devices/system/cpu/cpu6/cpufreq/scaling_min_freq 850000
+    write /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq 1450000
+    write /sys/devices/system/cpu/cpu6/cpufreq/scaling_max_freq 1850000
+    write /dev/kmsg "first boot, user_hota_update = 1.  limit cpufreq."
+
+on property:sys.boot_completed=1 && property:ro.vendor.user_hota_update=1
+    write /dev/kmsg "first boot completed, user_hota_update = 1. free cpufreq limit."
+
+on property:sys.boot_completed=1 && property:vendor.hota_first_boot=1
+    setprop vendor.hota_first_boot 0
+    write /dev/kmsg "first boot completed, user_hota_update = 0."

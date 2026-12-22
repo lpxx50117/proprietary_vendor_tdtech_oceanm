@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MultiCameraIdMap>
+    <camera sensorId = "0" name = "main" mask = "0x01" />
+    <camera sensorId = "2" name = "wide" mask = "0x02" />
+    <camera sensorId = "3" name = "tele" mask = "0x04" />
+</MultiCameraIdMap>

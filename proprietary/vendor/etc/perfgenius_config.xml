@@ -1,0 +1,659 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- config value
+ * Copyright (C) 2018 Huawei Inc.
+ *
+-->
+
+<config>
+
+    <perfQos name="CPU_L" qosId="0" type="freq">
+        <perfGroup groupName="CPU_L" isOutOfRangeValue="1" avlMin="500000" avlMax="2000000" baseMin="500000" baseMax="2000000">
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq</nodePath>
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq</nodePath>
+        </perfGroup>
+        <configValue>
+            <overwriteMaxByDev>0</overwriteMaxByDev>
+            <freqListNodePath>/sys/devices/system/cpu/cpu0/cpufreq/scaling_available_frequencies</freqListNodePath>
+        </configValue>
+    </perfQos>
+
+    <perfQos name="CPU_B" qosId="2" type="freq">
+        <perfGroup groupName="CPU_B" isOutOfRangeValue="1" avlMin="730000" avlMax="2600000" baseMin="730000" baseMax="2600000">
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/scaling_min_freq</nodePath>
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/scaling_max_freq</nodePath>
+        </perfGroup>
+        <configValue>
+            <overwriteMaxByDev>0</overwriteMaxByDev>
+            <freqListNodePath>/sys/devices/system/cpu/cpu4/cpufreq/scaling_available_frequencies</freqListNodePath>
+        </configValue>
+    </perfQos>
+
+    <perfQos name="GPU" qosId="3" type="freq">
+        <perfGroup groupName="GPU" isOutOfRangeValue="1" avlMin="350000" avlMax="836000" baseMin="350000" baseMax="836000">
+            <nodePath>/proc/gpufreq/gpufreq_min_freq</nodePath>
+            <nodePath>/proc/gpufreq/gpufreq_max_freq</nodePath>
+        </perfGroup>
+        <configValue>
+            <overwriteMaxByDev>0</overwriteMaxByDev>
+            <freqListNodePath>/proc/gpufreq/gpufreq_available_freq</freqListNodePath>
+        </configValue>
+    </perfQos>
+
+    <perfQos name="DDR" qosId="4" type="freq">
+        <perfGroup groupName="DDR" isOutOfRangeValue="1" avlMin="800000" baseMin="800000">
+            <nodePath>/dev/memory_latency</nodePath>
+        </perfGroup>
+        <configValue>
+            <overwriteMaxByDev>1</overwriteMaxByDev>
+            <freqListNodePath>/sys/class/devfreq/ddrfreq/available_frequencies</freqListNodePath>
+            <bandWidthCoefficient>-1</bandWidthCoefficient>
+        </configValue>
+    </perfQos>
+
+    <perfQos name="IPA_POWER" qosId="6" type="singleGroupConfig">
+        <perfGroup groupName="IPA_POWER" isOutOfRangeValue="1" avlMin="9000" avlMax="10000" baseMin="9000" baseMax="10000">
+            <nodePath>/sys/class/thermal/thermal_zone1/sustainable_power</nodePath>
+            <nodePath>/sys/class/thermal/thermal_zone1/mode</nodePath>
+            <nodePath>/sys/class/thermal/thermal_zone0/mode</nodePath>
+        </perfGroup>
+        <configValue>
+            <overwriteMaxByDev>0</overwriteMaxByDev>
+            <ipaDisableValue>10000</ipaDisableValue>
+            <boardIpaDisableValue>9999</boardIpaDisableValue>
+        </configValue>
+    </perfQos>
+
+    <perfQos name="IPA_SWITCH_TEMP" qosId="7" type="normal">
+        <perfGroup groupName="IPA_SWITCH_TEMP" isOutOfRangeValue="1" avlMin="55000" avlMax="100000" baseMin="55000" baseMax="100000">
+            <nodePath>/sys/class/thermal/thermal_zone1/trip_point_0_temp</nodePath>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="EAS" qosId="9" type="eas">
+        <perfGroup groupName="TOP_APP" groupId="0" baseMin="0">
+            <nodePath>/dev/stune/top-app/schedtune.boost</nodePath>
+        </perfGroup>
+        <perfGroup groupName="BOOST" groupId="1" baseMin="0">
+            <nodePath>/dev/stune/boost/schedtune.boost</nodePath>
+        </perfGroup>
+        <perfGroup groupName="FOREGROUND" groupId="2" baseMin="0">
+            <nodePath>/dev/stune/foreground/schedtune.boost</nodePath>
+        </perfGroup>
+        <perfGroup groupName="ROOT" groupId="3" baseMin="0">
+            <nodePath>/dev/stune/schedtune.boost</nodePath>
+        </perfGroup>
+        <perfGroup groupName="BACKGROUND" groupId="4" baseMin="0">
+            <nodePath>/dev/stune/background/schedtune.boost</nodePath>
+        </perfGroup>
+        <perfGroup groupName="SYSTEM_BACKGROUND" groupId="5" baseMin="0">
+            <nodePath>/dev/stune/system-background/schedtune.boost</nodePath>
+        </perfGroup>
+        <perfGroup groupName="KEY_BACKGROUND" groupId="6" baseMin="0">
+            <nodePath>/dev/stune/key-background/schedtune.boost</nodePath>
+        </perfGroup>
+        <perfGroup groupName="VIP" groupId="7" baseMin="0">
+            <nodePath>/dev/stune/vip/schedtune.boost</nodePath>
+        </perfGroup>
+        <configValue>
+            <level levelId="-20">-99 0</level>
+            <level levelId="-10">-50 0</level>
+            <level levelId="0">0 0</level>
+            <level levelId="10">4 0</level>
+            <level levelId="20">13 0</level>
+            <level levelId="30">15 0</level>
+            <level levelId="40">15 1</level>
+            <level levelId="50">68 0</level>
+            <easValueMin>-99</easValueMin>
+            <easValueMax>99</easValueMax>
+            <globeBoostNodePath>/sys/kernel/eas/boost</globeBoostNodePath>
+        </configValue>
+    </perfQos>
+
+    <perfQos name="LATENCY_CPU" qosId="10" type="normal">
+        <perfGroup groupName="LATENCY_CPU" groupId="0" baseMin="100">
+            <nodePath>/dev/cpu_dma_latency</nodePath>
+            <levelMapping levelId="100">
+                <value>77359400</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>0</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="LATENCY_GPU" qosId="11" type="normal">
+        <perfGroup groupName="LATENCY_GPU" groupId="0" baseMin="100">
+            <nodePath>/sys/class/misc/mali0/device/power_policy</nodePath>
+            <levelMapping levelId="100">
+                <value>coarse_demand</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>always_on</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="LATENCY_DDR" qosId="12" type="normal">
+        <perfGroup groupName="LATENCY_DDR" groupId="0" baseMin="100">
+            <nodePath>/dev/acpuddr_link_governor_level</nodePath>
+            <levelMapping levelId="100">
+                <value>2</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>1</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="MEMLAT_TARGET_RATIO_CPU_L" qosId="14" type="memlat">
+        <perfGroup groupName="MEM_LAT_TARGET_RATIO_CPU_L" groupId="0" baseMin="100">
+            <nodePath>/sys/class/devfreq/memlat_cpu0/mem_latency/target_ratio</nodePath>
+            <levelMapping levelId="0">
+                <value>0</value>
+            </levelMapping>
+            <levelMapping levelId="100">
+                <value>200</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>300</value>
+            </levelMapping>
+        </perfGroup>
+        <perfGroup groupName="MEM_LAT_MONITOR_ENABLE_CPU_L" groupId="1" baseMin="0">
+            <nodePath>/sys/class/devfreq/memlat_cpu0/mem_latency/monitor_enable</nodePath>
+            <levelMapping levelId="0">
+                <value>1</value>
+            </levelMapping>
+            <levelMapping levelId="1">
+                <value>0</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="MEMLAT_TARGET_RATIO_CPU_B" qosId="16" type="memlat">
+        <perfGroup groupName="MEM_LAT_TARGET_RATIO_CPU_B" groupId="0" baseMin="100">
+            <nodePath>/sys/class/devfreq/memlat_cpu4/mem_latency/target_ratio</nodePath>
+            <levelMapping levelId="0">
+                <value>0</value>
+            </levelMapping>
+            <levelMapping levelId="100">
+                <value>200</value>
+            </levelMapping>
+        </perfGroup>
+        <perfGroup groupName="MEM_LAT_MONITOR_ENABLE_CPU_B" groupId="1" baseMin="0">
+            <nodePath>/sys/class/devfreq/memlat_cpu4/mem_latency/monitor_enable</nodePath>
+            <levelMapping levelId="0">
+                <value>1</value>
+            </levelMapping>
+            <levelMapping levelId="1">
+                <value>0</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_LOAD_CPU_L" qosId="20" type="normal">
+        <perfGroup groupName="GOVERNOR_LOAD_CPU_L" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/schedutil/go_hispeed_load</nodePath>
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/schedutil/hispeed_freq</nodePath>
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/schedutil/target_loads</nodePath>
+            <levelMapping levelId="90">
+                <value>95</value>
+                <value>1048000</value>
+                <value>90 1048000:95</value>
+            </levelMapping>
+            <levelMapping levelId="100">
+                <value>95</value>
+                <value>1287000</value>
+                <value>75 968000:80 1287000:85 1500000:90 1791000:96</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>95</value>
+                <value>1421000</value>
+                <value>75 968000:80</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_LOAD_CPU_B" qosId="22" type="normal">
+        <perfGroup groupName="GOVERNOR_LOAD_CPU_B" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/schedutil/go_hispeed_load</nodePath>
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/schedutil/hispeed_freq</nodePath>
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/schedutil/target_loads</nodePath>
+            <levelMapping levelId="90">
+                <value>95</value>
+                <value>1271000</value>
+                <value>90 1526000:95 2387000:98</value>
+            </levelMapping>
+            <levelMapping levelId="100">
+                <value>95</value>
+                <value>1526000</value>
+                <value>85 1048000:90 1526000:93 1927000:95 2387000:98</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>90</value>
+                <value>2170000</value>
+                <value>80</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_DELAY_UP_CPU_L" qosId="24" type="normal">
+        <perfGroup groupName="GOVERNOR_DELAY_UP_CPU_L" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/schedutil/above_hispeed_delay</nodePath>
+            <levelMapping levelId="90">
+                <value>19000 1287000:39000 1500000:79000</value>
+            </levelMapping>
+            <levelMapping levelId="100">
+                <value>10000</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>8000</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_DELAY_UP_CPU_B" qosId="26" type="normal">
+        <perfGroup groupName="GOVERNOR_DELAY_UP_CPU_B" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/schedutil/above_hispeed_delay</nodePath>
+            <levelMapping levelId="90">
+                <value>19000 1750000:79000</value>
+            </levelMapping>
+            <levelMapping levelId="100">
+                <value>10000</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_DELAY_DOWN_CPU_L" qosId="28" type="normal">
+        <perfGroup groupName="GOVERNOR_DELAY_DOWN_CPU_L" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/schedutil/min_sample_time</nodePath>
+            <levelMapping levelId="90">
+                <value>59000 1287000:10000</value>
+            </levelMapping>
+            <levelMapping levelId="100">
+                <value>59000</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>79000</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_DELAY_DOWN_CPU_B" qosId="30" type="normal">
+        <perfGroup groupName="GOVERNOR_DELAY_DOWN_CPU_B" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/schedutil/min_sample_time</nodePath>
+            <levelMapping levelId="90">
+                <value>10000</value>
+            </levelMapping>
+            <levelMapping levelId="100">
+                <value>19000</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>79000</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_FAST_RAMP_UP_CPU_L" qosId="32" type="normal">
+        <perfGroup groupName="GOVERNOR_FAST_RAMP_UP_CPU_L" groupId="0" baseMin="110">
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/schedutil/fast_ramp_up</nodePath>
+            <levelMapping levelId="100">
+                <value>0</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>1</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_FAST_RAMP_UP_CPU_B" qosId="34" type="normal">
+        <perfGroup groupName="GOVERNOR_FAST_RAMP_UP_CPU_B" groupId="0" baseMin="110">
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/schedutil/fast_ramp_up</nodePath>
+            <levelMapping levelId="100">
+                <value>0</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>1</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_FAST_RAMP_DOWN_CPU_L" qosId="35" type="normal">
+        <perfGroup groupName="GOVERNOR_FAST_RAMP_DOWN_CPU_L" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/schedutil/fast_ramp_down</nodePath>
+            <levelMapping levelId="100">
+                <value>1</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>0</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_FAST_RAMP_DOWN_CPU_B" qosId="37" type="normal">
+        <perfGroup groupName="GOVERNOR_FAST_RAMP_DOWN_CPU_B" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/schedutil/fast_ramp_down</nodePath>
+            <levelMapping levelId="100">
+                <value>1</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>0</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_TOP_TASK_STATS_POLICY_CPU_L" qosId="38" type="normal">
+        <perfGroup groupName="GOVERNOR_TOP_TASK_STATS_POLICY_CPU_L" groupId="0" baseMin="120">
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/schedutil/top_task_stats_policy</nodePath>
+            <levelMapping levelId="100">
+                <value>3</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>2</value>
+            </levelMapping>
+            <levelMapping levelId="120">
+                <value>1</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_TOP_TASK_STATS_POLICY_CPU_B" qosId="40" type="normal">
+        <perfGroup groupName="GOVERNOR_TOP_TASK_STATS_POLICY_CPU_B" groupId="0" baseMin="110">
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/schedutil/top_task_stats_policy</nodePath>
+            <levelMapping levelId="100">
+                <value>3</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>2</value>
+            </levelMapping>
+            <levelMapping levelId="120">
+                <value>1</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="ISOLATION_MIN_CPUS_B" qosId="43" type="normal">
+        <perfGroup groupName="ISOLATION_MIN_CPUS_B" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/system/cpu/cpu4/core_ctl/max_cpus</nodePath>
+            <nodePath>/sys/devices/system/cpu/cpu4/core_ctl/min_cpus</nodePath>
+            <levelMapping levelId="90">
+                <value>0</value>
+                <value>0</value>
+            </levelMapping>
+            <levelMapping levelId="100">
+                <value>1</value>
+                <value>0</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>1</value>
+                <value>1</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="CPU_PREFER_IDLE" qosId="51" type="normal">
+        <perfGroup groupName="CPU_PREFER_IDLE" groupId="0" baseMin="100">
+            <nodePath>/dev/stune/top-app/schedtune.prefer_idle</nodePath>
+            <levelMapping levelId="90">
+                <value>0</value>
+            </levelMapping>
+            <levelMapping levelId="100">
+                <value>1</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_TOP_TASK_STATS_EMPTY_WINDOW_CPU_L" qosId="52" type="normal">
+        <perfGroup groupName="GOVERNOR_TOP_TASK_STATS_EMPTY_WINDOW_CPU_L" groupId="0" baseMin="110">
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/schedutil/top_task_stats_empty_window</nodePath>
+            <levelMapping levelId="100">
+                <value>1</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>0</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_TOP_TASK_STATS_EMPTY_WINDOW_CPU_B" qosId="54" type="normal">
+        <perfGroup groupName="GOVERNOR_TOP_TASK_STATS_EMPTY_WINDOW_CPU_B" groupId="0" baseMin="110">
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/schedutil/top_task_stats_empty_window</nodePath>
+            <levelMapping levelId="100">
+                <value>0</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>0</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="VIDEO_ENCODE_FREQ" qosId="56" type="normal">
+        <perfGroup groupName="VIDEO_ENCODE_FREQ" groupId="0" baseMin="100">
+            <nodePath>/sys/module/mmdvfs_pmqos/parameters/force_step</nodePath>
+            <levelMapping levelId="100">
+                <value>-1</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>3</value>
+            </levelMapping>
+            <levelMapping levelId="120">
+                <value>2</value>
+            </levelMapping>
+            <levelMapping levelId="130">
+                <value>1</value>
+            </levelMapping>
+            <levelMapping levelId="140">
+                <value>0</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="PERF_SCEN_SELECT" qosId="58" type="normal">
+        <perfGroup groupName="PERF_SCEN_SELECT" groupId="0" baseMin="100">
+            <nodePath>/sys/class/devfreq/ddrfreq_latency/perf_scen_select</nodePath>
+            <nodePath>/sys/class/devfreq/ddrfreq_latency/perf_scen_notify</nodePath>
+            <levelMapping levelId="100">
+                <value>0</value>
+                <value>437392308</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>2</value>
+                <value>437392308</value>
+            </levelMapping>
+            <levelMapping levelId="120">
+                <value>1</value>
+                <value>437392308</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GPU_RUNTIME_PM_DELAY" qosId="59" type="normal">
+        <perfGroup groupName="GPU_RUNTIME_PM_DELAY" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/platform/13000000.mali/runtime_pm_delay</nodePath>
+            <levelMapping levelId="100">
+                <value>1</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>30</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="CPU_IOWAIT_BOOST" qosId="60" type="normal">
+        <perfGroup groupName="CPU_IOWAIT_BOOST" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/schedutil/iowait_boost_step</nodePath>
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/schedutil/iowait_boost_step</nodePath>
+            <levelMapping levelId="100">
+                <value>200000</value>
+                <value>200000</value>
+            </levelMapping>
+            <levelMapping levelId="105">
+                <value>0</value>
+                <value>0</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="CPU_ED_TASK" qosId="61" type="normal">
+        <perfGroup groupName="CPU_ED_TASK" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/schedutil/ed_task_running_duration</nodePath>
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/schedutil/ed_task_running_duration</nodePath>
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/schedutil/ed_new_task_running_duration</nodePath>
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/schedutil/ed_new_task_running_duration</nodePath>
+            <levelMapping levelId="100">
+                <value>120000000</value>
+                <value>120000000</value>
+                <value>100000000</value>
+                <value>100000000</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="CPU_INIT_TASK_LOAD" qosId="62" type="normal">
+        <perfGroup groupName="CPU_INIT_TASK_LOAD" groupId="0" baseMin="100">
+            <nodePath>/sys/kernel/eas/walt_init_task_load_pct</nodePath>
+            <levelMapping levelId="100">
+                <value>15</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>100</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="PREDL_ENABLE" qosId="63" type="normal">
+        <perfGroup groupName="PREDL_ENABLE" groupId="0" baseMin="100">
+            <nodePath>/sys/kernel/eas/predl_enable</nodePath>
+            <levelMapping levelId="100">
+                <value>0</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>1</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="PREDL_WINDOW_SIZE" qosId="64" type="normal">
+        <perfGroup groupName="PREDL_WINDOW_SIZE" groupId="0" baseMin="100">
+            <nodePath>/sys/kernel/eas/predl_window_size</nodePath>
+            <levelMapping levelId="100">
+                <value>16000000</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>8000000</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="SYS_POOL_WATERMARK" qosId="65" type="normal">
+        <perfGroup groupName="SYS_POOL_WATERMARK" isOutOfRangeValue="0" avlMin="0" avlMax="230686720" baseMin="0" baseMax="230686720">
+            <nodePath>/sys/devices/platform/iommu/sys_pool_watermark</nodePath>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="PERFSERV_FG_UCLAMP_MIN" qosId="66" type="normal">
+        <perfGroup groupName="PERFSERV_FG_UCLAMP_MIN" isOutOfRangeValue="0" avlMin="0" avlMax="100" baseMin="0" baseMax="100">
+            <nodePath>/proc/perfmgr/boost_ctrl/eas_ctrl/perfserv_fg_uclamp_min</nodePath>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="PERFSERV_TA_UCLAMP_MIN" qosId="67" type="normal">
+        <perfGroup groupName="PERFSERV_TA_UCLAMP_MIN" isOutOfRangeValue="0" avlMin="0" avlMax="100" baseMin="0" baseMax="100">
+            <nodePath>/proc/perfmgr/boost_ctrl/eas_ctrl/perfserv_ta_uclamp_min</nodePath>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_DOWN_RATE_LIMIT_US_CPU_L" qosId="68" type="normal">
+        <perfGroup groupName="GOVERNOR_DOWN_RATE_LIMIT_US_CPU_L" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/schedutil/down_rate_limit_us</nodePath>
+            <levelMapping levelId="90">
+                <value>4000</value>
+            </levelMapping>
+            <levelMapping levelId="100">
+                <value>10000</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>15000</value>
+            </levelMapping>
+            <levelMapping levelId="120">
+                <value>0</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_DOWN_RATE_LIMIT_US_CPU_B" qosId="69" type="normal">
+        <perfGroup groupName="GOVERNOR_DOWN_RATE_LIMIT_US_CPU_B" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/schedutil/down_rate_limit_us</nodePath>
+            <levelMapping levelId="90">
+                <value>4000</value>
+            </levelMapping>
+            <levelMapping levelId="100">
+                <value>10000</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>15000</value>
+            </levelMapping>
+            <levelMapping levelId="120">
+                <value>0</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_UP_RATE_LIMIT_US_CPU_L" qosId="70" type="normal">
+        <perfGroup groupName="GOVERNOR_UP_RATE_LIMIT_US_CPU_L" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/system/cpu/cpu0/cpufreq/schedutil/up_rate_limit_us</nodePath>
+            <levelMapping levelId="100">
+                <value>10000</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>6000</value>
+            </levelMapping>
+            <levelMapping levelId="120">
+                <value>4000</value>
+            </levelMapping>
+            <levelMapping levelId="130">
+                <value>0</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="GOVERNOR_UP_RATE_LIMIT_US_CPU_B" qosId="71" type="normal">
+        <perfGroup groupName="GOVERNOR_UP_RATE_LIMIT_US_CPU_B" groupId="0" baseMin="100">
+            <nodePath>/sys/devices/system/cpu/cpu4/cpufreq/schedutil/up_rate_limit_us</nodePath>
+            <levelMapping levelId="100">
+                <value>10000</value>
+            </levelMapping>
+            <levelMapping levelId="110">
+                <value>6000</value>
+            </levelMapping>
+            <levelMapping levelId="120">
+                <value>4000</value>
+            </levelMapping>
+            <levelMapping levelId="130">
+                <value>0</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <perfQos name="UT_FIX_CORE_NUM" qosId="73" type="normal">
+        <perfGroup groupName="UT_FIX_CORE_NUM" groupId="0" baseMin="100">
+            <nodePath>/proc/ppm/policy/ut_fix_core_num</nodePath>
+            <levelMapping levelId="90">
+                <value>4 0</value>
+            </levelMapping>
+            <levelMapping levelId="100">
+                <value>-1 -1</value>
+            </levelMapping>
+        </perfGroup>
+    </perfQos>
+
+    <controlInfo>
+        <nodeIpaType>/sys/class/thermal/thermal_zone1/type</nodeIpaType>
+        <nodeCpuBoost>/sys/devices/system/cpu/cpufreq/boost</nodeCpuBoost>
+        <eventProbeCpuMMinFreq>0</eventProbeCpuMMinFreq>
+        <eventProbeCpuBMinFreq>2600000</eventProbeCpuBMinFreq>
+        <eventProbeGpuMInFreq>0</eventProbeGpuMInFreq>
+        <eventProbeCpuAffinityType>70</eventProbeCpuAffinityType>
+        <dvfsLimitNode>/proc/ppm/dvfs_limit</dvfsLimitNode>
+        <dvfsLimitEnableNode>/proc/ppm/dvfs_limit_enabled</dvfsLimitEnableNode>
+    </controlInfo>
+</config>

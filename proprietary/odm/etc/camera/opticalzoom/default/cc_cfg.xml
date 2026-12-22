@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--HDR+2.0 Cmode_3.1_xml_3.4_1809121123-->
+<module_calibration name="CC">
+<cc_subfunc_set> 1 1 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0</cc_subfunc_set>
+<ccm_sat_illum> 5120 8192 65535 240 210</ccm_sat_illum>
+<ccm_sat_ratio> 768 512 128 64 256 256 256 256</ccm_sat_ratio>
+</module_calibration>

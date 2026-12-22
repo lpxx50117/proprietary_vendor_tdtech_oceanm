@@ -1,0 +1,12 @@
+# Lazy HIDL: stay running after register. Stock oneshot exits → INfc disappears
+# → hwservicemanager restart storm and Settings never sees NFC.
+service vendor.nfc_hal_service.sn100x /vendor/bin/hw/android.hardware.nfc@1.2-service.sn100x
+	interface android.hardware.nfc@1.2::INfc default
+	interface android.hardware.nfc@1.1::INfc default
+	interface android.hardware.nfc@1.0::INfc default
+	interface vendor.huawei.hardware.nxpnfc@1.0::INxpNfc default
+	interface vendor.huawei.hardware.nfc@1.0::IHWNfc default
+	class hal
+	user nfc
+	group nfc system
+	disabled

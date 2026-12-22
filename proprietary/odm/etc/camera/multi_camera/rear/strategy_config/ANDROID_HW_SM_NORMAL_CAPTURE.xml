@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Multiple camera strategy config table-->
+<MultiCameraConfigTable>
+    <rule>
+        <condition name = "OBJECT_DISTANCE" min = "0" max = "8.2"/>
+        <condition name = "ZOOM_RATIO" min = "1.0" max = "1.1"/>
+        <outState>
+            <camera name = "main"/>
+            <camera name = "wide" prev = "true"/>
+        </outState>
+    </rule>
+    <rule>
+        <condition name = "OBJECT_DISTANCE" min = "15.5" max = "400"/>
+        <condition name = "ZOOM_RATIO" min = "1.0" max = "1.1"/>
+        <outState>
+            <camera name = "main" prev = "true"/>
+        </outState>
+    </rule>
+    <rule>
+        <condition name = "ZOOM_RATIO" min = "0" max = "1.0"/>
+        <outState>
+            <camera name = "wide" prev = "true"/>
+        </outState>
+    </rule>
+    <rule>
+        <condition name = "ZOOM_RATIO" min = "1.0" max = "3.24"/>
+        <outState>
+            <camera name = "main" prev = "true"/>
+        </outState>
+    </rule>
+    <rule>
+        <condition name = "LUMINANCE" min = "0" max = "4800"/>
+        <condition name = "ZOOM_RATIO" min = "3.24" max = ""/>
+        <outState>
+            <camera name = "tele" prev = "true"/>
+        </outState>
+    </rule>
+    <rule>
+        <condition name = "ZOOM_RATIO" min = "10.0" max = ""/>
+        <outState>
+            <camera name = "tele" prev = "true"/>
+        </outState>
+    </rule>
+</MultiCameraConfigTable>

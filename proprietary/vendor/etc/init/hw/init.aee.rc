@@ -1,0 +1,16 @@
+on post-fs-data
+    mkdir /data/vendor/log 0775 root root
+    mkdir /data/vendor/log/mtklog 0775 root root
+    mkdir /data/vendor/log/mtklog/aee_exp 0775 root root
+    mkdir /data/vendor/dumpsys 0775 system system
+    mkdir /data/vendor/core 0775 system system
+    mkdir /data/vendor/tombstones 0775 system system
+
+on post-fs-data
+    start aee_aedv
+    start aee_aedv64
+on property:sys.boot_completed=1
+    setprop persist.vendor.aeev.log.status 1
+
+on property:persist.vendor.aeev.boot.reason.status=done
+    start aeev_set_last_shutdown

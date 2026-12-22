@@ -1,0 +1,85 @@
+<FrameInfo>
+    <aiRawHdrp>
+        <FRAME> <Param CAMERA_ID="0" EXPO="1"/> </FRAME>
+        <REFERENCE_FRAME> <Param CAMERA_ID="0" EXPO="3"/> </REFERENCE_FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="4"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+    </aiRawHdrp>
+    <aiRawHdrpFront>
+        <FRAME> <Param CAMERA_ID="0" EXPO="1"/> </FRAME>
+        <REFERENCE_FRAME> <Param CAMERA_ID="0" EXPO="3"/> </REFERENCE_FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="1"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="4"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+    </aiRawHdrpFront>
+    <rawhdr>
+        <REFERENCE_FRAME> <Param EXPO="0"/> </REFERENCE_FRAME>
+        <FRAME> <Param EXPO="2"/> </FRAME>
+        <FRAME> <Param EXPO="2"/> </FRAME>
+        <FRAME> <Param EXPO="1"/> </FRAME>
+        <FRAME> <Param EXPO="4"/> </FRAME>
+        <FRAME> <Param EXPO="2"/> </FRAME>
+        <FRAME> <Param EXPO="2"/> </FRAME>
+        <FRAME> <Param EXPO="2"/> </FRAME>
+    </rawhdr>
+    <nightrawhdr>
+        <FRAME> <Param EXPO="0"/> </FRAME>
+        <FRAME> <Param EXPO="0"/> </FRAME>
+        <FRAME> <Param EXPO="0"/> </FRAME>
+        <FRAME> <Param EXPO="0"/> </FRAME>
+        <FRAME> <Param EXPO="0"/> </FRAME>
+        <FRAME> <Param EXPO="0"/> </FRAME>
+        <FRAME> <Param EXPO="0"/> </FRAME>
+    </nightrawhdr>
+    <ellipMain>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="4"/> </FRAME>
+    </ellipMain>
+    <ellipMainTripod>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+    </ellipMainTripod>
+    <ellipFront>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+    </ellipFront>
+    <ellipFrontTripod>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="0" EXPO="3"/> </FRAME>
+    </ellipFrontTripod>
+    <ellipWide>
+        <FRAME> <Param CAMERA_ID="1" EXPO="3" FORMAT="13"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1" EXPO="3" FORMAT="13"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1" EXPO="3" FORMAT="13"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1" EXPO="3" FORMAT="13"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1" EXPO="3" FORMAT="13"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1" EXPO="3" FORMAT="13"/> </FRAME>
+    </ellipWide>
+    <ellipWideTripod>
+        <FRAME> <Param CAMERA_ID="1" EXPO="3" FORMAT="13"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1" EXPO="3" FORMAT="13"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1" EXPO="3" FORMAT="13"/> </FRAME>
+        <FRAME> <Param CAMERA_ID="1" EXPO="3" FORMAT="13"/> </FRAME>
+    </ellipWideTripod>
+</FrameInfo>

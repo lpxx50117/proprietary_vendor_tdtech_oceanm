@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Config>
+    <productId value="17"/>
+	<wideCropRatio value="20"/>
+	<FocalLength value="515"/>
+	<MinLensPos value="5680"/>
+	<MaxLensPos value="6060"/>
+	<MinCode value="249000"/>
+	<MaxCode value="867000"/>	
+	<maxResolutionW  value="1920"/>
+	<maxResolutionH  value="1080"/>
+	<enterTnrLvTh    value="150"/>
+	<exitTnrLvTh     value="150"/>
+	<maxFpsTh        value="30"/>
+	<DynamicCloseTnr     value="0"/>
+	<MotionPixelShiftTh  value="2.0"/>
+</Config>
